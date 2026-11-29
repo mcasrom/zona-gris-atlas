@@ -34,7 +34,10 @@ Se mantienen 9 candidatos con una fuente: Reino Unido (pensiones), Pakistán (ca
 
 - Dos eventos conservados siguen siendo agregados o dependen de una fuente única; no se elevan.
 - La categoría de Sharurah se conserva tal como llegó y debe revisarse en la próxima ficha; no se corrige por inferencia.
-- No se ha comprobado el estado HTTP de las 32 URLs en esta pasada.
+## Comprobación HTTP
+
+- 32 URLs de fuente: **21 responden 200** y **11 responden 403** por bloqueo anti-bot.
+- No aparece ningún **404/410** en la muestra; los 403 no se tratan como enlaces muertos sin comprobación en navegador.
 - No se ha añadido geolocalización por título: solo se conserva la documentada.
 
 ## Reproducir
