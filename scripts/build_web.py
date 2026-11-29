@@ -9,6 +9,7 @@ from xml.sax.saxutils import escape
 
 import yaml
 from build_events_data import merge
+from build_site_facts import build as build_facts
 
 ROOT = Path(__file__).resolve().parents[1]
 WEB = ROOT / "web"
@@ -19,6 +20,8 @@ EVENTS_AUTO = ROOT / "data" / "events" / "auto" / "events.jsonl"
 EVENTS_WEB = WEB / "assets" / "data" / "events.json"
 PRIMARY = ROOT / "data" / "events" / "primary" / "documents.json"
 PRIMARY_WEB = WEB / "assets" / "data" / "primary.json"
+SOURCE_STATUS = WEB / "assets" / "data" / "source_status.json"
+SITE_FACTS = WEB / "assets" / "data" / "site_facts.json"
 PUBLIC_INCIDENTS = ROOT / "data" / "quality" / "reviewed" / "public_incidentes.json"
 PUBLIC_INCIDENTS_WEB = WEB / "assets" / "data" / "incidentes.json"
 QUERIES_CONFIG = ROOT / "config" / "queries.json"
@@ -115,6 +118,11 @@ def write_primary() -> None:
     else:
         payload = {"count": 0, "documents": [], "source": "CERT-EU", "license": "CC BY 4.0"}
     PRIMARY_WEB.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+
+def write_site_facts() -> None:
+    facts = build_facts(EVENTS_WEB, SOURCE_STATUS, str(SITE.get("version", "0.0.0")), "local")
+    SITE_FACTS.write_text(json.dumps(facts, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
 
 def write_coverage() -> None:
@@ -237,6 +245,7 @@ def main() -> int:
     write_events()
     write_public_incidents()
     write_index_stats()
+    write_site_facts()
     write_coverage()
     write_primary()
     write_feed()

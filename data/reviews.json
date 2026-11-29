@@ -23,5 +23,150 @@
     "status": "RECHAZADO",
     "note": "Agregado de la nueva ola de amenazas; cubierto por casos específicos. No es un incidente localizado.",
     "reviewed_at": "2026-11-09T19:27:28.441992+00:00"
+  },
+  "AUTO-AB27ABA903A2": {
+    "status": "RECHAZADO",
+    "note": "política de adquisiciones militares; no es un incidente de infraestructura",
+    "reviewed_at": "2026-11-11T17:55:05+00:00"
+  },
+  "AUTO-77246BFE479F": {
+    "status": "RECHAZADO",
+    "note": "duplicado del anterior; análisis de política, no incidente",
+    "reviewed_at": "2026-11-11T17:55:05+00:00"
+  },
+  "AUTO-EF5CCBC75424": {
+    "status": "RECHAZADO",
+    "note": "corte de cables con lugar/fecha no verificables en la fuente; agregado regional",
+    "reviewed_at": "2026-11-11T17:55:05+00:00"
+  },
+  "AUTO-3698086B640C": {
+    "status": "RECHAZADO",
+    "note": "informe de INTERPOL; no es un incidente",
+    "reviewed_at": "2026-11-11T17:55:05+00:00"
+  },
+  "AUTO-17C9353A35C7": {
+    "status": "RECHAZADO",
+    "note": "agregado de interrupciones de vuelos; sin episodio único",
+    "reviewed_at": "2026-11-11T17:55:05+00:00"
+  },
+  "AUTO-C50518FC7655": {
+    "status": "RECHAZADO",
+    "note": "reparación en curso; no es un incidente nuevo",
+    "reviewed_at": "2026-11-11T17:55:05+00:00"
+  },
+  "AUTO-CFC887E6A063": {
+    "status": "RECHAZADO",
+    "note": "análisis de tendencia; no es un incidente",
+    "reviewed_at": "2026-11-11T17:55:05+00:00"
+  },
+  "AUTO-6D89C179B18A": {
+    "status": "RECHAZADO",
+    "note": "análisis de tendencia; no es un incidente",
+    "reviewed_at": "2026-11-11T17:55:05+00:00"
+  },
+  "AUTO-E2F1FFDEE915": {
+    "status": "RECHAZADO",
+    "note": "ola agregada de amenazas; no un incidente localizado",
+    "reviewed_at": "2026-11-11T17:55:05+00:00"
+  },
+  "AUTO-86D287371F04": {
+    "status": "RECHAZADO",
+    "note": "agregado de 25 vuelos; ya cubierto por casos específicos",
+    "reviewed_at": "2026-11-11T17:55:05+00:00"
+  },
+  "AUTO-4DC21CE056AA": {
+    "status": "RECHAZADO",
+    "note": "Ciberataque a refrigeración de supermercados; no es amenaza de bomba ni incidente aeroportuario. Contexto de infraestructura.",
+    "reviewed_at": "2026-11-12T14:22:48.731453+00:00"
+  },
+  "AUTO-BA688289AAD3": {
+    "status": "RECHAZADO",
+    "note": "Declaración del CEO de Wizz Air sobre coordinación europea; no es un incidente.",
+    "reviewed_at": "2026-11-12T14:22:48.731453+00:00"
+  },
+  "AUTO-05F5B4BE4D95": {
+    "status": "RECHAZADO",
+    "note": "Prioridades sectoriales de IATA; declaración, no incidente.",
+    "reviewed_at": "2026-11-12T14:22:48.731453+00:00"
+  },
+  "AUTO-D43A8D23FD0A": {
+    "status": "RECHAZADO",
+    "note": "Vuelo de prueba de un UAV solar; no es una incursión aeroportuaria.",
+    "reviewed_at": "2026-11-12T14:22:48.731453+00:00"
+  },
+  "AUTO-9AEF786DB9D1": {
+    "status": "RECHAZADO",
+    "note": "Política de reubicación de asilo; no es un incidente de infraestructura.",
+    "reviewed_at": "2026-11-12T14:22:48.731453+00:00"
+  },
+  "AUTO-B316590FFFBC": {
+    "status": "RECHAZADO",
+    "note": "Contexto/amenaza sobre el cable del mar Rojo; no es un incidente localizado.",
+    "reviewed_at": "2026-11-12T14:22:48.731453+00:00"
+  },
+  "AUTO-F4E2EC39B25E": {
+    "status": "RECHAZADO",
+    "note": "Agregado de la ola de amenazas; menciona Eurostar pero no identifica un incidente localizado con fecha/lugar verificables.",
+    "reviewed_at": "2026-11-12T14:23:34.171501+00:00"
+  },
+  "AUTO-0E2886A7DCE3": {
+    "status": "RECHAZADO",
+    "note": "Reunión política y contexto de amenazas; no es un incidente de infraestructura.",
+    "reviewed_at": "2026-11-12T14:23:34.171501+00:00"
+  },
+  "AUTO-182E7A9C1134": {
+    "status": "RECHAZADO",
+    "note": "Duplicado/declaración del CEO de Wizz Air; no es un incidente.",
+    "reviewed_at": "2026-11-12T14:23:34.171501+00:00"
+  },
+  "AUTO-2329822A287B": {
+    "status": "RECHAZADO",
+    "note": "opinión/análisis de contexto; no es un incidente localizado",
+    "reviewed_at": "2026-11-29T17:39:31.097199+00:00"
+  },
+  "AUTO-56E74C41E4EA": {
+    "status": "RECHAZADO",
+    "note": "política de multas y vigilancia; no es un incidente de infraestructura",
+    "reviewed_at": "2026-11-29T17:39:31.097199+00:00"
+  },
+  "AUTO-CE362877D342": {
+    "status": "RECHAZADO",
+    "note": "despliegue de medios y política fronteriza; no es un incidente",
+    "reviewed_at": "2026-11-29T17:39:31.097199+00:00"
+  },
+  "AUTO-1438A1F1CA1F": {
+    "status": "RECHAZADO",
+    "note": "análisis de políticas de seguimiento de drones; no es un incidente",
+    "reviewed_at": "2026-11-29T17:39:31.097199+00:00"
+  },
+  "AUTO-5FF3172D4047": {
+    "status": "RECHAZADO",
+    "note": "explicador técnico sobre GPS; no es un incidente",
+    "reviewed_at": "2026-11-29T17:39:31.097199+00:00"
+  },
+  "AUTO-D3D3B0E063B2": {
+    "status": "RECHAZADO",
+    "note": "análisis de tácticas insurgentes; no es un incidente localizado",
+    "reviewed_at": "2026-11-29T17:39:31.097199+00:00"
+  },
+  "AUTO-4AAA2ADC0809": {
+    "status": "RECHAZADO",
+    "note": "decisión judicial sobre migración; no es un incidente de infraestructura",
+    "reviewed_at": "2026-11-29T17:39:31.097199+00:00"
+  },
+  "AUTO-F8A738DA640C": {
+    "status": "RECHAZADO",
+    "note": "duplicado de AUTO-EE0C14EAD850 (mismo episodio)",
+    "reviewed_at": "2026-11-29T17:39:31.097199+00:00"
+  },
+  "AUTO-AFC365745412": {
+    "status": "RECHAZADO",
+    "note": "duplicado de AUTO-EE0C14EAD850 (mismo episodio)",
+    "reviewed_at": "2026-11-29T17:39:31.097199+00:00"
+  },
+  "AUTO-60855181046F": {
+    "status": "RECHAZADO",
+    "note": "duplicado de AUTO-F62F44FA0F26, que tiene tres fuentes",
+    "reviewed_at": "2026-11-29T17:39:31.097199+00:00"
   }
 }

@@ -44,7 +44,7 @@ and one on mobile; markers only appear when a city or region is documented.
 ## Current state
 
 - **Live:** <https://zonagris.pruebapublica.com>.
-- **State (29 Nov):** 31 events · **12 documented** · **19 pending** · **9 located**. Map, matrix/API and no-JS fallback share the same total. `llms.txt` is published.
+- **State (29 Nov):** 21 events · **12 documented** · **9 pending** · **9 located**. Map, matrix/API and no-JS fallback share the same total. `llms.txt` is published.
 - **Automatic capture:** every 6 hours from Bing News RSS as discovery, plus a regional query matrix.
 - **Primary layer:** `/primarias.html` — CERT-EU, JPCERT/CC, CERT.br, NCSC-UK, EASA and CERT-FR; **162 documents**, not incidents.
 - **Coverage:** `/cobertura.html` — query scope, candidates and documented locations are separate.
@@ -96,7 +96,7 @@ The internal layer lives in `data/quality/` and is **not published**:
 - `campaign_report.py`: candidate campaigns/waves with shared entities.
 - `baseline_snapshot.py`: daily snapshot for a historical baseline.
 
-Current state: **31 public records → 31 canonical events**, 42 source links, 9 with coordinates and 8 categories. The reviewed campaigns remain **internal hypotheses**, not attribution.
+Current state: **21 public records → 21 canonical events**, 32 source links, 9 with coordinates and 7 categories. The reviewed campaigns remain **internal hypotheses**, not attribution.
 
 The `45 8 * * *` cron stores the daily snapshot on the server; the comparator stays `insufficient` until the minimum window is reached.
 
