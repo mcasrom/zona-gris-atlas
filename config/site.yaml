@@ -9,5 +9,5 @@ contact_verified: true
 kofi: "https://ko-fi.com/m_castillo"
 dataset_license: "CC BY 4.0 (estructura y metadatos propios; titulares de terceros con sus derechos)"
 analytics: false
-version: "0.1.1"
+version: "0.1.2"
 language: es

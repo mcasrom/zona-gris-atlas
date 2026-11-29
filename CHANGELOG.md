@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.1.2 — 2026-11-29
+
+- S1: auditoría de candidatos; 10 registros de contexto, política o duplicados pasan a cuarentena editorial.
+- Captura pública: 21 eventos, 12 documentados, 9 pendientes, 32 enlaces, 9 coordenadas y 7 categorías.
+- Portada, método, README y datos comparten las mismas cifras; seis fuentes primarias y 162 documentos.
+- Fallback sin JavaScript en incidentes y `site_facts.json` como foto única del build.
+- El contador de categorías se calcula; se retira `global` del JSON-LD de datos.
+
 ## 2026-11-11 — caso de Moscú y baseline v1.7
 
 - Publicado `/caso-moscu-aeropuertos.html`: cuatro episodios documentados, sin atribución ni campaña.
