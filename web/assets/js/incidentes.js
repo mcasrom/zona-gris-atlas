@@ -33,6 +33,10 @@
   function row(item) {
     var tr = document.createElement("tr");
     tr.dataset.id = item.id;
+    tr.className = "incident-row";
+    tr.tabIndex = 0;
+    tr.setAttribute("role", "button");
+    tr.setAttribute("aria-expanded", "false");
     var cells = [item.id, item.event_date || "—", null, item.category_label || item.category || "—", zone(item), null, attributionLabel(item), null];
     cells.forEach(function (value, index) {
       var td = document.createElement("td");
@@ -58,7 +62,54 @@
       }
       tr.appendChild(td);
     });
+    tr.addEventListener("click", function () { toggleDetail(tr); });
+    tr.addEventListener("keydown", function (event) {
+      if (event.key === "Enter" || event.key === " ") { event.preventDefault(); toggleDetail(tr); }
+    });
     return tr;
+  }
+  function addBlock(parent, label, value) {
+    if (!value) return;
+    var wrap = document.createElement("div");
+    wrap.className = "detail-block";
+    var h = document.createElement("strong");
+    h.textContent = label;
+    var p = document.createElement("p");
+    p.textContent = value;
+    wrap.appendChild(h); wrap.appendChild(p); parent.appendChild(wrap);
+  }
+  function detailRow(item, owner) {
+    var tr = document.createElement("tr");
+    tr.className = "incident-detail";
+    tr.hidden = true;
+    var td = document.createElement("td");
+    td.colSpan = 8;
+    var wrap = document.createElement("div");
+    wrap.className = "incident-detail-body";
+    addBlock(wrap, "Qué ocurrió", item.description);
+    addBlock(wrap, "Infraestructura", item.infrastructure);
+    addBlock(wrap, "Consecuencias documentadas", item.consequences);
+    addBlock(wrap, "Límites y lectura", item.observations);
+    addBlock(wrap, "Atribución", (item.attribution && item.attribution.note) || "Sin atribución pública verificable.");
+    var src = document.createElement("div");
+    src.className = "detail-block";
+    var sh = document.createElement("strong"); sh.textContent = "Fuentes"; src.appendChild(sh);
+    (item.sources || []).forEach(function (source) {
+      var a = document.createElement("a");
+      a.href = source.url; a.target = "_blank"; a.rel = "noopener";
+      a.textContent = source.title || source.url; a.className = "detail-source";
+      src.appendChild(a);
+    });
+    wrap.appendChild(src);
+    td.appendChild(wrap); tr.appendChild(td);
+    return tr;
+  }
+  function toggleDetail(tr, owner) {
+    var detail = tr.nextElementSibling;
+    if (!detail || !detail.classList.contains("incident-detail")) return;
+    var open = detail.hidden;
+    detail.hidden = !open;
+    tr.setAttribute("aria-expanded", open ? "true" : "false");
   }
   function params(cursor) {
     var p = new URLSearchParams();
@@ -103,7 +154,11 @@
       td.colSpan = 8; td.className = "muted"; td.textContent = "No hay incidentes con estos filtros.";
       tr.appendChild(td); body.appendChild(tr);
     } else {
-      items.forEach(function (item) { body.appendChild(row(item)); });
+      items.forEach(function (item) {
+        var tr = row(item);
+        body.appendChild(tr);
+        body.appendChild(detailRow(item, tr));
+      });
     }
     state.total = data.total || 0;
     state.next = data.next_cursor || null;

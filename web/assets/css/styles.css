@@ -448,3 +448,12 @@ form[data-subscribe] button[type="submit"]:hover {
 .preview-day-count { font:500 .6rem/1 "IBM Plex Mono",monospace; color:var(--text-2); font-variant-numeric:tabular-nums; }
 .preview-day-label { color:var(--muted); font-size:.58rem; line-height:1; }
 @media (max-width:800px) { .map-preview-grid { grid-template-columns:1fr; } .map-preview-visual .map-frame { max-height:none; } .preview-list { max-height:200px; } }
+
+.incident-row { cursor: pointer; }
+.incident-row:hover, .incident-row:focus { background: #1b2530; outline: none; }
+.incident-detail td { background: #0b1016; padding: 0; }
+.incident-detail-body { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 13px; padding: 16px 18px; border-left: 3px solid var(--signal); }
+.detail-block strong { display: block; color: var(--signal); font-size: .72rem; text-transform: uppercase; letter-spacing: .06em; margin-bottom: 4px; }
+.detail-block p { margin: 0; color: var(--text-2); line-height: 1.45; }
+.detail-source { display: block; color: var(--text-2); font-size: .78rem; margin-top: 5px; overflow-wrap: anywhere; }
+@media (max-width: 760px) { .incident-detail-body { grid-template-columns: 1fr; } }
