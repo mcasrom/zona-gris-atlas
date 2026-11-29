@@ -19,7 +19,7 @@ def test_bing_link_is_decoded_and_duplicates_are_removed() -> None:
     rows = collect_events.parse_feed(XML, "Bing News RSS", "amenazas_bomba")
     assert len(rows) == 2
     assert rows[0]["url"] == "https://example.com/noticia"
-    deduped = collect_events.dedupe(rows, 7)
+    deduped = collect_events.dedupe(rows, 3650)
     assert len(deduped) == 1
     assert deduped[0]["published_at"] == "2026-11-06"
     assert deduped[0]["reviewed_by_human"] is False

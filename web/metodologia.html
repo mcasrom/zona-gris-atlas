@@ -38,7 +38,7 @@
   <article class="container prose">
     <h2 id="pipeline">El pipeline</h2>
     <ol>
-      <li><strong>Ingesta.</strong> Cinco fuentes oficiales en la primera captura: CERT-EU, BOE, Comisión Europea, EASA y EUROCONTROL. Sin APIs de pago.</li>
+      <li><strong>Ingesta.</strong> Seis fuentes primarias activas: CERT-EU, JPCERT/CC, CERT.br, NCSC-UK, EASA y CERT-FR. Sin APIs de pago. La captura de descubrimiento usa Bing News RSS y se mantiene separada de la capa primaria.</li>
       <li><strong>Deduplicado.</strong> Primero por URL canónica; después por contenido. Dos piezas iguales no crean dos registros.</li>
       <li><strong>Contexto.</strong> Cada documento se clasifica por organismo, tipo, ámbito y utilidad documental. La clasificación no atribuye autoría.</li>
       <li><strong>Revisión humana.</strong> Verifico fecha, organismo, enlace, resumen y condiciones de reutilización. Si no hay base suficiente, se descarta.</li>

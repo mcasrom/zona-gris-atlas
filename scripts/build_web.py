@@ -88,6 +88,7 @@ def write_index_stats() -> None:
         "coordinates": sum(1 for e in events if e.get("lat") is not None and e.get("lon") is not None),
         "unlocated": sum(1 for e in events if e.get("lat") is None or e.get("lon") is None),
         "sources": len({s.get("url") for e in events for s in e.get("sources", []) if s.get("url")}),
+        "categories": len({e.get("category") for e in events if e.get("category")}),
     }
     page = WEB / "index.html"
     text = page.read_text(encoding="utf-8")
