@@ -168,5 +168,15 @@
     "status": "RECHAZADO",
     "note": "duplicado de AUTO-F62F44FA0F26, que tiene tres fuentes",
     "reviewed_at": "2026-11-29T17:39:31.097199+00:00"
+  },
+  "AUTO-FAA8D3011FA1": {
+    "status": "RECHAZADO",
+    "note": "guía/contexto para residentes; no es un incidente localizado",
+    "reviewed_at": "2026-11-29T18:35:00+00:00"
+  },
+  "AUTO-BC5AB8A792B1": {
+    "status": "RECHAZADO",
+    "note": "explicador/análisis de interrupciones GPS; no es un incidente con fecha y lugar verificables",
+    "reviewed_at": "2026-11-29T18:35:00+00:00"
   }
 }

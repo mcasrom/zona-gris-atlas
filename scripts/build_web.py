@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import json
 import re
+import sys
 from datetime import datetime, timezone
 from pathlib import Path
 from xml.sax.saxutils import escape
@@ -21,6 +22,8 @@ EVENTS_WEB = WEB / "assets" / "data" / "events.json"
 PRIMARY = ROOT / "data" / "events" / "primary" / "documents.json"
 PRIMARY_WEB = WEB / "assets" / "data" / "primary.json"
 SOURCE_STATUS = WEB / "assets" / "data" / "source_status.json"
+RELATIONS = WEB / "assets" / "data" / "relations.json"
+RELATIONS_CONFIG = ROOT / "data" / "event_relations.json"
 SITE_FACTS = WEB / "assets" / "data" / "site_facts.json"
 PUBLIC_INCIDENTS = ROOT / "data" / "quality" / "reviewed" / "public_incidentes.json"
 PUBLIC_INCIDENTS_WEB = WEB / "assets" / "data" / "incidentes.json"
@@ -183,7 +186,7 @@ def write_feed() -> None:
 
 
 def write_sitemap() -> None:
-    pages = ["", "mapa.html", "incidentes.html", "cobertura.html", "suscribirse.html", "en.html", "registros.html", "primarias.html", "metodologia.html", "limites.html", "fuentes.html", "privacidad.html", "avisos.html", "about.html", "baseline-aeropuertos.html", "gnss-n0.html", "grafo.html", "caso-moscu-aeropuertos.html"]
+    pages = ["", "mapa.html", "incidentes.html", "cobertura.html", "suscribirse.html", "en.html", "registros.html", "primarias.html", "metodologia.html", "limites.html", "fuentes.html", "privacidad.html", "avisos.html", "about.html", "baseline-aeropuertos.html", "gnss-n0.html", "grafo.html", "relaciones.html", "caso-moscu-aeropuertos.html"]
     today = datetime.now(timezone.utc).date().isoformat()
     rows = [
         '<?xml version="1.0" encoding="UTF-8"?>',
@@ -246,6 +249,8 @@ def main() -> int:
     write_public_incidents()
     write_index_stats()
     write_site_facts()
+    import subprocess
+    subprocess.run([sys.executable, str(ROOT / "scripts" / "build_relations.py"), "--events", str(EVENTS_WEB), "--config", str(RELATIONS_CONFIG), "--out", str(RELATIONS)], check=True)
     write_coverage()
     write_primary()
     write_feed()

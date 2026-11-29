@@ -1,0 +1,43 @@
+{
+  "generated_at": "2026-11-07T16:38:59.400639+00:00",
+  "groups": [
+    {
+      "id": "REL-2026-11-06-AMENAZAS",
+      "type": "coincidencia_temporal",
+      "label": "Amenazas de bomba del 6-nov-2026",
+      "note": "Misma fecha y categoría. No hay fuente que acredite coordinación, autoría común ni un mismo emisor.",
+      "events": [
+        {
+          "id": "EV-20261106-006",
+          "title": "Amenaza de bomba en el aeropuerto de Copenhague",
+          "date": "2026-11-06",
+          "status": "DOCUMENTADO"
+        },
+        {
+          "id": "EV-20261106-007",
+          "title": "Amenaza de bomba en un vuelo desde Praga",
+          "date": "2026-11-06",
+          "status": "DOCUMENTADO"
+        },
+        {
+          "id": "EV-20261106-008",
+          "title": "Amenaza de bomba en Malpensa",
+          "date": "2026-11-06",
+          "status": "DOCUMENTADO"
+        },
+        {
+          "id": "EV-20261106-009",
+          "title": "Cuatro vuelos sobre Francia afectados por amenazas de bomba",
+          "date": "2026-11-06",
+          "status": "DOCUMENTADO"
+        }
+      ]
+    }
+  ],
+  "counts": {
+    "groups": 1,
+    "events": 4,
+    "documental": 0
+  },
+  "limits": "Relaciones descriptivas: no implican coordinación, autoría ni intención. La coordinación acreditada requeriría evidencia independiente."
+}

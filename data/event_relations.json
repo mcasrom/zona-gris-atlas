@@ -1,0 +1,16 @@
+{
+  "groups": [
+    {
+      "id": "REL-2026-11-06-AMENAZAS",
+      "type": "coincidencia_temporal",
+      "label": "Amenazas de bomba del 6-nov-2026",
+      "event_ids": [
+        "EV-20261106-006",
+        "EV-20261106-007",
+        "EV-20261106-008",
+        "EV-20261106-009"
+      ],
+      "note": "Misma fecha y categoría. No hay fuente que acredite coordinación, autoría común ni un mismo emisor."
+    }
+  ]
+}
