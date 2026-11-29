@@ -1,7 +1,12 @@
+import importlib.util
 import json
 from pathlib import Path
 
-from scripts.build_site_facts import build
+ROOT = Path(__file__).resolve().parents[1]
+spec = importlib.util.spec_from_file_location("build_site_facts", ROOT / "scripts" / "build_site_facts.py")
+build_site_facts = importlib.util.module_from_spec(spec)
+assert spec.loader is not None
+spec.loader.exec_module(build_site_facts)
 
 
 def test_site_facts_counts(tmp_path: Path) -> None:
@@ -13,7 +18,7 @@ def test_site_facts_counts(tmp_path: Path) -> None:
             {"verification_status": "PENDIENTE", "category": "ciberataque", "sources": [{"url": "https://a"}]},
         ],
     }), encoding="utf-8")
-    facts = build(events, None, "0.1.1", "test")
+    facts = build_site_facts.build(events, None, "0.1.1", "test")
     assert facts["events"] == {
         "total": 2, "confirmed": 0, "documented": 1, "pending": 1,
         "categories": 2, "source_links": 2, "coordinates": 1, "unlocated": 1,
