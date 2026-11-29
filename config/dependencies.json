@@ -1,0 +1,13 @@
+{
+  "note": "Dependencias potenciales por categoría. Es un análisis de contexto, no un efecto observado ni una atribución.",
+  "categories": {
+    "drones_aeropuertos": ["aviación civil", "seguridad aeroportuaria", "logística aérea"],
+    "amenazas_bomba": ["aviación civil", "operaciones de terminal", "seguridad aeroportuaria"],
+    "ciberataque": ["servicios digitales", "cadena de suministro", "energía y refrigeración"],
+    "gnss": ["navegación aérea y marítima", "sincronización de redes", "logística"],
+    "cables_submarinos": ["telecomunicaciones", "conectividad internacional"],
+    "energia_telecom": ["suministro eléctrico", "telecomunicaciones"],
+    "proteccion_civil": ["respuesta de emergencia", "movilidad"],
+    "migracion_instrumentalizada": ["fronteras", "servicios sociales"]
+  }
+}

@@ -90,6 +90,7 @@
     addBlock(wrap, "Infraestructura", item.infrastructure);
     addBlock(wrap, "Consecuencias documentadas", item.consequences);
     if (item.gnss_type) addBlock(wrap, "Tipo GNSS", (item.gnss_label || item.gnss_type) + ". No implica autoría ni intensidad.");
+    if (item.dependencies && item.dependencies.length) addBlock(wrap, "Dependencias potenciales", item.dependencies.join(" · ") + ". Análisis por categoría; no es un efecto observado.");
     addBlock(wrap, "Límites y lectura", item.observations);
     addBlock(wrap, "Atribución", (item.attribution && item.attribution.note) || "Sin atribución pública verificable.");
     var src = document.createElement("div");

@@ -11,6 +11,8 @@ from collections import Counter
 from pathlib import Path
 from urllib.parse import urlsplit
 
+DEPENDENCIES = Path(__file__).resolve().parents[1] / "config" / "dependencies.json"
+
 
 def gnss_kind(event: dict) -> tuple[str | None, str | None]:
     if event.get("category") != "gnss":
@@ -31,6 +33,9 @@ def main() -> int:
     parser.add_argument("--out", type=Path, required=True)
     args = parser.parse_args()
     payload = json.loads(args.events.read_text(encoding="utf-8"))
+    dependencies = {}
+    if DEPENDENCIES.exists():
+        dependencies = json.loads(DEPENDENCIES.read_text(encoding="utf-8")).get("categories", {})
     rows = []
     for event in payload.get("events", []):
         sources = event.get("sources") or []
@@ -49,6 +54,7 @@ def main() -> int:
             "observations": event.get("observations"),
             "gnss_type": gnss_type,
             "gnss_label": gnss_label,
+            "dependencies": dependencies.get(event.get("category"), []),
             "event_date": event.get("event_date"),
             "published_at": event.get("published_at"),
             "category": event.get("category"),
