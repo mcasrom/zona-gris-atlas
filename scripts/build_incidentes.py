@@ -12,6 +12,19 @@ from pathlib import Path
 from urllib.parse import urlsplit
 
 
+def gnss_kind(event: dict) -> tuple[str | None, str | None]:
+    if event.get("category") != "gnss":
+        return None, None
+    text = " ".join(str(event.get(k) or "") for k in ("title", "description", "observations")).casefold()
+    if "spoof" in text:
+        return "spoofing", "Suplantación de señal"
+    if "jam" in text:
+        return "jamming", "Interferencia que bloquea o degrada"
+    if "interfer" in text:
+        return "interference", "Interferencia de origen no determinado"
+    return "unclassified", "Tipo no determinado en la fuente"
+
+
 def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("--events", type=Path, required=True)
@@ -21,6 +34,7 @@ def main() -> int:
     rows = []
     for event in payload.get("events", []):
         sources = event.get("sources") or []
+        gnss_type, gnss_label = gnss_kind(event)
         domains = Counter(
             (urlsplit(s.get("url") or "").hostname or "").lower().removeprefix("www.")
             for s in sources
@@ -33,6 +47,8 @@ def main() -> int:
             "infrastructure": event.get("infrastructure"),
             "consequences": event.get("consequences"),
             "observations": event.get("observations"),
+            "gnss_type": gnss_type,
+            "gnss_label": gnss_label,
             "event_date": event.get("event_date"),
             "published_at": event.get("published_at"),
             "category": event.get("category"),
