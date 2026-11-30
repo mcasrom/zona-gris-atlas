@@ -82,7 +82,7 @@ columnas con scroll propio** en escritorio y una columna en móvil. Los marcador
 solo aparecen cuando hay una ciudad o región documentada; los demás registros
 quedan en la lista. El mapa completo abre en **Todo** para no ocultar eventos
 históricos; los filtros de fecha son opcionales. La portada muestra todos los
-marcadores con coordenada (9 de 21 en la captura actual) y declara los 12 que
+marcadores con coordenada (10 de 23 en la captura actual) y declara los 13 que
 solo aparecen en la lista.
 
 La captura automática descarta análisis, previsiones, obras, posts virales,
@@ -95,7 +95,7 @@ el mismo `events.json` que el mapa, de modo que portada, mapa y API comparten un
 ## Estado actual
 
 - **Publicado en Hetzner:** `https://zonagris.pruebapublica.com`.
-- **Estado del registro público (29-nov):** **21 eventos**, **12 documentados** y **9 pendientes**, con mapa, matriz/API y fallback compartiendo el mismo total.
+- **Estado del registro público (30-nov):** **23 eventos**, **12 documentados** y **11 pendientes**, con mapa, matriz/API y fallback compartiendo el mismo total.
 - **Baseline de aeropuertos (capa separada):** **65 eventos / 24 meses**, **63 corroborados** y **2 documentados**; `data/baseline/airports-baseline-v1.7.json` congelado con SHA-256.
 - **N2 aeropuertos:** **57 eventos / 23 meses completos**; mediana 2, p90 5; solo **2025-12** (6) por encima. 2026-11 es parcial y queda fuera.
 - **Release actual:** consultar `current`; las releases anteriores se conservan para rollback.

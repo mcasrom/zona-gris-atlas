@@ -44,7 +44,7 @@ and one on mobile; markers only appear when a city or region is documented.
 ## Current state
 
 - **Live:** <https://zonagris.pruebapublica.com>.
-- **State (29 Nov):** 21 events · **12 documented** · **9 pending** · **9 located**. Map, matrix/API and no-JS fallback share the same total. `llms.txt` is published.
+- **State (30 Nov):** 23 events · **12 documented** · **11 pending** · **10 located**. Map, matrix/API and no-JS fallback share the same total. `llms.txt` is published.
 - **Automatic capture:** every 6 hours from Bing News RSS as discovery, plus a regional query matrix.
 - **Primary layer:** `/primarias.html` — CERT-EU, JPCERT/CC, CERT.br, NCSC-UK, EASA and CERT-FR; **162 documents**, not incidents.
 - **Coverage:** `/cobertura.html` — query scope, candidates and documented locations are separate.

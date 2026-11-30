@@ -1,3 +1,5 @@
+> **Captura posterior (30-nov):** tras la auditoría entraron 2 candidatos automáticos. Estado actual: **23 eventos · 12 documentados · 11 pendientes · 32 enlaces · 10 con coordenadas · 8 categorías**. No se promocionan; siguen como `PENDIENTE`.
+>
 # Auditoría S1 · 29-nov-2026
 
 **Objetivo:** cerrar la coherencia de la captura y separar candidatos de contexto, política o duplicados antes de ampliar el producto.
