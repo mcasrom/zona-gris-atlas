@@ -29,7 +29,7 @@ No hay duplicados exactos por `(fecha, aeropuerto, tipo)`, pero la reclasificaci
 ## Geografía
 
 - **60 de 65** registros no tienen país.
-- Solo hay país en 5: Jordania/Jersey, Alemania, Arabia Saudí, Israel, Dinamarca, Chequia, Italia y Francia (según la base; algunos campos no están normalizados).
+- Solo hay país en 5: Jersey, Alemania, Arabia Saudí, Israel, Dinamarca, Chequia, Italia y Francia (según la base; algunos campos no están normalizados).
 - Los aeropuertos más repetidos: Moscú (4), Bruselas (4), JFK, Jersey, Vilnius y Ben Gurion (3 cada uno).
 
 **Consecuencia:** la base sirve para contar episodios documentados, no para comparar países ni regiones. Completar país desde el aeropuerto es una tarea de metadatos, no de atribución.
