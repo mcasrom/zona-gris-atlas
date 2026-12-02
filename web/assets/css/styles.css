@@ -457,3 +457,32 @@ form[data-subscribe] button[type="submit"]:hover {
 .detail-block p { margin: 0; color: var(--text-2); line-height: 1.45; }
 .detail-source { display: block; color: var(--text-2); font-size: .78rem; margin-top: 5px; overflow-wrap: anywhere; }
 @media (max-width: 760px) { .incident-detail-body { grid-template-columns: 1fr; } }
+
+/* Corrección móvil 2-dic-2026: filtros y tabla no deben ensanchar la página. */
+@media (max-width:760px){
+  .incident-toolbar,.incident-filters,.incident-filters label{min-width:0;max-width:100%}
+  .incident-filters{display:grid;grid-template-columns:1fr;width:100%}
+  .incident-filters select,.incident-filters input,.incident-filters .btn{width:100%;max-width:100%;min-width:0}
+  .table-wrap{max-width:100%;overflow-x:auto}
+}
+
+/* Guardas móviles 2-dic-2026: nav, pie y tablas largas. */
+@media (max-width:760px){
+  .header-inner,.footer-grid,.footer-grid>*, .footer-links,.nav{min-width:0;max-width:100%}
+  .footer-links a,.nav a{white-space:normal;overflow-wrap:anywhere}
+  main div[style*="overflow:auto"]{max-width:100%;overflow-x:auto}
+}
+
+/* Tabla mensual: ancho mínimo dentro de un contenedor con scroll. */
+@media (max-width:760px){
+  main div[style*="overflow:auto"] table{min-width:900px;width:900px}
+}
+
+/* Pie y navegación en móvil: nada debe ensanchar la página. */
+@media (max-width:640px){
+  header .nav:not(.open){display:none!important}
+  .footer-grid,.footer-grid>*{min-width:0;max-width:100%}
+  footer .footer-links{display:flex;flex-wrap:wrap;width:100%;max-width:100%;overflow:hidden}
+  footer .footer-links a{white-space:normal;word-break:break-word;max-width:100%}
+  footer .kofi-link{width:auto;max-width:100%}
+}

@@ -31,6 +31,12 @@
   .incident-toolbar strong { color:#ffffff !important; }
   .incident-filters label, .incident-summary, .incident-table th { color:#c5ccd4 !important; }
   .incident-table th { background:#1a212a !important; }
+    @media (max-width:760px){
+    .incident-toolbar,.incident-filters,.incident-filters label{min-width:0;max-width:100%}
+    .incident-filters{display:grid;grid-template-columns:1fr;width:100%}
+    .incident-filters select,.incident-filters input,.incident-filters .btn{width:100%;max-width:100%;min-width:0}
+    .table-wrap{max-width:100%;overflow-x:auto}
+  }
   </style>
 </head>
 <body data-repo="https://github.com/mcasrom/zona-gris-atlas">
