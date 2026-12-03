@@ -29,10 +29,10 @@ El alojamiento registra peticiones HTTP como cualquier servidor. La aplicación 
 
 No se guardan direcciones IP en una base propia ni se cruzan con otros servicios.
 
-## Resumen semanal
+## Resumen mensual
 
 - **Dato:** email, fecha, página de origen y UTM. No se guarda la IP en la base.
-- **Finalidad:** enviar el resumen semanal.
+- **Finalidad:** enviar el resumen mensual.
 - **Base jurídica:** consentimiento; doble confirmación obligatoria.
 - **Conservación:** mientras la suscripción esté activa. Las solicitudes pendientes se borran a los 30 días.
 - **Baja:** enlace en cada correo; se marca como baja y no se vuelve a escribir.

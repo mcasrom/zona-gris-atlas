@@ -103,7 +103,7 @@ el mismo `events.json` que el mapa, de modo que portada, mapa y API comparten un
 - **Capa primaria:** `/primarias.html` · CERT-EU, JPCERT/CC, CERT.br, NCSC-UK, EASA y CERT-FR; **155 documentos**, no incidentes.
 - **Cobertura:** `/cobertura.html` · separa ámbito de consulta, candidatos y registros con ubicación documentada.
 - **Geolocalización:** `--geo-shadow` calcula sugerencias sin publicarlas; no está activa en producción.
-- **Resumen semanal:** `/suscribirse.html` · lista propia con doble opt-in, Resend y baja en un clic; no se mezcla con otras listas.
+- **Resumen mensual:** `/suscribirse.html` · lista propia con doble opt-in, Resend y baja en un clic; no se mezcla con otras listas.
 - **Automatización:** un fallo de captura no cambia `current`; las releases anteriores
   se conservan para rollback. La capa primaria falla de forma aislada: no tumba el mapa.
 
@@ -158,7 +158,7 @@ src/zonagris/ ingesta, deduplicado, clasificación, exportación y CLI
 eval/         métricas opcionales
 web/          HTML, CSS, JS, fuentes, mapa, incidentes, cobertura y primarias
 deploy/       systemd, nginx y Dockerfile
-scripts/      captura, capa primaria, resumen semanal, backup, build_web y OG
+scripts/      captura, capa primaria, resumen mensual, backup, build_web y OG
 ```
 
 ## Evaluación y criterios de salida
