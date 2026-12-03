@@ -1,0 +1,57 @@
+{
+  "generated_at": "2026-12-03T18:17:16.458059+00:00",
+  "version": "0.1.2",
+  "release": "20261203T181701Z",
+  "events": {
+    "total": 22,
+    "confirmed": 0,
+    "documented": 12,
+    "pending": 10,
+    "categories": 9,
+    "source_links": 31,
+    "coordinates": 9,
+    "unlocated": 13
+  },
+  "primary": {
+    "sources": 6,
+    "documents": 155,
+    "rows": [
+      {
+        "id": "cert-eu",
+        "name": "CERT-EU",
+        "ok": true,
+        "count": 10
+      },
+      {
+        "id": "jpcert",
+        "name": "JPCERT/CC",
+        "ok": true,
+        "count": 21
+      },
+      {
+        "id": "cert-br",
+        "name": "CERT.br",
+        "ok": true,
+        "count": 14
+      },
+      {
+        "id": "ncsc-uk",
+        "name": "NCSC-UK",
+        "ok": true,
+        "count": 20
+      },
+      {
+        "id": "easa",
+        "name": "EASA",
+        "ok": true,
+        "count": 50
+      },
+      {
+        "id": "cert-fr",
+        "name": "CERT-FR",
+        "ok": true,
+        "count": 40
+      }
+    ]
+  }
+}

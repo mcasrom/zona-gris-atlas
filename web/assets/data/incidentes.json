@@ -1,29 +1,40 @@
 {
-  "generated_at": null,
-  "count": 41,
+  "generated_at": "2026-12-03T18:17:16.458059+00:00",
+  "count": 22,
   "events": [
     {
-      "id": "CAN-2D34BCDA34",
-      "title": "Wave of bomb threats in Europe spreads from transport networks to media organizations",
-      "description": "A wave of bomb threats that has disrupted air travel in several European countries in recent days has now spread to media ...",
-      "event_date": "2026-11-07",
-      "published_at": "2026-11-07",
-      "category": "amenazas_bomba",
-      "category_label": "Amenazas de bomba y evacuaciones aeroportuarias",
+      "id": "AUTO-AF7C2AC13040",
+      "title": "GPS jamming hits northern Europe in two big November waves as Danish naval officer points mostly to Russia over Stockholm. Analyst says a ship may be behind that wave",
+      "description": "Analyst says GPS jamming over Stockholm came from a ship with its tracker off in the Baltic Sea. A Danish naval officer points to Russia.",
+      "infrastructure": "No especificada en la fuente",
+      "consequences": "No cuantificadas en la fuente",
+      "observations": "Registro automático: metadatos y resumen de la fuente; no implica confirmación oficial ni atribución. Revisar el enlace original.",
+      "gnss_type": "jamming",
+      "gnss_label": "Interferencia que bloquea o degrada",
+      "dependencies": [
+        "navegación aérea y marítima",
+        "sincronización de redes",
+        "logística"
+      ],
+      "event_date": "2026-12-02",
+      "published_at": "2026-12-02",
+      "category": "gnss",
+      "category_label": "Interferencias GNSS y navegación",
       "place": "No documentado",
       "country": null,
       "country_iso2": null,
       "verification_status": "PENDIENTE",
       "attribution": {
         "status": "none",
+        "claimed_by": null,
         "note": "No se atribuye autoría ni intención."
       },
       "sources": [
         {
-          "title": "Wave of bomb threats in Europe spreads from transport networks to media organizations",
-          "url": "https://sana.sy/en/international/2356655/",
+          "title": "GPS jamming hits northern Europe in two big November waves as Danish naval officer points mostly to Russia over Stockholm. Analyst says a ship may be behind that wave",
+          "url": "https://euromaidanpress.com/2026/12/02/gps-jamming-hits-northern-europe-in-two-big-november-waves-as-danish-naval-officer-points-mostly-to-russia-over-stockholm-analyst-says-a-ship-may-be-behind-that-wave/",
           "type": "news",
-          "published_at": "2026-11-07",
+          "published_at": "2026-12-02",
           "source": "Bing News RSS"
         }
       ],
@@ -32,108 +43,37 @@
       "record_type": "incident",
       "member_count": 1,
       "query_scope": "europe",
-      "note": "hecho canónico revisado; no incluye análisis ni informes"
+      "note": "ficha compartida con el mapa; pendiente de revisión humana cuando corresponda"
     },
     {
-      "id": "CAN-CA36E9556D",
-      "title": "Vienna airport targeted in Europe-wide bomb hoax threats",
-      "description": "Several flights across Europe were targeted with hoax bomb threats on Thursday, with one aircraft forced to make an emergency landing in Vienna.",
-      "event_date": "2026-11-07",
-      "published_at": "2026-11-07",
-      "category": "amenazas_bomba",
-      "category_label": "Amenazas de bomba y evacuaciones aeroportuarias",
-      "place": "Viena, Austria",
-      "country": "Austria",
-      "country_iso2": "AT",
-      "verification_status": "PENDIENTE",
-      "attribution": {
-        "status": "none",
-        "note": "No se atribuye autoría ni intención."
-      },
-      "sources": [
-        {
-          "title": "What to know about the hoax bomb threats that targeted flights in Europe",
-          "url": "https://www.msn.com/en-us/news/other/what-to-know-about-the-hoax-bomb-threats-that-targeted-flights-in-europe/ar-AA2gX8x6",
-          "type": "news",
-          "published_at": "2026-11-07",
-          "source": "Bing News RSS"
-        },
-        {
-          "title": "Vienna airport targeted in Europe-wide bomb hoax threats",
-          "url": "https://www.thelocal.at/20261107/vienna-airport-targeted-in-europe-wide-bomb-hoax-threats",
-          "type": "news",
-          "published_at": "2026-11-07",
-          "source": "Bing News RSS"
-        },
-        {
-          "title": "Inside wave of hoax bomb threats targeting European flights",
-          "url": "https://www.dailysabah.com/world/europe/inside-wave-of-hoax-bomb-threats-targeting-european-flights",
-          "type": "news",
-          "published_at": "2026-11-07",
-          "source": "Bing News RSS"
-        }
-      ],
-      "source_count": 3,
-      "independent_domains": 3,
-      "record_type": "incident",
-      "member_count": 3,
-      "query_scope": "europe",
-      "note": "hecho canónico revisado; no incluye análisis ni informes"
-    },
-    {
-      "id": "CAN-065C124D63",
-      "title": "Unverified fintech cyberattack reports highlight gaps in Nigeria’s threat-sharing framework",
-      "description": "Reports of cyberattacks targeting several Nigerian fintech companies have raised concerns about the industry’s cybersecurity preparedness and limited collaboration in ...",
-      "event_date": "2026-11-07",
-      "published_at": "2026-11-07",
-      "category": "ciberataque",
-      "category_label": "Amenazas de bomba y evacuaciones aeroportuarias",
+      "id": "AUTO-7DC34466E574",
+      "title": "Russian sabotage and Belarusian hybrid pressure: challenges for Poland and Europe",
+      "description": "Russian sabotage in Europe is intensifying, and Poland is among its most frequent targets. At the same time, migratory pressure on the Polish-Belarusian border has fallen sharply. The Polish ...",
+      "infrastructure": "No especificada en la fuente",
+      "consequences": "No cuantificadas en la fuente",
+      "observations": "Registro automático: metadatos y resumen de la fuente; no implica confirmación oficial ni atribución. Revisar el enlace original.",
+      "gnss_type": null,
+      "gnss_label": null,
+      "dependencies": [],
+      "event_date": "2026-12-02",
+      "published_at": "2026-12-02",
+      "category": "sabotaje_infraestructura",
+      "category_label": "Sabotaje e interrupciones de infraestructuras",
       "place": "No documentado",
       "country": null,
       "country_iso2": null,
       "verification_status": "PENDIENTE",
       "attribution": {
         "status": "none",
+        "claimed_by": null,
         "note": "No se atribuye autoría ni intención."
       },
       "sources": [
         {
-          "title": "Unverified fintech cyberattack reports highlight gaps in Nigeria’s threat-sharing framework",
-          "url": "https://businessday.ng/technology/article/unverified-fintech-cyberattack-reports-highlight-gaps-in-nigerias-threat-sharing-framework/",
+          "title": "Russian sabotage and Belarusian hybrid pressure: challenges for Poland and Europe",
+          "url": "https://defence24.com/defence-policy/russian-sabotage-and-belarusian-hybrid-pressure-challenges-for-poland-and-europe",
           "type": "news",
-          "published_at": "2026-11-07",
-          "source": "Bing News RSS"
-        }
-      ],
-      "source_count": 1,
-      "independent_domains": 1,
-      "record_type": "incident",
-      "member_count": 1,
-      "query_scope": "africa",
-      "note": "hecho canónico revisado; no incluye análisis ni informes"
-    },
-    {
-      "id": "CAN-AF5F0552A1",
-      "title": "How dozens of bomb threats caused flight chaos in Europe this week",
-      "description": "Whether the \"malicious hoax threats\" are linked and who they came from aren't clear, but analysts have some ideas.",
-      "event_date": "2026-11-07",
-      "published_at": "2026-11-07",
-      "category": "amenazas_bomba",
-      "category_label": "Amenazas de bomba y evacuaciones aeroportuarias",
-      "place": "No documentado",
-      "country": null,
-      "country_iso2": null,
-      "verification_status": "PENDIENTE",
-      "attribution": {
-        "status": "none",
-        "note": "No se atribuye autoría ni intención."
-      },
-      "sources": [
-        {
-          "title": "How dozens of bomb threats caused flight chaos in Europe this week",
-          "url": "https://www.msn.com/en-us/news/other/mapped-how-dozens-of-bomb-threats-caused-flight-chaos-in-europe-this-week/ar-AA2gWCCt",
-          "type": "news",
-          "published_at": "2026-11-07",
+          "published_at": "2026-12-02",
           "source": "Bing News RSS"
         }
       ],
@@ -142,14 +82,24 @@
       "record_type": "incident",
       "member_count": 1,
       "query_scope": "europe",
-      "note": "hecho canónico revisado; no incluye análisis ni informes"
+      "note": "ficha compartida con el mapa; pendiente de revisión humana cuando corresponda"
     },
     {
-      "id": "CAN-3A3072B4E9",
-      "title": "Rising airport drone alerts raise safety concerns",
-      "description": "Fuelled by cheaper prices and better technology, drone flights near airports pose a serious risk.",
-      "event_date": "2026-11-06",
-      "published_at": "2026-11-06",
+      "id": "AUTO-F67F607EEE89",
+      "title": "Dubai and Middle East flight disruption: airlines extend route suspensions to Saudi Arabia as the kingdom intercepts more attacks",
+      "description": "Flight disruptions across the Middle East continue this week amid ongoing tensions. Saudi Arabia has faced multiple attacks over ...",
+      "infrastructure": "No especificada en la fuente",
+      "consequences": "No cuantificadas en la fuente",
+      "observations": "Registro automático: metadatos y resumen de la fuente; no implica confirmación oficial ni atribución. Revisar el enlace original.",
+      "gnss_type": null,
+      "gnss_label": null,
+      "dependencies": [
+        "aviación civil",
+        "seguridad aeroportuaria",
+        "logística aérea"
+      ],
+      "event_date": "2026-12-01",
+      "published_at": "2026-12-01",
       "category": "drones_aeropuertos",
       "category_label": "Drones e incursiones en aeropuertos",
       "place": "No documentado",
@@ -158,14 +108,15 @@
       "verification_status": "PENDIENTE",
       "attribution": {
         "status": "none",
+        "claimed_by": null,
         "note": "No se atribuye autoría ni intención."
       },
       "sources": [
         {
-          "title": "Rising airport drone alerts raise safety concerns",
-          "url": "https://www.msn.com/en-us/news/other/rising-airport-drone-alerts-raise-safety-concerns/ar-AA2gWxOV",
+          "title": "Dubai and Middle East flight disruption: airlines extend route suspensions to Saudi Arabia as the kingdom intercepts more attacks",
+          "url": "https://www.cntravellerme.com/story/dubai-and-middle-east-flight-disruption-the-latest-airline-updates-amid-us-iran-ceasefire",
           "type": "news",
-          "published_at": "2026-11-06",
+          "published_at": "2026-12-01",
           "source": "Bing News RSS"
         }
       ],
@@ -173,62 +124,166 @@
       "independent_domains": 1,
       "record_type": "incident",
       "member_count": 1,
-      "query_scope": "europe",
-      "note": "hecho canónico revisado; no incluye análisis ni informes"
+      "query_scope": "middle_east",
+      "note": "ficha compartida con el mapa; pendiente de revisión humana cuando corresponda"
     },
     {
-      "id": "CAN-7341C68B58",
-      "title": "Fallo en Wiltshire interrumpe trenes de Londres a Devon",
-      "description": "Un fallo en la infraestructura ferroviaria de Wiltshire interrumpió los trenes entre Londres y Devon. La fuente no detalla la causa técnica.",
-      "event_date": "2026-11-06",
-      "published_at": "2026-11-06",
-      "category": "ferroviario",
-      "category_label": "Incidentes ferroviarios y aeroportuarios",
-      "place": "Tramo ferroviario de Wiltshire",
-      "country": "Reino Unido",
-      "country_iso2": "GB",
-      "verification_status": "DOCUMENTADO",
-      "attribution": {
-        "status": "none",
-        "note": "No se atribuye autoría ni intención."
-      },
-      "sources": [
-        {
-          "title": "RailAdvent · London to Devon trains disrupted after fault in Wiltshire",
-          "url": "https://www.railadvent.co.uk/2026/11/london-to-devon-trains-disrupted-after-fault-in-wiltshire.html",
-          "type": "news",
-          "published_at": "2026-11-06"
-        }
+      "id": "AUTO-DE370079F3E4",
+      "title": "Greece investigates cyberattack on ministries linked to Chinese hackers",
+      "description": "Greek authorities investigate a cyberattack on the foreign and justice ministries after cybersecurity officials identify possible links to a known Chinese hacking group ...",
+      "infrastructure": "No especificada en la fuente",
+      "consequences": "No cuantificadas en la fuente",
+      "observations": "Registro automático: metadatos y resumen de la fuente; no implica confirmación oficial ni atribución. Revisar el enlace original.",
+      "gnss_type": null,
+      "gnss_label": null,
+      "dependencies": [
+        "servicios digitales",
+        "cadena de suministro",
+        "energía y refrigeración"
       ],
-      "source_count": 1,
-      "independent_domains": 1,
-      "record_type": "incident",
-      "member_count": 1,
-      "query_scope": null,
-      "note": "hecho canónico revisado; no incluye análisis ni informes"
-    },
-    {
-      "id": "CAN-A1E2AFE9B8",
-      "title": "European Aviation Security Alerts: Flight Detours and Rail Travel Guide 2026",
-      "description": "Discover how coordinated mid-air security hoaxes affect European flights, airline rights under EC 261, and high-speed rail alternatives in late 2026.",
-      "event_date": "2026-11-06",
-      "published_at": "2026-11-06",
-      "category": "ferroviario",
-      "category_label": "Incidentes ferroviarios y aeroportuarios",
+      "event_date": "2026-12-01",
+      "published_at": "2026-12-01",
+      "category": "ciberataque",
+      "category_label": "Ciberataques contra infraestructuras y servicios",
       "place": "No documentado",
       "country": null,
       "country_iso2": null,
       "verification_status": "PENDIENTE",
       "attribution": {
         "status": "none",
+        "claimed_by": null,
         "note": "No se atribuye autoría ni intención."
       },
       "sources": [
         {
-          "title": "European Aviation Security Alerts: Flight Detours and Rail Travel Guide 2026",
-          "url": "https://www.nomadlawyer.org/europe-flight-security-threats-rail-travel-guide-2026",
+          "title": "Greece investigates cyberattack on ministries linked to Chinese hackers",
+          "url": "https://beinsure.com/news/greece-ministries-cyberattack-linked-to-chinese-hackers/",
           "type": "news",
-          "published_at": "2026-11-06",
+          "published_at": "2026-12-01",
+          "source": "Bing News RSS"
+        }
+      ],
+      "source_count": 1,
+      "independent_domains": 1,
+      "record_type": "incident",
+      "member_count": 1,
+      "query_scope": "china",
+      "note": "ficha compartida con el mapa; pendiente de revisión humana cuando corresponda"
+    },
+    {
+      "id": "AUTO-4FC12AF9315F",
+      "title": "Another undersea cable hit by a fault: PTA",
+      "description": "ISLAMABAD: The Pakistan Teleco­mmunication Auth­ority (PTA) on Tuesday announced that the submarine internet cable system PEACE had developed a shunt fault, or electrical short circuit, which was ...",
+      "infrastructure": "No especificada en la fuente",
+      "consequences": "No cuantificadas en la fuente",
+      "observations": "Registro automático: metadatos y resumen de la fuente; no implica confirmación oficial ni atribución. Revisar el enlace original.",
+      "gnss_type": null,
+      "gnss_label": null,
+      "dependencies": [
+        "telecomunicaciones",
+        "conectividad internacional"
+      ],
+      "event_date": "2026-12-01",
+      "published_at": "2026-12-01",
+      "category": "cables_submarinos",
+      "category_label": "Cables submarinos",
+      "place": "No documentado",
+      "country": null,
+      "country_iso2": null,
+      "verification_status": "PENDIENTE",
+      "attribution": {
+        "status": "none",
+        "claimed_by": null,
+        "note": "No se atribuye autoría ni intención."
+      },
+      "sources": [
+        {
+          "title": "Another undersea cable hit by a fault: PTA",
+          "url": "https://www.dawn.com/news/2048457",
+          "type": "news",
+          "published_at": "2026-12-01",
+          "source": "Bing News RSS"
+        }
+      ],
+      "source_count": 1,
+      "independent_domains": 1,
+      "record_type": "incident",
+      "member_count": 1,
+      "query_scope": "middle_east",
+      "note": "ficha compartida con el mapa; pendiente de revisión humana cuando corresponda"
+    },
+    {
+      "id": "AUTO-FFCA4F120E84",
+      "title": "The $500 Drone That Repriced the Sky",
+      "description": "On March 11, 2026, 25 drones attacked Gao airport in Mali, with a Russian air-defense system intercepting only 12 of the first wave.",
+      "infrastructure": "No especificada en la fuente",
+      "consequences": "No cuantificadas en la fuente",
+      "observations": "Registro automático: metadatos y resumen de la fuente; no implica confirmación oficial ni atribución. Revisar el enlace original.",
+      "gnss_type": null,
+      "gnss_label": null,
+      "dependencies": [
+        "aviación civil",
+        "seguridad aeroportuaria",
+        "logística aérea"
+      ],
+      "event_date": "2026-11-29",
+      "published_at": "2026-11-29",
+      "category": "drones_aeropuertos",
+      "category_label": "Drones e incursiones en aeropuertos",
+      "place": "No documentado",
+      "country": null,
+      "country_iso2": null,
+      "verification_status": "PENDIENTE",
+      "attribution": {
+        "status": "none",
+        "claimed_by": null,
+        "note": "No se atribuye autoría ni intención."
+      },
+      "sources": [
+        {
+          "title": "The $500 Drone That Repriced the Sky",
+          "url": "https://www.ainvest.com/news/500-drone-repriced-sky-2611/",
+          "type": "news",
+          "published_at": "2026-11-29",
+          "source": "Bing News RSS"
+        }
+      ],
+      "source_count": 1,
+      "independent_domains": 1,
+      "record_type": "incident",
+      "member_count": 1,
+      "query_scope": "africa",
+      "note": "ficha compartida con el mapa; pendiente de revisión humana cuando corresponda"
+    },
+    {
+      "id": "AUTO-BE03251C796A",
+      "title": "Europe's cross-border high-speed rail service hit by disruption, trains cancelled",
+      "description": "Eurostar services connecting London with Paris, Lille and Brussels faced widespread cancellations and delays on Sunday after an incident on the railway line between Lille and Brussels. Eight of 10 ...",
+      "infrastructure": "No especificada en la fuente",
+      "consequences": "No cuantificadas en la fuente",
+      "observations": "Registro automático: metadatos y resumen de la fuente; no implica confirmación oficial ni atribución. Revisar el enlace original.",
+      "gnss_type": null,
+      "gnss_label": null,
+      "dependencies": [],
+      "event_date": "2026-11-29",
+      "published_at": "2026-11-29",
+      "category": "ferroviario",
+      "category_label": "Incidentes ferroviarios y aeroportuarios",
+      "place": "Bruselas, Bélgica",
+      "country": "Bélgica",
+      "country_iso2": "BE",
+      "verification_status": "PENDIENTE",
+      "attribution": {
+        "status": "none",
+        "claimed_by": null,
+        "note": "No se atribuye autoría ni intención."
+      },
+      "sources": [
+        {
+          "title": "Europe's cross-border high-speed rail service hit by disruption, trains cancelled",
+          "url": "https://www.moneycontrol.com/world/europe-s-cross-border-high-speed-rail-service-hit-by-disruption-trains-cancelled-article-14091641.html",
+          "type": "news",
+          "published_at": "2026-11-29",
           "source": "Bing News RSS"
         }
       ],
@@ -237,12 +292,150 @@
       "record_type": "incident",
       "member_count": 1,
       "query_scope": "europe",
-      "note": "hecho canónico revisado; no incluye análisis ni informes"
+      "note": "ficha compartida con el mapa; pendiente de revisión humana cuando corresponda"
     },
     {
-      "id": "CAN-B180359A4F",
+      "id": "AUTO-8F2DCEEAF568",
+      "title": "College Board Suffers Suspected AI-Powered Cyberattack, Exposing Student Data",
+      "description": "The College Board, which administers the SAT college admissions exam in the United States, has confirmed a cyberattack that exposed personal information and aff ...",
+      "infrastructure": "No especificada en la fuente",
+      "consequences": "No cuantificadas en la fuente",
+      "observations": "Registro automático: metadatos y resumen de la fuente; no implica confirmación oficial ni atribución. Revisar el enlace original.",
+      "gnss_type": null,
+      "gnss_label": null,
+      "dependencies": [
+        "servicios digitales",
+        "cadena de suministro",
+        "energía y refrigeración"
+      ],
+      "event_date": "2026-11-29",
+      "published_at": "2026-11-29",
+      "category": "ciberataque",
+      "category_label": "Ciberataques contra infraestructuras y servicios",
+      "place": "No documentado",
+      "country": null,
+      "country_iso2": null,
+      "verification_status": "PENDIENTE",
+      "attribution": {
+        "status": "none",
+        "claimed_by": null,
+        "note": "No se atribuye autoría ni intención."
+      },
+      "sources": [
+        {
+          "title": "College Board Suffers Suspected AI-Powered Cyberattack, Exposing Student Data",
+          "url": "https://www.analyticsinsight.net/news/college-board-suffers-suspected-ai-powered-cyberattack-exposing-student-data",
+          "type": "news",
+          "published_at": "2026-11-29",
+          "source": "Bing News RSS"
+        }
+      ],
+      "source_count": 1,
+      "independent_domains": 1,
+      "record_type": "incident",
+      "member_count": 1,
+      "query_scope": "americas",
+      "note": "ficha compartida con el mapa; pendiente de revisión humana cuando corresponda"
+    },
+    {
+      "id": "AUTO-70480FDFF4FD",
+      "title": "Cyber Attack on UK Pension Systems: Services disrupted, repeated breach exposes ageing digital infrastructure in Europe",
+      "description": "The Department for Work and Pensions(DWP) of Britain confirmed a cyberattack on its digital systems and database ...",
+      "infrastructure": "No especificada en la fuente",
+      "consequences": "No cuantificadas en la fuente",
+      "observations": "Registro automático: metadatos y resumen de la fuente; no implica confirmación oficial ni atribución. Revisar el enlace original.",
+      "gnss_type": null,
+      "gnss_label": null,
+      "dependencies": [
+        "servicios digitales",
+        "cadena de suministro",
+        "energía y refrigeración"
+      ],
+      "event_date": "2026-11-29",
+      "published_at": "2026-11-29",
+      "category": "ciberataque",
+      "category_label": "Ciberataques contra infraestructuras y servicios",
+      "place": "No documentado",
+      "country": null,
+      "country_iso2": null,
+      "verification_status": "PENDIENTE",
+      "attribution": {
+        "status": "none",
+        "claimed_by": null,
+        "note": "No se atribuye autoría ni intención."
+      },
+      "sources": [
+        {
+          "title": "Cyber Attack on UK Pension Systems: Services disrupted, repeated breach exposes ageing digital infrastructure in Europe",
+          "url": "https://organiser.org/2026/11/29/429636/international/cyber-attack-on-uk-pension-systems-services-disrupted-repeated-breach-exposes-ageing-digital-infrastructure-in-europe/",
+          "type": "news",
+          "published_at": "2026-11-29",
+          "source": "Bing News RSS"
+        }
+      ],
+      "source_count": 1,
+      "independent_domains": 1,
+      "record_type": "incident",
+      "member_count": 1,
+      "query_scope": "europe",
+      "note": "ficha compartida con el mapa; pendiente de revisión humana cuando corresponda"
+    },
+    {
+      "id": "AUTO-70BF94EF174B",
+      "title": "ECtHR’s migration judgments a ‘devastating blow’ to absolute prohibition on torture, Amnesty International says",
+      "description": "Amnesty International on Tuesday condemned the European Court of Human Rights (ECtHR)'s judgments on cases involving instrumentalised migration and subsequent pushbacks, warning that they could ...",
+      "infrastructure": "No especificada en la fuente",
+      "consequences": "No cuantificadas en la fuente",
+      "observations": "Registro automático: metadatos y resumen de la fuente; no implica confirmación oficial ni atribución. Revisar el enlace original.",
+      "gnss_type": null,
+      "gnss_label": null,
+      "dependencies": [
+        "fronteras",
+        "servicios sociales"
+      ],
+      "event_date": "2026-11-27",
+      "published_at": "2026-11-27",
+      "category": "migracion_instrumentalizada",
+      "category_label": "Instrumentalización migratoria",
+      "place": "No documentado",
+      "country": null,
+      "country_iso2": null,
+      "verification_status": "PENDIENTE",
+      "attribution": {
+        "status": "none",
+        "claimed_by": null,
+        "note": "No se atribuye autoría ni intención."
+      },
+      "sources": [
+        {
+          "title": "ECtHR’s migration judgments a ‘devastating blow’ to absolute prohibition on torture, Amnesty International says",
+          "url": "https://www.jurist.org/news/2026/11/ecthrs-migration-judgments-a-devastating-blow-to-absolute-prohibition-on-torture-rights-group-says/",
+          "type": "news",
+          "published_at": "2026-11-27",
+          "source": "Bing News RSS"
+        }
+      ],
+      "source_count": 1,
+      "independent_domains": 1,
+      "record_type": "incident",
+      "member_count": 1,
+      "query_scope": "europe",
+      "note": "ficha compartida con el mapa; pendiente de revisión humana cuando corresponda"
+    },
+    {
+      "id": "EV-20261106-009",
       "title": "Cuatro vuelos sobre Francia afectados por amenazas de bomba",
       "description": "Cuatro vuelos que sobrevolaban Francia recibieron amenazas de bomba; las autoridades informaron de que no se confirmó la presencia de explosivos.",
+      "infrastructure": "Aeropuertos y espacio aéreo francés",
+      "consequences": "Vuelos afectados y revisiones; no se confirma explosivo.",
+      "observations": "Amenaza, no ataque confirmado. La ubicación es el espacio aéreo francés, no un aeropuerto único.",
+      "gnss_type": null,
+      "gnss_label": null,
+      "dependencies": [
+        "aviación civil",
+        "operaciones de terminal",
+        "seguridad aeroportuaria"
+      ],
       "event_date": "2026-11-06",
       "published_at": "2026-11-06",
       "category": "amenazas_bomba",
@@ -253,7 +446,8 @@
       "verification_status": "DOCUMENTADO",
       "attribution": {
         "status": "none",
-        "note": "No se atribuye autoría ni intención."
+        "claimed_by": null,
+        "note": "No se atribuye autoría."
       },
       "sources": [
         {
@@ -274,44 +468,64 @@
       "record_type": "incident",
       "member_count": 1,
       "query_scope": null,
-      "note": "hecho canónico revisado; no incluye análisis ni informes"
+      "note": "ficha compartida con el mapa; pendiente de revisión humana cuando corresponda"
     },
     {
-      "id": "CAN-B94895D0B3",
-      "title": "Bomb threats continue to target aircrafts across Europe",
-      "description": "The latest incidents follow a wave of bomb scares that affected at least 25 flights across Europe on Thursday. View on euronews ...",
+      "id": "EV-20261106-008",
+      "title": "Amenaza de bomba en Malpensa",
+      "description": "Una amenaza de bomba obligó a inmovilizar vuelos procedentes de Salónica y Oporto en el aeropuerto de Malpensa. No se confirma la presencia de explosivos.",
+      "infrastructure": "Aeropuerto de Malpensa",
+      "consequences": "Vuelos inmovilizados y revisados; no se confirma explosivo.",
+      "observations": "Amenaza, no ataque confirmado. Seguimiento: Artículo del 9-nov sobre la ola de inicios de noviembre (Roma y Malpensa); no es un incidente independiente. Se conserva como fuente de seguimiento del 6-nov.",
+      "gnss_type": null,
+      "gnss_label": null,
+      "dependencies": [
+        "aviación civil",
+        "operaciones de terminal",
+        "seguridad aeroportuaria"
+      ],
       "event_date": "2026-11-06",
       "published_at": "2026-11-06",
       "category": "amenazas_bomba",
       "category_label": "Amenazas de bomba y evacuaciones aeroportuarias",
-      "place": "No documentado",
-      "country": null,
-      "country_iso2": null,
-      "verification_status": "PENDIENTE",
+      "place": "Aeropuerto de Malpensa",
+      "country": "Italia",
+      "country_iso2": "IT",
+      "verification_status": "DOCUMENTADO",
       "attribution": {
         "status": "none",
-        "note": "No se atribuye autoría ni intención."
+        "claimed_by": null,
+        "note": "No se atribuye autoría."
       },
       "sources": [
         {
-          "title": "Bomb threats continue to target aircrafts across Europe",
-          "url": "https://www.msn.com/en-ae/news/other/bomb-threats-continue-to-target-aircrafts-across-europe/ar-AA2gS8yG",
+          "title": "Notizie · Bomb threat at Malpensa",
+          "url": "https://www.notizie.it/en/Bomb-threat-at-Malpensa%3B-flights-from-Thessaloniki-and-Porto-blocked./",
           "type": "news",
-          "published_at": "2026-11-06",
-          "source": "Bing News RSS"
+          "published_at": "2026-11-06"
         }
       ],
       "source_count": 1,
       "independent_domains": 1,
       "record_type": "incident",
       "member_count": 1,
-      "query_scope": "europe",
-      "note": "hecho canónico revisado; no incluye análisis ni informes"
+      "query_scope": null,
+      "note": "ficha compartida con el mapa; pendiente de revisión humana cuando corresponda"
     },
     {
-      "id": "CAN-3D50D6CA36",
+      "id": "EV-20261106-007",
       "title": "Amenaza de bomba en un vuelo desde Praga",
       "description": "Un vuelo procedente de Praga recibió una amenaza de bomba y aterrizó sin incidentes; las autoridades no confirmaron la presencia de explosivos.",
+      "infrastructure": "Aeropuerto de Praga-Václav Havel",
+      "consequences": "Aterrizaje de seguridad; no se confirma explosivo.",
+      "observations": "Amenaza comunicada, no ataque confirmado.",
+      "gnss_type": null,
+      "gnss_label": null,
+      "dependencies": [
+        "aviación civil",
+        "operaciones de terminal",
+        "seguridad aeroportuaria"
+      ],
       "event_date": "2026-11-06",
       "published_at": "2026-11-06",
       "category": "amenazas_bomba",
@@ -322,7 +536,8 @@
       "verification_status": "DOCUMENTADO",
       "attribution": {
         "status": "none",
-        "note": "No se atribuye autoría ni intención."
+        "claimed_by": null,
+        "note": "No se atribuye autoría."
       },
       "sources": [
         {
@@ -343,12 +558,22 @@
       "record_type": "incident",
       "member_count": 1,
       "query_scope": null,
-      "note": "hecho canónico revisado; no incluye análisis ni informes"
+      "note": "ficha compartida con el mapa; pendiente de revisión humana cuando corresponda"
     },
     {
-      "id": "CAN-66D2E1AEC9",
+      "id": "EV-20261106-006",
       "title": "Amenaza de bomba en el aeropuerto de Copenhague",
       "description": "El aeropuerto de Copenhague recibió una nueva amenaza de bomba en el contexto de una oleada europea. Se trata de una amenaza comunicada; no se confirma la presencia de explosivos ni un ataque.",
+      "infrastructure": "Aeropuerto de Copenhague-Kastrup",
+      "consequences": "Dispositivo de seguridad y perturbaciones; no se confirma explosivo.",
+      "observations": "Amenaza de bomba documentada; no se confirma explosivo ni ataque consumado.",
+      "gnss_type": null,
+      "gnss_label": null,
+      "dependencies": [
+        "aviación civil",
+        "operaciones de terminal",
+        "seguridad aeroportuaria"
+      ],
       "event_date": "2026-11-06",
       "published_at": "2026-11-06",
       "category": "amenazas_bomba",
@@ -359,7 +584,8 @@
       "verification_status": "DOCUMENTADO",
       "attribution": {
         "status": "none",
-        "note": "No se atribuye autoría ni intención."
+        "claimed_by": null,
+        "note": "No se atribuye autoría."
       },
       "sources": [
         {
@@ -380,30 +606,40 @@
       "record_type": "incident",
       "member_count": 1,
       "query_scope": null,
-      "note": "hecho canónico revisado; no incluye análisis ni informes"
+      "note": "ficha compartida con el mapa; pendiente de revisión humana cuando corresponda"
     },
     {
-      "id": "CAN-EB777A6471",
-      "title": "Amenaza de bomba en Malpensa",
-      "description": "Una amenaza de bomba obligó a inmovilizar vuelos procedentes de Salónica y Oporto en el aeropuerto de Malpensa. No se confirma la presencia de explosivos.",
-      "event_date": "2026-11-06",
-      "published_at": "2026-11-06",
-      "category": "amenazas_bomba",
-      "category_label": "Amenazas de bomba y evacuaciones aeroportuarias",
-      "place": "Aeropuerto de Malpensa",
-      "country": "Italia",
-      "country_iso2": "IT",
+      "id": "EV-20261106-010",
+      "title": "Evacuación por susto de seguridad en el aeropuerto Ben Gurion",
+      "description": "Un susto de seguridad provocó una evacuación en el aeropuerto Ben Gurion. La fuente no confirma un ataque ni la presencia de explosivos.",
+      "infrastructure": "Aeropuerto Ben Gurion",
+      "consequences": "Evacuación y respuesta de seguridad; no se confirma ataque.",
+      "observations": "Susto de seguridad, no ataque confirmado.",
+      "gnss_type": null,
+      "gnss_label": null,
+      "dependencies": [
+        "respuesta de emergencia",
+        "movilidad"
+      ],
+      "event_date": "2026-11-05",
+      "published_at": "2026-11-05",
+      "category": "proteccion_civil",
+      "category_label": "Alertas de seguridad civil y protección de infraestructuras",
+      "place": "Aeropuerto Ben Gurion",
+      "country": "Israel",
+      "country_iso2": "IL",
       "verification_status": "DOCUMENTADO",
       "attribution": {
         "status": "none",
-        "note": "No se atribuye autoría ni intención."
+        "claimed_by": null,
+        "note": "No se atribuye autoría."
       },
       "sources": [
         {
-          "title": "Notizie · Bomb threat at Malpensa",
-          "url": "https://www.notizie.it/en/Bomb-threat-at-Malpensa%3B-flights-from-Thessaloniki-and-Porto-blocked./",
+          "title": "Ynet · Panic at Ben Gurion Airport as security scare sparks emergency evacuation",
+          "url": "https://www.ynetnews.com/travel/article/hyqi4rtagl",
           "type": "news",
-          "published_at": "2026-11-06"
+          "published_at": "2026-11-05"
         }
       ],
       "source_count": 1,
@@ -411,44 +647,22 @@
       "record_type": "incident",
       "member_count": 1,
       "query_scope": null,
-      "note": "hecho canónico revisado; no incluye análisis ni informes"
+      "note": "ficha compartida con el mapa; pendiente de revisión humana cuando corresponda"
     },
     {
-      "id": "CAN-DD98099B72",
-      "title": "TSA's 'Drone Drone Drone' Post Hits 736K Views And A Six-Figure Threat",
-      "description": "TSA's 46-word 'drone' post says a no drone zone flight near an airport can cost hundreds of thousands. The FAA got there four times, never for one flight.",
-      "event_date": "2026-11-05",
-      "published_at": "2026-11-05",
-      "category": "drones_aeropuertos",
-      "category_label": "Drones e incursiones en aeropuertos",
-      "place": "No documentado",
-      "country": null,
-      "country_iso2": null,
-      "verification_status": "PENDIENTE",
-      "attribution": {
-        "status": "none",
-        "note": "No se atribuye autoría ni intención."
-      },
-      "sources": [
-        {
-          "title": "TSA's 'Drone Drone Drone' Post Hits 736K Views And A Six-Figure Threat",
-          "url": "https://dronexl.co/2026/11/05/tsa-drone-drone-drone-post-airport-no-drone-zone-fines/",
-          "type": "news",
-          "published_at": "2026-11-05",
-          "source": "Bing News RSS"
-        }
-      ],
-      "source_count": 1,
-      "independent_domains": 1,
-      "record_type": "incident",
-      "member_count": 1,
-      "query_scope": "americas",
-      "note": "hecho canónico revisado; no incluye análisis ni informes"
-    },
-    {
-      "id": "CAN-9D60B6B951",
+      "id": "EV-20261106-004",
       "title": "Reivindicación de ataque con dron contra el aeropuerto de Dammam",
       "description": "Los hutíes reivindicaron un ataque con dron contra el aeropuerto Rey Fahd; la coalición saudí afirmó haber interceptado un misil y un dron. No hay confirmación independiente del impacto.",
+      "infrastructure": "Aeropuerto Rey Fahd, Dammam",
+      "consequences": "Interceptación comunicada por la coalición; impacto no confirmado de forma independiente.",
+      "observations": "Distinguir reivindicación de ataque de impacto confirmado.",
+      "gnss_type": null,
+      "gnss_label": null,
+      "dependencies": [
+        "aviación civil",
+        "seguridad aeroportuaria",
+        "logística aérea"
+      ],
       "event_date": "2026-11-05",
       "published_at": "2026-11-05",
       "category": "drones_aeropuertos",
@@ -458,8 +672,9 @@
       "country_iso2": "SA",
       "verification_status": "DOCUMENTADO",
       "attribution": {
-        "status": "none",
-        "note": "No se atribuye autoría ni intención."
+        "status": "claimed",
+        "claimed_by": "Ansar Allah (hutíes)",
+        "note": "Reivindicación no verificada independientemente; no se atribuye responsabilidad más allá de la reivindicación."
       },
       "sources": [
         {
@@ -480,12 +695,22 @@
       "record_type": "incident",
       "member_count": 1,
       "query_scope": null,
-      "note": "hecho canónico revisado; no incluye análisis ni informes"
+      "note": "ficha compartida con el mapa; pendiente de revisión humana cuando corresponda"
     },
     {
-      "id": "CAN-4E4AA13818",
+      "id": "EV-20261106-001",
       "title": "Investigación por un intento de ataque con dron en Leipzig/Halle",
       "description": "La policía federal alemana investiga un intento de ataque con dron contra el aeropuerto de Leipzig/Halle y busca a una persona relacionada. La fuente no permite atribuir autoría ni confirmar la carga del aparato.",
+      "infrastructure": "Aeropuerto de Leipzig/Halle",
+      "consequences": "Investigación policial y búsqueda de una persona; no se documentan daños personales en la fuente consultada.",
+      "observations": "Investigación policial; el incidente está documentado, pero no se eleva a ataque confirmado ni se atribuye autoría.",
+      "gnss_type": null,
+      "gnss_label": null,
+      "dependencies": [
+        "aviación civil",
+        "seguridad aeroportuaria",
+        "logística aérea"
+      ],
       "event_date": "2026-11-05",
       "published_at": "2026-11-06",
       "category": "drones_aeropuertos",
@@ -496,7 +721,8 @@
       "verification_status": "DOCUMENTADO",
       "attribution": {
         "status": "none",
-        "note": "No se atribuye autoría ni intención."
+        "claimed_by": null,
+        "note": "No se atribuye autoría sin evidencia independiente."
       },
       "sources": [
         {
@@ -517,344 +743,22 @@
       "record_type": "incident",
       "member_count": 1,
       "query_scope": null,
-      "note": "hecho canónico revisado; no incluye análisis ni informes"
+      "note": "ficha compartida con el mapa; pendiente de revisión humana cuando corresponda"
     },
     {
-      "id": "CAN-D75A174B94",
-      "title": "From Drones to Bomb Hoaxes: Is Europe’s Civil Aviation Facing a New Form of Hybrid Warfare?",
-      "description": "A wave of false bomb threats has triggered flight diversions, emergency procedures and fighter jet scrambles across Europe, raising questions about a ...",
-      "event_date": "2026-11-05",
-      "published_at": "2026-11-05",
-      "category": "drones_aeropuertos",
-      "category_label": "Drones e incursiones en aeropuertos",
-      "place": "No documentado",
-      "country": null,
-      "country_iso2": null,
-      "verification_status": "PENDIENTE",
-      "attribution": {
-        "status": "none",
-        "note": "No se atribuye autoría ni intención."
-      },
-      "sources": [
-        {
-          "title": "From Drones to Bomb Hoaxes: Is Europe’s Civil Aviation Facing a New Form of Hybrid Warfare?",
-          "url": "https://theaviationist.com/2026/11/05/from-drones-to-bomb-hoaxes/",
-          "type": "news",
-          "published_at": "2026-11-05",
-          "source": "Bing News RSS"
-        }
-      ],
-      "source_count": 1,
-      "independent_domains": 1,
-      "record_type": "incident",
-      "member_count": 1,
-      "query_scope": "europe",
-      "note": "hecho canónico revisado; no incluye análisis ni informes"
-    },
-    {
-      "id": "CAN-9A8A96D7A9",
-      "title": "Fallo de señalización interrumpe trenes en Birmingham",
-      "description": "Un fallo de señalización causó interrupciones entre las estaciones de University y Five Ways, en Birmingham. No se documenta causa intencionada.",
-      "event_date": "2026-11-05",
-      "published_at": "2026-11-05",
-      "category": "ferroviario",
-      "category_label": "Incidentes ferroviarios y aeroportuarios",
-      "place": "Entre University y Five Ways",
-      "country": "Reino Unido",
-      "country_iso2": "GB",
-      "verification_status": "DOCUMENTADO",
-      "attribution": {
-        "status": "none",
-        "note": "No se atribuye autoría ni intención."
-      },
-      "sources": [
-        {
-          "title": "Express & Star · Signalling fault causes train disruption",
-          "url": "https://www.expressandstar.com/news/birmingham/train-disruption-between-university-and-five-ways-9331206",
-          "type": "news",
-          "published_at": "2026-11-05"
-        }
-      ],
-      "source_count": 1,
-      "independent_domains": 1,
-      "record_type": "incident",
-      "member_count": 1,
-      "query_scope": null,
-      "note": "hecho canónico revisado; no incluye análisis ni informes"
-    },
-    {
-      "id": "CAN-EA3633C2CE",
-      "title": "Evacuación por susto de seguridad en el aeropuerto Ben Gurion",
-      "description": "Un susto de seguridad provocó una evacuación en el aeropuerto Ben Gurion. La fuente no confirma un ataque ni la presencia de explosivos.",
-      "event_date": "2026-11-05",
-      "published_at": "2026-11-05",
-      "category": "proteccion_civil",
-      "category_label": "Alertas de seguridad civil y protección de infraestructuras",
-      "place": "Aeropuerto Ben Gurion",
-      "country": "Israel",
-      "country_iso2": "IL",
-      "verification_status": "DOCUMENTADO",
-      "attribution": {
-        "status": "none",
-        "note": "No se atribuye autoría ni intención."
-      },
-      "sources": [
-        {
-          "title": "Ynet · Panic at Ben Gurion Airport as security scare sparks emergency evacuation",
-          "url": "https://www.ynetnews.com/travel/article/hyqi4rtagl",
-          "type": "news",
-          "published_at": "2026-11-05"
-        }
-      ],
-      "source_count": 1,
-      "independent_domains": 1,
-      "record_type": "incident",
-      "member_count": 1,
-      "query_scope": null,
-      "note": "hecho canónico revisado; no incluye análisis ni informes"
-    },
-    {
-      "id": "CAN-39B10F371F",
-      "title": "Dual-Use Sky Net: China Mobilizes Automotive Supply Chains and Airspace Reform to Build Militarized Drone Industrial Base",
-      "description": "China is executing a sweeping national push to expand its low-altitude economy, leveraging civilian automotive assembly lines, deep-tier airspace ... - ...",
-      "event_date": "2026-11-05",
-      "published_at": "2026-11-05",
-      "category": "drones_aeropuertos",
-      "category_label": "Drones e incursiones en aeropuertos",
-      "place": "No documentado",
-      "country": null,
-      "country_iso2": null,
-      "verification_status": "PENDIENTE",
-      "attribution": {
-        "status": "none",
-        "note": "No se atribuye autoría ni intención."
-      },
-      "sources": [
-        {
-          "title": "Dual-Use Sky Net: China Mobilizes Automotive Supply Chains and Airspace Reform to Build Militarized Drone Industrial Base",
-          "url": "https://www.chinatechnews.com/2026/11/06/132060-dual-use-sky-net-china-mobilizes-automotive-supply-chains-and-airspace-reform-to-build-militarized-drone-industrial-base",
-          "type": "news",
-          "published_at": "2026-11-05",
-          "source": "Bing News RSS"
-        }
-      ],
-      "source_count": 1,
-      "independent_domains": 1,
-      "record_type": "incident",
-      "member_count": 1,
-      "query_scope": "china",
-      "note": "hecho canónico revisado; no incluye análisis ni informes"
-    },
-    {
-      "id": "CAN-86B499BEA5",
-      "title": "Bomb threats affect at least 25 flights, leading to emergency landings at several European airports",
-      "description": "A series of hoax ‌bomb threats hit European airlines from Ireland to Bulgaria on Thursday morning for the second time this week, with some of at least 25 affected flights making unplanned landings or ...",
-      "event_date": "2026-11-05",
-      "published_at": "2026-11-05",
-      "category": "amenazas_bomba",
-      "category_label": "Amenazas de bomba y evacuaciones aeroportuarias",
-      "place": "No documentado",
-      "country": null,
-      "country_iso2": null,
-      "verification_status": "PENDIENTE",
-      "attribution": {
-        "status": "none",
-        "note": "No se atribuye autoría ni intención."
-      },
-      "sources": [
-        {
-          "title": "Bomb threats affect at least 25 flights, leading to emergency landings at several European airports",
-          "url": "https://ici.radio-canada.ca/rci/en/news/2298552/bomb-threats-affect-at-least-25-flights-leading-to-emergency-landings-at-several-european-airports",
-          "type": "news",
-          "published_at": "2026-11-05",
-          "source": "Bing News RSS"
-        }
-      ],
-      "source_count": 1,
-      "independent_domains": 1,
-      "record_type": "incident",
-      "member_count": 1,
-      "query_scope": "europe",
-      "note": "hecho canónico revisado; no incluye análisis ni informes"
-    },
-    {
-      "id": "CAN-01792C6E1F",
-      "title": "Bomb hoaxes across Europe disrupt flights as two UK airports also receive threats",
-      "description": "At least 21 flights have been affected on Thursday, following similar disruption on Tuesday. Some flights were escorted by military jets and diverted.",
-      "event_date": "2026-11-05",
-      "published_at": "2026-11-05",
-      "category": "amenazas_bomba",
-      "category_label": "Amenazas de bomba y evacuaciones aeroportuarias",
-      "place": "No documentado",
-      "country": null,
-      "country_iso2": null,
-      "verification_status": "PENDIENTE",
-      "attribution": {
-        "status": "none",
-        "note": "No se atribuye autoría ni intención."
-      },
-      "sources": [
-        {
-          "title": "Bomb hoaxes across Europe disrupt flights as two UK airports also receive threats",
-          "url": "https://www.bbc.com/news/live/cwjdmnrg94ezt?page=3",
-          "type": "news",
-          "published_at": "2026-11-05",
-          "source": "Bing News RSS"
-        }
-      ],
-      "source_count": 1,
-      "independent_domains": 1,
-      "record_type": "incident",
-      "member_count": 1,
-      "query_scope": "europe",
-      "note": "hecho canónico revisado; no incluye análisis ni informes"
-    },
-    {
-      "id": "CAN-44E1C53A96",
-      "title": "3rd wave of bomb threats in Europe; flights disrupted again",
-      "description": "A new wave of bomb threats against passenger flights in Europe disrupted airport operations and air routes for the third time in a week.",
-      "event_date": "2026-11-05",
-      "published_at": "2026-11-07",
-      "category": "amenazas_bomba",
-      "category_label": "Amenazas de bomba y evacuaciones aeroportuarias",
-      "place": "No documentado",
-      "country": null,
-      "country_iso2": null,
-      "verification_status": "PENDIENTE",
-      "attribution": {
-        "status": "none",
-        "note": "No se atribuye autoría ni intención."
-      },
-      "sources": [
-        {
-          "title": "3rd wave of bomb threats in Europe; flights disrupted again",
-          "url": "https://en.abna24.com/news/1887423/3rd-wave-of-bomb-threats-in-Europe-flights-disrupted-again",
-          "type": "news",
-          "published_at": "2026-11-07",
-          "source": "Bing News RSS"
-        },
-        {
-          "title": "Bomb threats disrupt flights at multiple European airports",
-          "url": "https://english.ajel.sa/world/2etthdcw1",
-          "type": "news",
-          "published_at": "2026-11-06",
-          "source": "Bing News RSS"
-        },
-        {
-          "title": "Europe flight bomb threats: Multiple planes diverted and airports disrupted",
-          "url": "https://www.europesays.com/3354674/",
-          "type": "news",
-          "published_at": "2026-11-05",
-          "source": "Bing News RSS"
-        }
-      ],
-      "source_count": 3,
-      "independent_domains": 3,
-      "record_type": "incident",
-      "member_count": 3,
-      "query_scope": "europe",
-      "note": "hecho canónico revisado; no incluye análisis ni informes"
-    },
-    {
-      "id": "CAN-D344A99B3F",
-      "title": "SBI cyberattack customer data leak | SBI says no business disruption after ‘cyberattack’ bares 3,897 customer records to dark web",
-      "description": "State Bank of India (SBI) on Wednesday said it is investigating the cyberattack that exposed 3,897 customer records containing personally identifiable ...",
-      "event_date": "2026-11-04",
-      "published_at": "2026-11-04",
-      "category": "ciberataque",
-      "category_label": "Ciberataques contra infraestructuras y servicios",
-      "place": "No documentado",
-      "country": null,
-      "country_iso2": null,
-      "verification_status": "PENDIENTE",
-      "attribution": {
-        "status": "none",
-        "note": "No se atribuye autoría ni intención."
-      },
-      "sources": [
-        {
-          "title": "SBI cyberattack customer data leak | SBI says no business disruption after ‘cyberattack’ bares 3,897 customer records to dark web",
-          "url": "https://www.europesays.com/3352439/",
-          "type": "news",
-          "published_at": "2026-11-04",
-          "source": "Bing News RSS"
-        }
-      ],
-      "source_count": 1,
-      "independent_domains": 1,
-      "record_type": "incident",
-      "member_count": 1,
-      "query_scope": "asia",
-      "note": "hecho canónico revisado; no incluye análisis ni informes"
-    },
-    {
-      "id": "CAN-2DC05B5E11",
-      "title": "Netherlands Integrates Live Station Lift Alerts into Rail Itineraries as Europe Advances Accessible Travel Tech",
-      "description": "Dutch rail operator NS embeds real-time lift outage alerts into journey planning, setting a benchmark for accessible travel technology across Northern Europe.",
-      "event_date": "2026-11-04",
-      "published_at": "2026-11-04",
-      "category": "ferroviario",
-      "category_label": "Incidentes ferroviarios y aeroportuarios",
-      "place": "No documentado",
-      "country": null,
-      "country_iso2": null,
-      "verification_status": "PENDIENTE",
-      "attribution": {
-        "status": "none",
-        "note": "No se atribuye autoría ni intención."
-      },
-      "sources": [
-        {
-          "title": "Netherlands Integrates Live Station Lift Alerts into Rail Itineraries as Europe Advances Accessible Travel Tech",
-          "url": "https://www.nomadlawyer.org/netherlands-accessible-rail-travel-live-lift-updates-prorail-ns-europe-2026",
-          "type": "news",
-          "published_at": "2026-11-04",
-          "source": "Bing News RSS"
-        }
-      ],
-      "source_count": 1,
-      "independent_domains": 1,
-      "record_type": "incident",
-      "member_count": 1,
-      "query_scope": "europe",
-      "note": "hecho canónico revisado; no incluye análisis ni informes"
-    },
-    {
-      "id": "CAN-02C03F489E",
-      "title": "Japan to seek software vulnerability data from US AI firms amid cyberattack surge, Nikkei reports",
-      "description": "Nov 5 (Reuters) - Japan plans to seek earlier access to information on undisclosed software vulnerabilities from US artificial intelligence developers and other overseas technology firms as it moves ...",
-      "event_date": "2026-11-04",
-      "published_at": "2026-11-04",
-      "category": "ciberataque",
-      "category_label": "Ciberataques contra infraestructuras y servicios",
-      "place": "No documentado",
-      "country": null,
-      "country_iso2": null,
-      "verification_status": "PENDIENTE",
-      "attribution": {
-        "status": "none",
-        "note": "No se atribuye autoría ni intención."
-      },
-      "sources": [
-        {
-          "title": "Japan to seek software vulnerability data from US AI firms amid cyberattack surge, Nikkei reports",
-          "url": "https://www.msn.com/en-us/news/other/japan-to-seek-software-vulnerability-data-from-us-ai-firms-amid-cyberattack-surge-nikkei-reports/ar-AA2gLqx1",
-          "type": "news",
-          "published_at": "2026-11-04",
-          "source": "Bing News RSS"
-        }
-      ],
-      "source_count": 1,
-      "independent_domains": 1,
-      "record_type": "incident",
-      "member_count": 1,
-      "query_scope": "asia",
-      "note": "hecho canónico revisado; no incluye análisis ni informes"
-    },
-    {
-      "id": "CAN-25108625DE",
+      "id": "EV-20261106-020",
       "title": "Interferencias GPS a gran escala en el flanco este de la OTAN",
       "description": "Se detectaron interferencias GPS a gran escala a lo largo de la frontera este de la OTAN. La fuente no atribuye autoría ni identifica un único emisor.",
+      "infrastructure": "Navegación por satélite y espacio aéreo",
+      "consequences": "Afectación de señal GNSS; alcance operativo no cuantificado.",
+      "observations": "Sin coordenada única: el evento es regional.",
+      "gnss_type": "interference",
+      "gnss_label": "Interferencia de origen no determinado",
+      "dependencies": [
+        "navegación aérea y marítima",
+        "sincronización de redes",
+        "logística"
+      ],
       "event_date": "2026-11-04",
       "published_at": "2026-11-04",
       "category": "gnss",
@@ -865,7 +769,8 @@
       "verification_status": "DOCUMENTADO",
       "attribution": {
         "status": "none",
-        "note": "No se atribuye autoría ni intención."
+        "claimed_by": null,
+        "note": "No se atribuye autoría."
       },
       "sources": [
         {
@@ -880,80 +785,22 @@
       "record_type": "incident",
       "member_count": 1,
       "query_scope": null,
-      "note": "hecho canónico revisado; no incluye análisis ni informes"
+      "note": "ficha compartida con el mapa; pendiente de revisión humana cuando corresponda"
     },
     {
-      "id": "CAN-D329CA0CEA",
-      "title": "Incidente de emergencia interrumpe trenes entre Manchester Piccadilly y el aeropuerto",
-      "description": "Un incidente de emergencia en una estación obligó a detener los trenes entre Manchester Piccadilly y el aeropuerto. La fuente no confirma la causa del incidente.",
-      "event_date": "2026-11-04",
-      "published_at": "2026-11-04",
-      "category": "ferroviario",
-      "category_label": "Incidentes ferroviarios y aeroportuarios",
-      "place": "Manchester Piccadilly",
-      "country": "Reino Unido",
-      "country_iso2": "GB",
-      "verification_status": "DOCUMENTADO",
-      "attribution": {
-        "status": "none",
-        "note": "No se atribuye autoría ni intención."
-      },
-      "sources": [
-        {
-          "title": "Mirror · Manchester airport trains disrupted after emergency incident",
-          "url": "https://www.mirror.co.uk/news/uk-news/manchester-airport-trains-disruption-mauldeth-37844592",
-          "type": "news",
-          "published_at": "2026-11-04"
-        }
-      ],
-      "source_count": 1,
-      "independent_domains": 1,
-      "record_type": "incident",
-      "member_count": 1,
-      "query_scope": null,
-      "note": "hecho canónico revisado; no incluye análisis ni informes"
-    },
-    {
-      "id": "CAN-135F3B5466",
-      "title": "Ciberataque contra la cadena de frío del servicio de sangre francés",
-      "description": "Un ciberataque afectó a sistemas de refrigeración de almacenes de sangre en Francia. La fuente no documenta daños a personas; el incidente se centra en la cadena de frío.",
-      "event_date": "2026-11-04",
-      "published_at": "2026-11-04",
-      "category": "ciberataque",
-      "category_label": "Ciberataques contra infraestructuras y servicios",
-      "place": "Servicio Nacional de Sangre (Francia)",
-      "country": "Francia",
-      "country_iso2": "FR",
-      "verification_status": "DOCUMENTADO",
-      "attribution": {
-        "status": "none",
-        "note": "No se atribuye autoría ni intención."
-      },
-      "sources": [
-        {
-          "title": "The Guardian · French blood banks hacked",
-          "url": "https://www.theguardian.com/technology/2026/nov/04/france-national-blood-service-hack-cyber-attack-europe",
-          "type": "news",
-          "published_at": "2026-11-04"
-        },
-        {
-          "title": "France 24 · French blood banks foil new cyberattack",
-          "url": "https://www.france24.com/en/france/20261104-french-blood-banks-foil-new-cyberattack-targeting-refrigerators",
-          "type": "news",
-          "published_at": "2026-11-04"
-        }
-      ],
-      "source_count": 2,
-      "independent_domains": 2,
-      "record_type": "incident",
-      "member_count": 1,
-      "query_scope": null,
-      "note": "hecho canónico revisado; no incluye análisis ni informes"
-    },
-    {
-      "id": "CAN-4E921B931C",
+      "id": "EV-20261106-012",
       "title": "Ciberataque borra datos en la nube del proveedor ruso Beget",
       "description": "Un ciberataque eliminó datos alojados en la nube del proveedor ruso Beget. La fuente no permite atribuir autoría ni determinar el alcance total.",
+      "infrastructure": "Proveedor de hosting y servicios cloud",
+      "consequences": "Pérdida de datos comunicada; alcance no verificado.",
+      "observations": "No se asigna una ubicación física única.",
+      "gnss_type": null,
+      "gnss_label": null,
+      "dependencies": [
+        "servicios digitales",
+        "cadena de suministro",
+        "energía y refrigeración"
+      ],
       "event_date": "2026-11-04",
       "published_at": "2026-11-04",
       "category": "ciberataque",
@@ -964,7 +811,8 @@
       "verification_status": "DOCUMENTADO",
       "attribution": {
         "status": "none",
-        "note": "No se atribuye autoría ni intención."
+        "claimed_by": null,
+        "note": "No se atribuye autoría."
       },
       "sources": [
         {
@@ -979,330 +827,76 @@
       "record_type": "incident",
       "member_count": 1,
       "query_scope": null,
-      "note": "hecho canónico revisado; no incluye análisis ni informes"
+      "note": "ficha compartida con el mapa; pendiente de revisión humana cuando corresponda"
     },
     {
-      "id": "CAN-503F0BF842",
-      "title": "China-linked hackers deploy AI to hit 200+ targets across 14 countries",
-      "description": "Global cybersecurity corporation CrowdStrike said on Dec. 4 that the China-linked hacking group \"VAPOR PANDA\" used the China-made AI model DeepSeek and the AI tool ARTEX to attack at least 200 ...",
+      "id": "EV-20261106-011",
+      "title": "Ciberataque contra la cadena de frío del servicio de sangre francés",
+      "description": "Un ciberataque afectó a sistemas de refrigeración de almacenes de sangre en Francia. La fuente no documenta daños a personas; el incidente se centra en la cadena de frío.",
+      "infrastructure": "Servicio Nacional de Sangre y cadena de frío",
+      "consequences": "Afectación de sistemas de refrigeración; alcance no cuantificado en la fuente.",
+      "observations": "No se documenta impacto sanitario directo.",
+      "gnss_type": null,
+      "gnss_label": null,
+      "dependencies": [
+        "servicios digitales",
+        "cadena de suministro",
+        "energía y refrigeración"
+      ],
       "event_date": "2026-11-04",
       "published_at": "2026-11-04",
       "category": "ciberataque",
       "category_label": "Ciberataques contra infraestructuras y servicios",
-      "place": "No documentado",
-      "country": null,
-      "country_iso2": null,
-      "verification_status": "PENDIENTE",
-      "attribution": {
-        "status": "none",
-        "note": "No se atribuye autoría ni intención."
-      },
-      "sources": [
-        {
-          "title": "China-linked hackers deploy AI to hit 200+ targets across 14 countries",
-          "url": "https://biz.chosun.com/en/en-it/2026/11/04/Q22E23JWXBARHKGEWUR7QCUOBQ/",
-          "type": "news",
-          "published_at": "2026-11-04",
-          "source": "Bing News RSS"
-        }
-      ],
-      "source_count": 1,
-      "independent_domains": 1,
-      "record_type": "incident",
-      "member_count": 1,
-      "query_scope": "china",
-      "note": "hecho canónico revisado; no incluye análisis ni informes"
-    },
-    {
-      "id": "CAN-D1987F64C5",
-      "title": "US sees 2 hours of annual power outages, Korea just 9 minutes as AI drives demand for 'K-power'",
-      "description": "Comparison of electricity quality between major overseas countries and South Korea / Graphic by Im Jong-cheol # Microsoft recently canceled its contract to build a 50-megawatt (MW) artificial ...",
-      "event_date": "2026-11-03",
-      "published_at": "2026-11-03",
-      "category": "ciberataque",
-      "category_label": "Ciberataques contra infraestructuras y servicios",
-      "place": "No documentado",
-      "country": null,
-      "country_iso2": null,
-      "verification_status": "PENDIENTE",
-      "attribution": {
-        "status": "none",
-        "note": "No se atribuye autoría ni intención."
-      },
-      "sources": [
-        {
-          "title": "US sees 2 hours of annual power outages, Korea just 9 minutes as AI drives demand for 'K-power'",
-          "url": "https://www.mt.co.kr/index.php/en/tech/2026/11/03/2026110208085777815",
-          "type": "news",
-          "published_at": "2026-11-03",
-          "source": "Bing News RSS"
-        }
-      ],
-      "source_count": 1,
-      "independent_domains": 1,
-      "record_type": "incident",
-      "member_count": 1,
-      "query_scope": "asia",
-      "note": "hecho canónico revisado; no incluye análisis ni informes"
-    },
-    {
-      "id": "CAN-ABB8EA393F",
-      "title": "Saudi-led coalition says intercepted 3 drones as Houthis claim attacks on Saudi airport, airbase",
-      "description": "RIYADH/SANAA, Nov. 3 (Xinhua) -- The Saudi-led coalition said on Tuesday it had intercepted three drones targeting Saudi territory, one of them over the western Mecca region, while Yemen's Houthi ...",
-      "event_date": "2026-11-03",
-      "published_at": "2026-11-03",
-      "category": "drones_aeropuertos",
-      "category_label": "Drones e incursiones en aeropuertos",
-      "place": "No documentado",
-      "country": null,
-      "country_iso2": null,
-      "verification_status": "PENDIENTE",
-      "attribution": {
-        "status": "none",
-        "note": "No se atribuye autoría ni intención."
-      },
-      "sources": [
-        {
-          "title": "Saudi-led coalition says intercepted 3 drones as Houthis claim attacks on Saudi airport, airbase",
-          "url": "http://www.chinaview.cn/20261104/63111060703b4708aecd77e2745d2b41/c.html",
-          "type": "news",
-          "published_at": "2026-11-03",
-          "source": "Bing News RSS"
-        }
-      ],
-      "source_count": 1,
-      "independent_domains": 1,
-      "record_type": "incident",
-      "member_count": 1,
-      "query_scope": "china",
-      "note": "hecho canónico revisado; no incluye análisis ni informes"
-    },
-    {
-      "id": "CAN-7DE92D84F7",
-      "title": "Lluvias e inundaciones interrumpen trenes en el sur de Francia",
-      "description": "Lluvias e inundaciones provocaron interrupciones y retrasos graves en la red ferroviaria del sur de Francia, con afectación de servicios TGV y TER.",
-      "event_date": "2026-11-03",
-      "published_at": "2026-11-03",
-      "category": "ferroviario",
-      "category_label": "Incidentes ferroviarios y aeroportuarios",
-      "place": "Red ferroviaria del sur de Francia",
+      "place": "Servicio Nacional de Sangre (Francia)",
       "country": "Francia",
       "country_iso2": "FR",
-      "verification_status": "PENDIENTE",
+      "verification_status": "DOCUMENTADO",
       "attribution": {
         "status": "none",
-        "note": "No se atribuye autoría ni intención."
+        "claimed_by": null,
+        "note": "No se atribuye autoría."
       },
       "sources": [
         {
-          "title": "Nomad Lawyer · Southern France railway disruption",
-          "url": "https://www.nomadlawyer.org/southern-france-railway-disruption-marseille-sncf-flood-damage-ter-tgv-2026",
+          "title": "The Guardian · French blood banks hacked",
+          "url": "https://www.theguardian.com/technology/2026/nov/04/france-national-blood-service-hack-cyber-attack-europe",
           "type": "news",
-          "published_at": "2026-11-03"
+          "published_at": "2026-11-04"
+        },
+        {
+          "title": "France 24 · French blood banks foil new cyberattack",
+          "url": "https://www.france24.com/en/france/20261104-french-blood-banks-foil-new-cyberattack-targeting-refrigerators",
+          "type": "news",
+          "published_at": "2026-11-04"
+        },
+        {
+          "title": "Pakistan Today · Cyberattack hits French blood banks",
+          "url": "https://profit.pakistantoday.com.pk/2026/11/05/cyberattack-hits-french-blood-banks-as-hackers-disrupt-supermarket-refrigeration-across-europe",
+          "type": "news",
+          "published_at": "2026-11-04"
         }
       ],
-      "source_count": 1,
-      "independent_domains": 1,
+      "source_count": 3,
+      "independent_domains": 3,
       "record_type": "incident",
       "member_count": 1,
       "query_scope": null,
-      "note": "hecho canónico revisado; no incluye análisis ni informes"
+      "note": "ficha compartida con el mapa; pendiente de revisión humana cuando corresponda"
     },
     {
-      "id": "CAN-15E23D46DB",
-      "title": "Illegal Drone Incursions Cancel Jersey Airport Flights And Trigger RAF Deployment",
-      "description": "Unauthorised drone activity forced consecutive night-time closures at Jersey Airport, disrupting seven flights and prompting a military counter-drone response.",
-      "event_date": "2026-11-03",
-      "published_at": "2026-11-03",
-      "category": "drones_aeropuertos",
-      "category_label": "Drones e incursiones en aeropuertos",
-      "place": "Aeropuerto de Jersey",
-      "country": "Jersey",
-      "country_iso2": "JE",
-      "verification_status": "PENDIENTE",
-      "attribution": {
-        "status": "none",
-        "note": "No se atribuye autoría ni intención."
-      },
-      "sources": [
-        {
-          "title": "Illegal Drone Incursions Cancel Jersey Airport Flights And Trigger RAF Deployment",
-          "url": "https://streamlinefeed.co.ke/news/jersey-airport-drone-incursions-raf-deployment-2026",
-          "type": "news",
-          "published_at": "2026-11-03",
-          "source": "Bing News RSS"
-        }
-      ],
-      "source_count": 1,
-      "independent_domains": 1,
-      "record_type": "incident",
-      "member_count": 1,
-      "query_scope": "europe",
-      "note": "hecho canónico revisado; no incluye análisis ni informes"
-    },
-    {
-      "id": "CAN-43834C6578",
-      "title": "UK Warns of AI-Based Cyberattacks on Critical Infrastructure Within Two Years",
-      "description": "The UK's NCSC warns that AI-based cyberattack could target critical infrastructure by 2028, identifying China as the most capable state threat.",
-      "event_date": "2026-11-02",
-      "published_at": "2026-11-03",
-      "category": "ciberataque",
-      "category_label": "Amenazas de bomba y evacuaciones aeroportuarias",
-      "place": "No documentado",
-      "country": null,
-      "country_iso2": null,
-      "verification_status": "PENDIENTE",
-      "attribution": {
-        "status": "none",
-        "note": "No se atribuye autoría ni intención."
-      },
-      "sources": [
-        {
-          "title": "UK must expect AI-powered attack on critical infrastructure within two years, report says",
-          "url": "https://www.msn.com/en-ca/technology/artificial-intelligence/uk-must-expect-ai-powered-attack-on-critical-infrastructure-within-two-years-report-says/ar-AA2gD0fe",
-          "type": "news",
-          "published_at": "2026-11-03",
-          "source": "Bing News RSS"
-        },
-        {
-          "title": "UK agency alleges China AI cyberattack threat; expert views move to keep attack edge, deny deterrence",
-          "url": "https://www.globaltimes.cn/page/202611/1373570.shtml",
-          "type": "news",
-          "published_at": "2026-11-03",
-          "source": "Bing News RSS"
-        },
-        {
-          "title": "UK Warns of AI-Based Cyberattacks on Critical Infrastructure Within Two Years",
-          "url": "https://www.timesofai.com/news/uk-warns-of-ai-based-cyberattacks-on-critical-infrastructure-within-two-years/",
-          "type": "news",
-          "published_at": "2026-11-03",
-          "source": "Bing News RSS"
-        },
-        {
-          "title": "UK warns of AI-powered cyberattack risk to critical infrastructure",
-          "url": "https://tradersunion.com/news/regulators/show/4068910-uk-ai-cyberattack-critical-infrastructure/",
-          "type": "news",
-          "published_at": "2026-11-02",
-          "source": "Bing News RSS"
-        }
-      ],
-      "source_count": 4,
-      "independent_domains": 4,
-      "record_type": "incident",
-      "member_count": 4,
-      "query_scope": "china",
-      "note": "hecho canónico revisado; no incluye análisis ni informes"
-    },
-    {
-      "id": "CAN-1CE69C92B4",
-      "title": "New cyberattack on supermarket fridges sweeps across Europe",
-      "description": "Freezer temperatures surge to 50°C in Sweden as 15 Carrefour stores in Belgium, 13 SuperValu outlets in Ireland and seven Coop stores report disruptions; retailers discard spoiled food ...",
-      "event_date": "2026-11-02",
-      "published_at": "2026-11-02",
-      "category": "ciberataque",
-      "category_label": "Ciberataques contra infraestructuras y servicios",
-      "place": "No documentado",
-      "country": null,
-      "country_iso2": null,
-      "verification_status": "PENDIENTE",
-      "attribution": {
-        "status": "none",
-        "note": "No se atribuye autoría ni intención."
-      },
-      "sources": [
-        {
-          "title": "New cyberattack on supermarket fridges sweeps across Europe",
-          "url": "https://profit.pakistantoday.com.pk/2026/11/03/new-cyberattack-on-supermarket-fridges-sweeps-across-europe",
-          "type": "news",
-          "published_at": "2026-11-02",
-          "source": "Bing News RSS"
-        }
-      ],
-      "source_count": 1,
-      "independent_domains": 1,
-      "record_type": "incident",
-      "member_count": 1,
-      "query_scope": "europe",
-      "note": "hecho canónico revisado; no incluye análisis ni informes"
-    },
-    {
-      "id": "CAN-C95109E1AC",
-      "title": "French blood banks hit by cyberattack days after European freezer hacks",
-      "description": "The cyberattack on several French blood banks comes after supermarkets across Europe reported their fridges​ and freezers​ were remotely taken over by hackers.",
-      "event_date": "2026-11-02",
-      "published_at": "2026-11-04",
-      "category": "ciberataque",
-      "category_label": "Ciberataques contra infraestructuras y servicios",
-      "place": "No documentado",
-      "country": null,
-      "country_iso2": null,
-      "verification_status": "PENDIENTE",
-      "attribution": {
-        "status": "none",
-        "note": "No se atribuye autoría ni intención."
-      },
-      "sources": [
-        {
-          "title": "French blood banks hit by cyberattack days after European freezer hacks",
-          "url": "https://www.yahoo.com/news/world/articles/french-blood-banks-hit-cyberattack-183919491.html",
-          "type": "news",
-          "published_at": "2026-11-04",
-          "source": "Bing News RSS"
-        },
-        {
-          "title": "French blood banks hit alongside cyberattack on European supermarkets",
-          "url": "https://www.msn.com/en-us/news/other/french-blood-banks-hit-alongside-cyberattack-on-european-supermarkets/ar-AA2gKQpM",
-          "type": "news",
-          "published_at": "2026-11-04",
-          "source": "Bing News RSS"
-        },
-        {
-          "title": "Cyberattack hits French blood banks as hackers disrupt supermarket refrigeration across Europe",
-          "url": "https://profit.pakistantoday.com.pk/2026/11/05/cyberattack-hits-french-blood-banks-as-hackers-disrupt-supermarket-refrigeration-across-europe",
-          "type": "news",
-          "published_at": "2026-11-04",
-          "source": "Bing News RSS"
-        },
-        {
-          "title": "Supermarket Refrigeration Cyberattack Hits Six Countries in Europe",
-          "url": "https://www.safestate.com/post/supermarket-refrigeration-cyberattack-hits-six-countries-in-europe",
-          "type": "news",
-          "published_at": "2026-11-03",
-          "source": "Bing News RSS"
-        },
-        {
-          "title": "Freezer Cyberattack in Europe: What the Industry Has to Say",
-          "url": "https://cybermagazine.com/news/freezer-cyberattack-in-europe-what-the-industry-has-to-say",
-          "type": "news",
-          "published_at": "2026-11-03",
-          "source": "Bing News RSS"
-        },
-        {
-          "title": "Supermarket Freezers Across Europe Hit With Another Cyberattack",
-          "url": "https://gizmodo.com/supermarket-freezers-across-europe-hit-with-another-cyberattack-2000833828",
-          "type": "news",
-          "published_at": "2026-11-02",
-          "source": "Bing News RSS"
-        },
-        {
-          "title": "Another cyberattack on supermarket fridges sweeps Europe, leaving food spoiled",
-          "url": "https://www.cbc.ca/news/business/europe-fridge-cyber-incident-9.7405834",
-          "type": "news",
-          "published_at": "2026-11-02",
-          "source": "Bing News RSS"
-        }
-      ],
-      "source_count": 7,
-      "independent_domains": 7,
-      "record_type": "incident",
-      "member_count": 7,
-      "query_scope": "europe",
-      "note": "hecho canónico revisado; no incluye análisis ni informes"
-    },
-    {
-      "id": "CAN-733B499629",
+      "id": "EV-20261106-013",
       "title": "Ciberataque contra neveras conectadas de supermercados europeos",
       "description": "Un ciberataque afectó a sistemas de refrigeración conectados de supermercados europeos. La fuente no confirma autoría ni el número final de establecimientos afectados.",
+      "infrastructure": "Cadena de frío y sistemas conectados de supermercados",
+      "consequences": "Afectación de refrigeración; alcance no verificado.",
+      "observations": "Hecho documentado por dos fuentes; autoría no verificada.",
+      "gnss_type": null,
+      "gnss_label": null,
+      "dependencies": [
+        "servicios digitales",
+        "cadena de suministro",
+        "energía y refrigeración"
+      ],
       "event_date": "2026-11-02",
       "published_at": "2026-11-02",
       "category": "ciberataque",
@@ -1310,10 +904,11 @@
       "place": "Supermercados europeos",
       "country": "Unión Europea",
       "country_iso2": "EU",
-      "verification_status": "PENDIENTE",
+      "verification_status": "DOCUMENTADO",
       "attribution": {
         "status": "none",
-        "note": "No se atribuye autoría ni intención."
+        "claimed_by": null,
+        "note": "No se atribuye autoría."
       },
       "sources": [
         {
@@ -1321,90 +916,35 @@
           "url": "https://www.presstv.co.uk/Detail/2026/11/03/779816/european-supermarkets-reel-from-cyberattack-raising-infrastructure-security-concerns",
           "type": "news",
           "published_at": "2026-11-02"
-        }
-      ],
-      "source_count": 1,
-      "independent_domains": 1,
-      "record_type": "incident",
-      "member_count": 1,
-      "query_scope": null,
-      "note": "hecho canónico revisado; no incluye análisis ni informes"
-    },
-    {
-      "id": "CAN-2995EC3210",
-      "title": "Beijing's Drone Sign in the NYT Enforces a Ban That Widens Nov. 15",
-      "description": "A Beijing airport drone check in Friedman's NYT column enforces a city ban on bringing drones in, transit included, that widens to owning one Nov. 15.",
-      "event_date": "2026-11-02",
-      "published_at": "2026-11-02",
-      "category": "drones_aeropuertos",
-      "category_label": "Drones e incursiones en aeropuertos",
-      "place": "No documentado",
-      "country": null,
-      "country_iso2": null,
-      "verification_status": "PENDIENTE",
-      "attribution": {
-        "status": "none",
-        "note": "No se atribuye autoría ni intención."
-      },
-      "sources": [
-        {
-          "title": "Beijing's Drone Sign in the NYT Enforces a Ban That Widens Nov. 15",
-          "url": "https://dronexl.co/2026/11/02/beijing-airport-drone-sign-nyt-friedman-ban-november-15/",
-          "type": "news",
-          "published_at": "2026-11-02",
-          "source": "Bing News RSS"
-        }
-      ],
-      "source_count": 1,
-      "independent_domains": 1,
-      "record_type": "incident",
-      "member_count": 1,
-      "query_scope": "china",
-      "note": "hecho canónico revisado; no incluye análisis ni informes"
-    },
-    {
-      "id": "CAN-E757339988",
-      "title": "ACI Asia-Pacific & Middle East secures regional support for airport security and resilience measures",
-      "description": "Member States support proposals to address drone threats, modernize security screening and strengthen airport infrastructure across the Middle East ...",
-      "event_date": "2026-11-02",
-      "published_at": "2026-11-02",
-      "category": "drones_aeropuertos",
-      "category_label": "Drones e incursiones en aeropuertos",
-      "place": "No documentado",
-      "country": null,
-      "country_iso2": null,
-      "verification_status": "PENDIENTE",
-      "attribution": {
-        "status": "none",
-        "note": "No se atribuye autoría ni intención."
-      },
-      "sources": [
-        {
-          "title": "ACI Asia-Pacific & Middle East secures regional support for airport security and resilience measures",
-          "url": "https://www.gtrmag.com/blog/aci-asia-pacific-middle-east-secures-regional-support-for-airport-security-and-resilience-measures",
-          "type": "news",
-          "published_at": "2026-11-02",
-          "source": "Bing News RSS"
         },
         {
-          "title": "ACI APAC & MID secures regional support for stronger airport security, resilience",
-          "url": "https://www.zawya.com/en/business/aci-apac-mid-secures-regional-support-for-stronger-airport-security-resilience-1888059",
+          "title": "Daily Times · Cyberattack targets European supermarkets",
+          "url": "https://dailytimes.com.pk/1576105/cyberattack-targets-european-supermarkets-causing-widespread-refrigeration-and-cooling-system-failures/",
           "type": "news",
-          "published_at": "2026-11-02",
-          "source": "Bing News RSS"
+          "published_at": "2026-11-03"
         }
       ],
       "source_count": 2,
       "independent_domains": 2,
       "record_type": "incident",
-      "member_count": 2,
-      "query_scope": "middle_east",
-      "note": "hecho canónico revisado; no incluye análisis ni informes"
+      "member_count": 1,
+      "query_scope": null,
+      "note": "ficha compartida con el mapa; pendiente de revisión humana cuando corresponda"
     },
     {
-      "id": "CAN-05E7D224DB",
+      "id": "EV-20261106-002",
       "title": "Actividad de drones interrumpe el aeropuerto de Jersey",
       "description": "La actividad persistente de drones cerca del aeropuerto de Jersey obligó a investigar y adoptar medidas de seguridad. Las fuentes describen interrupciones, sin confirmar autoría ni intención.",
+      "infrastructure": "Aeropuerto de Jersey",
+      "consequences": "Interrupciones aeroportuarias y despliegue policial; no se detalla el número de vuelos afectados.",
+      "observations": "Se desconoce el número exacto de vuelos y la identidad de los operadores.",
+      "gnss_type": null,
+      "gnss_label": null,
+      "dependencies": [
+        "aviación civil",
+        "seguridad aeroportuaria",
+        "logística aérea"
+      ],
       "event_date": "2026-11-01",
       "published_at": "2026-11-01",
       "category": "drones_aeropuertos",
@@ -1415,7 +955,8 @@
       "verification_status": "DOCUMENTADO",
       "attribution": {
         "status": "none",
-        "note": "No se atribuye autoría ni intención."
+        "claimed_by": null,
+        "note": "No se atribuye autoría."
       },
       "sources": [
         {
@@ -1436,7 +977,7 @@
       "record_type": "incident",
       "member_count": 1,
       "query_scope": null,
-      "note": "hecho canónico revisado; no incluye análisis ni informes"
+      "note": "ficha compartida con el mapa; pendiente de revisión humana cuando corresponda"
     }
   ]
 }

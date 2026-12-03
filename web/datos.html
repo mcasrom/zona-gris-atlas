@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="alternate icon" href="favicon.ico" type="image/x-icon">
+  <title>Datos abiertos · Atlas Zona Gris</title>
+  <meta name="description" content="Catálogo de datos del Atlas Zona Gris: eventos, incidentes, grafo, capa primaria y estado de fuentes. JSON, CSV y límites.">
+  <meta name="author" content="Miguel Castillo">
+  <link rel="canonical" href="https://zonagris.pruebapublica.com/datos.html">
+  <meta name="robots" content="index,follow">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Atlas Zona Gris">
+  <meta property="og:title" content="Datos abiertos · Atlas Zona Gris">
+  <meta property="og:description" content="Eventos, incidentes, grafo, capa primaria y estado de fuentes. JSON y CSV con límites.">
+  <meta property="og:url" content="https://zonagris.pruebapublica.com/datos.html">
+  <meta property="og:image" content="https://zonagris.pruebapublica.com/assets/img/og-atlas.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"Atlas Zona Gris · acontecimientos e incidentes","description":"Acontecimientos documentados, matriz de incidentes, grafo, capa primaria y estado de fuentes.","url":"https://zonagris.pruebapublica.com/datos.html","creator":{"@type":"Person","name":"Miguel Castillo"},"license":"https://www.gnu.org/licenses/agpl-3.0.html","isAccessibleForFree":true,"dateModified":"2026-11-29","spatialCoverage":"Cobertura parcial: Europa, América y Asia","distribution":[{"@type":"DataDownload","contentUrl":"https://zonagris.pruebapublica.com/assets/data/events.json","encodingFormat":"application/json"},{"@type":"DataDownload","contentUrl":"https://zonagris.pruebapublica.com/assets/data/incidentes.json","encodingFormat":"application/json"},{"@type":"DataDownload","contentUrl":"https://zonagris.pruebapublica.com/assets/data/canonical.json","encodingFormat":"application/json"},{"@type":"DataDownload","contentUrl":"https://zonagris.pruebapublica.com/api/atlas/incidentes.csv","encodingFormat":"text/csv"}]}</script>
+</head>
+<body>
+<a class="skip-link" href="#contenido">Saltar al contenido</a>
+<header class="site-header"><div class="container header-inner"><a class="brand" href="index.html" aria-label="Atlas Zona Gris, inicio"><svg class="brand-mark" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="#C5CCD4" stroke-width="1.6"/><path d="M3.5 12a8.5 8.5 0 0 0 17 0Z" fill="#FFB020"/></svg>ZONA GRIS</a><button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-principal">Menú</button><nav class="nav" id="nav-principal" aria-label="Navegación principal"><a href="index.html">Inicio</a><a href="mapa.html">Mapa</a><a href="incidentes.html">Incidentes</a><a href="cobertura.html">Cobertura</a><a href="registros.html">Registros</a><a href="metodologia.html">Método</a><a href="fuentes.html">Fuentes</a><a href="primarias.html">Primarias</a><a href="datos.html" aria-current="page">Datos</a><a href="limites.html">Límites</a><a href="avisos.html">Avisos</a><a href="about.html">About</a><a href="en.html" hreflang="en">EN</a><a href="https://github.com/mcasrom/zona-gris-atlas">Código</a></nav></div></header>
+<main id="contenido">
+  <div class="container page-hero"><p class="eyebrow">Datos · reutilización</p><h1>Datos abiertos, con límites.</h1><p class="lead">Eventos, incidentes, grafo, capa primaria y estado de fuentes. Cada capa tiene una unidad distinta: no se suman sin leer el método.</p></div>
+  <article class="container prose">
+    <h2>Qué hay</h2>
+    <div style="overflow:auto"><table style="width:100%;border-collapse:collapse;font-size:13px"><thead><tr><th style="text-align:left;padding:8px;border-bottom:1px solid #394655">Capa</th><th style="text-align:left;padding:8px;border-bottom:1px solid #394655">Formato</th><th style="text-align:left;padding:8px;border-bottom:1px solid #394655">Endpoint</th></tr></thead><tbody>
+      <tr><td>Eventos publicados</td><td>JSON</td><td><a href="assets/data/events.json"><code>/assets/data/events.json</code></a></td></tr>
+      <tr><td>Eventos canónicos</td><td>JSON</td><td><a href="assets/data/canonical.json"><code>/assets/data/canonical.json</code></a></td></tr>
+      <tr><td>Matriz de incidentes</td><td>JSON</td><td><a href="assets/data/incidentes.json"><code>/assets/data/incidentes.json</code></a></td></tr>
+      <tr><td>API de incidentes</td><td>JSON</td><td><a href="/api/atlas/incidentes"><code>/api/atlas/incidentes</code></a></td></tr>
+      <tr><td>API de incidentes</td><td>CSV</td><td><a href="/api/atlas/incidentes.csv"><code>/api/atlas/incidentes.csv</code></a></td></tr>
+      <tr><td>Grafo</td><td>JSON</td><td><a href="assets/data/graph.json"><code>/assets/data/graph.json</code></a></td></tr>
+      <tr><td>Capa primaria</td><td>JSON</td><td><a href="assets/data/primary.json"><code>/assets/data/primary.json</code></a></td></tr>
+      <tr><td>Estado de fuentes</td><td>JSON</td><td><a href="assets/data/source_status.json"><code>/assets/data/source_status.json</code></a></td></tr>
+    </tbody></table></div>
+    <h2>Campos principales</h2>
+    <ul>
+      <li><code>id</code> / <code>canonical_id</code>: identificador del registro.</li>
+      <li><code>event_date</code>, <code>published_at</code>, <code>captured_at</code>: fecha del hecho, publicación y captura.</li>
+      <li><code>country</code>, <code>city</code>, <code>place</code>, <code>lat</code>, <code>lon</code>, <code>geo_precision</code>: localización y su precisión.</li>
+      <li><code>category</code>, <code>category_label</code>: dominio del incidente.</li>
+      <li><code>verification_status</code>: <code>DOCUMENTADO</code>, <code>PENDIENTE</code> o <code>CONFIRMADO</code>.</li>
+      <li><code>sources</code>: enlaces y tipo de fuente; <code>attribution</code>: estado de atribución.</li>
+    </ul>
+    <h2>Licencia y cita</h2>
+    <p>Datos del Atlas Zona Gris: <strong>CC BY 4.0</strong>. Código: <strong>AGPL-3.0</strong>. Cita: «Atlas Zona Gris. Miguel Castillo. https://zonagris.pruebapublica.com/».</p>
+    <h2>Límites</h2>
+    <ul>
+      <li>Un registro documentado no equivale a un incidente confirmado.</li>
+      <li>La capa primaria son documentos de CERT; no incidentes del mapa.</li>
+      <li>No se suman capas ni se convierten agregados en episodios.</li>
+      <li>La localización puede ser ciudad, región o estar ausente.</li>
+      <li>Una ausencia de datos no demuestra que no ocurriera nada.</li>
+    </ul>
+    <p class="muted small">Última revisión: 2026-11-29 · <a href="metodologia.html">Método</a> · <a href="fuentes.html">Fuentes</a> · <a href="llms.txt">llms.txt</a></p>
+  </article>
+</main>
+<footer class="site-footer"><div class="container footer-grid"><div><p>Proyecto personal de un único autor. Código bajo AGPL-3.0. Sin cookies ni rastreadores.</p></div><div class="footer-links"><a href="index.html">Inicio</a><a href="mapa.html">Mapa</a><a href="incidentes.html">Incidentes</a><a href="cobertura.html">Cobertura</a><a href="registros.html">Registros</a><a href="metodologia.html">Método</a><a href="fuentes.html">Fuentes</a><a href="primarias.html">Primarias</a><a href="datos.html">Datos</a><a href="https://github.com/mcasrom/zona-gris-atlas">GitHub</a><a href="feed.xml">RSS</a><a class="kofi-link" href="https://ko-fi.com/m_castillo">Apoyar en Ko-fi</a><span class="footer-version">Miguel Castillo · v0.1.2</span></div></div></footer>
+<script src="assets/js/site.js" defer></script>
+</body>
+</html>

@@ -45,9 +45,11 @@
     <div class="map-layout">
       <aside class="filters" aria-label="Filtros de acontecimientos">
         <h2>Filtros</h2>
+        <div class="filter-group"><label class="filter-label" for="filter-search">Buscar</label><input id="filter-search" type="search" placeholder="Lugar, título o fuente" autocomplete="off" style="width:100%;box-sizing:border-box;padding:9px 10px;background:#0f151c;color:#e9ecef;border:1px solid #394655;border-radius:6px"></div>
         <div class="filter-group"><label class="filter-label" for="filter-date">Fecha</label><select id="filter-date"><option value="24">Últimas 24 horas</option><option value="168">Últimos 7 días</option><option value="720">Últimos 30 días</option><option value="all" selected>Todo</option></select></div>
         <div class="filter-group"><label class="filter-label" for="filter-category">Categoría</label><select id="filter-category"><option value="all">Todas</option></select></div>
         <div class="filter-group"><label class="filter-label" for="filter-country">País</label><select id="filter-country"><option value="all">Todos</option></select></div>
+        <div class="filter-group"><label class="filter-label" for="filter-geo">Localización</label><select id="filter-geo"><option value="all">Todas</option><option value="located">Con coordenada</option><option value="unlocated">Sin coordenada</option><option value="city">Ciudad</option><option value="region">Región</option></select></div>
         <div class="filter-group"><label class="filter-label" for="filter-status">Estado de verificación</label><select id="filter-status"><option value="all">Todos</option><option value="CONFIRMADO">Confirmado</option><option value="DOCUMENTADO">Documentado</option><option value="PENDIENTE">Pendiente</option></select></div>
         <div class="filter-group"><button class="btn" type="button" id="filter-reset">Limpiar filtros</button></div>
         <p class="muted small">Los marcadores sin coordenada documentada aparecen en la lista, no en el mapa.</p>
@@ -59,7 +61,7 @@
           <div class="map-markers" aria-live="polite"></div>
         </div>
         <div class="map-legend" aria-label="Leyenda de verificación"><span class="legend-item"><span class="legend-dot confirmed"></span>Confirmado</span><span class="legend-item"><span class="legend-dot documented"></span>Documentado</span><span class="legend-item"><span class="legend-dot pending"></span>Pendiente</span><span class="legend-item"><span class="legend-dot"></span>Sin coordenada: solo en la lista</span></div>
-        <p class="muted small">Marcador = ubicación de ciudad o región documentada. No es una coordenada exacta del incidente.</p>
+        <p class="muted small">Marcador = ubicación de ciudad o región documentada. No es una coordenada exacta del incidente. <span id="geo-note"></span></p>
         <h2 class="map-list-title">Últimos acontecimientos</h2>
         <ol id="event-list" class="event-list" aria-live="polite"></ol>
       </section>

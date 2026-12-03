@@ -1,0 +1,771 @@
+{
+  "generated_at": "2026-12-03T18:17:16.458059+00:00",
+  "nodes": [
+    {
+      "id": "EV-20261106-001",
+      "type": "event",
+      "label": "Investigación por un intento de ataque con dron en Leipzig/Halle",
+      "status": "DOCUMENTADO",
+      "date": "2026-11-05"
+    },
+    {
+      "id": "category:drones_aeropuertos",
+      "type": "category",
+      "label": "Drones e incursiones en aeropuertos"
+    },
+    {
+      "id": "place:Aeropuerto de Leipzig/Halle, Schkeuditz",
+      "type": "place",
+      "label": "Aeropuerto de Leipzig/Halle, Schkeuditz",
+      "country": "Alemania"
+    },
+    {
+      "id": "source:tagesspiegel.de",
+      "type": "source",
+      "label": "tagesspiegel.de"
+    },
+    {
+      "id": "source:zeit.de",
+      "type": "source",
+      "label": "zeit.de"
+    },
+    {
+      "id": "EV-20261106-002",
+      "type": "event",
+      "label": "Actividad de drones interrumpe el aeropuerto de Jersey",
+      "status": "DOCUMENTADO",
+      "date": "2026-11-01"
+    },
+    {
+      "id": "place:Aeropuerto de Jersey",
+      "type": "place",
+      "label": "Aeropuerto de Jersey",
+      "country": "Jersey"
+    },
+    {
+      "id": "source:islandfm.com",
+      "type": "source",
+      "label": "islandfm.com"
+    },
+    {
+      "id": "source:bbc.com",
+      "type": "source",
+      "label": "bbc.com"
+    },
+    {
+      "id": "EV-20261106-004",
+      "type": "event",
+      "label": "Reivindicación de ataque con dron contra el aeropuerto de Dammam",
+      "status": "DOCUMENTADO",
+      "date": "2026-11-05"
+    },
+    {
+      "id": "place:Aeropuerto Rey Fahd",
+      "type": "place",
+      "label": "Aeropuerto Rey Fahd",
+      "country": "Arabia Saudí"
+    },
+    {
+      "id": "source:siasat.com",
+      "type": "source",
+      "label": "siasat.com"
+    },
+    {
+      "id": "source:bastillepost.com",
+      "type": "source",
+      "label": "bastillepost.com"
+    },
+    {
+      "id": "EV-20261106-006",
+      "type": "event",
+      "label": "Amenaza de bomba en el aeropuerto de Copenhague",
+      "status": "DOCUMENTADO",
+      "date": "2026-11-06"
+    },
+    {
+      "id": "category:amenazas_bomba",
+      "type": "category",
+      "label": "Amenazas de bomba y evacuaciones aeroportuarias"
+    },
+    {
+      "id": "place:Aeropuerto de Copenhague-Kastrup",
+      "type": "place",
+      "label": "Aeropuerto de Copenhague-Kastrup",
+      "country": "Dinamarca"
+    },
+    {
+      "id": "source:londonlovesbusiness.com",
+      "type": "source",
+      "label": "londonlovesbusiness.com"
+    },
+    {
+      "id": "EV-20261106-007",
+      "type": "event",
+      "label": "Amenaza de bomba en un vuelo desde Praga",
+      "status": "DOCUMENTADO",
+      "date": "2026-11-06"
+    },
+    {
+      "id": "place:Aeropuerto de Praga-Václav Havel",
+      "type": "place",
+      "label": "Aeropuerto de Praga-Václav Havel",
+      "country": "Chequia"
+    },
+    {
+      "id": "source:nltimes.nl",
+      "type": "source",
+      "label": "nltimes.nl"
+    },
+    {
+      "id": "source:cyprus-mail.com",
+      "type": "source",
+      "label": "cyprus-mail.com"
+    },
+    {
+      "id": "EV-20261106-008",
+      "type": "event",
+      "label": "Amenaza de bomba en Malpensa",
+      "status": "DOCUMENTADO",
+      "date": "2026-11-06"
+    },
+    {
+      "id": "place:Aeropuerto de Malpensa",
+      "type": "place",
+      "label": "Aeropuerto de Malpensa",
+      "country": "Italia"
+    },
+    {
+      "id": "source:notizie.it",
+      "type": "source",
+      "label": "notizie.it"
+    },
+    {
+      "id": "EV-20261106-009",
+      "type": "event",
+      "label": "Cuatro vuelos sobre Francia afectados por amenazas de bomba",
+      "status": "DOCUMENTADO",
+      "date": "2026-11-06"
+    },
+    {
+      "id": "place:Espacio aéreo y aeropuertos de París",
+      "type": "place",
+      "label": "Espacio aéreo y aeropuertos de París",
+      "country": "Francia"
+    },
+    {
+      "id": "source:thelocal.fr",
+      "type": "source",
+      "label": "thelocal.fr"
+    },
+    {
+      "id": "source:dw.com",
+      "type": "source",
+      "label": "dw.com"
+    },
+    {
+      "id": "EV-20261106-010",
+      "type": "event",
+      "label": "Evacuación por susto de seguridad en el aeropuerto Ben Gurion",
+      "status": "DOCUMENTADO",
+      "date": "2026-11-05"
+    },
+    {
+      "id": "category:proteccion_civil",
+      "type": "category",
+      "label": "Alertas de seguridad civil y protección de infraestructuras"
+    },
+    {
+      "id": "place:Aeropuerto Ben Gurion",
+      "type": "place",
+      "label": "Aeropuerto Ben Gurion",
+      "country": "Israel"
+    },
+    {
+      "id": "source:ynetnews.com",
+      "type": "source",
+      "label": "ynetnews.com"
+    },
+    {
+      "id": "EV-20261106-011",
+      "type": "event",
+      "label": "Ciberataque contra la cadena de frío del servicio de sangre francés",
+      "status": "DOCUMENTADO",
+      "date": "2026-11-04"
+    },
+    {
+      "id": "category:ciberataque",
+      "type": "category",
+      "label": "Ciberataques contra infraestructuras y servicios"
+    },
+    {
+      "id": "place:Servicio Nacional de Sangre (Francia)",
+      "type": "place",
+      "label": "Servicio Nacional de Sangre (Francia)",
+      "country": "Francia"
+    },
+    {
+      "id": "source:theguardian.com",
+      "type": "source",
+      "label": "theguardian.com"
+    },
+    {
+      "id": "source:france24.com",
+      "type": "source",
+      "label": "france24.com"
+    },
+    {
+      "id": "source:profit.pakistantoday.com.pk",
+      "type": "source",
+      "label": "profit.pakistantoday.com.pk"
+    },
+    {
+      "id": "EV-20261106-012",
+      "type": "event",
+      "label": "Ciberataque borra datos en la nube del proveedor ruso Beget",
+      "status": "DOCUMENTADO",
+      "date": "2026-11-04"
+    },
+    {
+      "id": "place:Proveedor de alojamiento Beget (Rusia)",
+      "type": "place",
+      "label": "Proveedor de alojamiento Beget (Rusia)",
+      "country": "Rusia"
+    },
+    {
+      "id": "source:therecord.media",
+      "type": "source",
+      "label": "therecord.media"
+    },
+    {
+      "id": "EV-20261106-013",
+      "type": "event",
+      "label": "Ciberataque contra neveras conectadas de supermercados europeos",
+      "status": "DOCUMENTADO",
+      "date": "2026-11-02"
+    },
+    {
+      "id": "place:Supermercados europeos",
+      "type": "place",
+      "label": "Supermercados europeos",
+      "country": "Unión Europea"
+    },
+    {
+      "id": "source:presstv.co.uk",
+      "type": "source",
+      "label": "presstv.co.uk"
+    },
+    {
+      "id": "source:dailytimes.com.pk",
+      "type": "source",
+      "label": "dailytimes.com.pk"
+    },
+    {
+      "id": "EV-20261106-020",
+      "type": "event",
+      "label": "Interferencias GPS a gran escala en el flanco este de la OTAN",
+      "status": "DOCUMENTADO",
+      "date": "2026-11-04"
+    },
+    {
+      "id": "category:gnss",
+      "type": "category",
+      "label": "Interferencias GNSS y navegación"
+    },
+    {
+      "id": "place:Frontera este de la OTAN",
+      "type": "place",
+      "label": "Frontera este de la OTAN",
+      "country": "OTAN (flanco este)"
+    },
+    {
+      "id": "source:militarnyi.com",
+      "type": "source",
+      "label": "militarnyi.com"
+    },
+    {
+      "id": "AUTO-7DC34466E574",
+      "type": "event",
+      "label": "Russian sabotage and Belarusian hybrid pressure: challenges for Poland and Europe",
+      "status": "PENDIENTE",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "category:sabotaje_infraestructura",
+      "type": "category",
+      "label": "Sabotaje e interrupciones de infraestructuras"
+    },
+    {
+      "id": "source:defence24.com",
+      "type": "source",
+      "label": "defence24.com"
+    },
+    {
+      "id": "AUTO-AF7C2AC13040",
+      "type": "event",
+      "label": "GPS jamming hits northern Europe in two big November waves as Danish naval officer points mostly to Russia over Stockholm. Analyst says a ship may be behind that wave",
+      "status": "PENDIENTE",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "source:euromaidanpress.com",
+      "type": "source",
+      "label": "euromaidanpress.com"
+    },
+    {
+      "id": "AUTO-DE370079F3E4",
+      "type": "event",
+      "label": "Greece investigates cyberattack on ministries linked to Chinese hackers",
+      "status": "PENDIENTE",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "source:beinsure.com",
+      "type": "source",
+      "label": "beinsure.com"
+    },
+    {
+      "id": "AUTO-F67F607EEE89",
+      "type": "event",
+      "label": "Dubai and Middle East flight disruption: airlines extend route suspensions to Saudi Arabia as the kingdom intercepts more attacks",
+      "status": "PENDIENTE",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "source:cntravellerme.com",
+      "type": "source",
+      "label": "cntravellerme.com"
+    },
+    {
+      "id": "AUTO-4FC12AF9315F",
+      "type": "event",
+      "label": "Another undersea cable hit by a fault: PTA",
+      "status": "PENDIENTE",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "category:cables_submarinos",
+      "type": "category",
+      "label": "Cables submarinos"
+    },
+    {
+      "id": "source:dawn.com",
+      "type": "source",
+      "label": "dawn.com"
+    },
+    {
+      "id": "AUTO-FFCA4F120E84",
+      "type": "event",
+      "label": "The $500 Drone That Repriced the Sky",
+      "status": "PENDIENTE",
+      "date": "2026-11-29"
+    },
+    {
+      "id": "source:ainvest.com",
+      "type": "source",
+      "label": "ainvest.com"
+    },
+    {
+      "id": "AUTO-BE03251C796A",
+      "type": "event",
+      "label": "Europe's cross-border high-speed rail service hit by disruption, trains cancelled",
+      "status": "PENDIENTE",
+      "date": "2026-11-29"
+    },
+    {
+      "id": "category:ferroviario",
+      "type": "category",
+      "label": "Incidentes ferroviarios y aeroportuarios"
+    },
+    {
+      "id": "place:Bruselas, Bélgica",
+      "type": "place",
+      "label": "Bruselas, Bélgica",
+      "country": "Bélgica"
+    },
+    {
+      "id": "source:moneycontrol.com",
+      "type": "source",
+      "label": "moneycontrol.com"
+    },
+    {
+      "id": "AUTO-70480FDFF4FD",
+      "type": "event",
+      "label": "Cyber Attack on UK Pension Systems: Services disrupted, repeated breach exposes ageing digital infrastructure in Europe",
+      "status": "PENDIENTE",
+      "date": "2026-11-29"
+    },
+    {
+      "id": "source:organiser.org",
+      "type": "source",
+      "label": "organiser.org"
+    },
+    {
+      "id": "AUTO-8F2DCEEAF568",
+      "type": "event",
+      "label": "College Board Suffers Suspected AI-Powered Cyberattack, Exposing Student Data",
+      "status": "PENDIENTE",
+      "date": "2026-11-29"
+    },
+    {
+      "id": "source:analyticsinsight.net",
+      "type": "source",
+      "label": "analyticsinsight.net"
+    },
+    {
+      "id": "AUTO-70BF94EF174B",
+      "type": "event",
+      "label": "ECtHR’s migration judgments a ‘devastating blow’ to absolute prohibition on torture, Amnesty International says",
+      "status": "PENDIENTE",
+      "date": "2026-11-27"
+    },
+    {
+      "id": "category:migracion_instrumentalizada",
+      "type": "category",
+      "label": "Instrumentalización migratoria"
+    },
+    {
+      "id": "source:jurist.org",
+      "type": "source",
+      "label": "jurist.org"
+    }
+  ],
+  "edges": [
+    {
+      "source": "EV-20261106-001",
+      "target": "category:drones_aeropuertos",
+      "type": "categoria"
+    },
+    {
+      "source": "EV-20261106-001",
+      "target": "place:Aeropuerto de Leipzig/Halle, Schkeuditz",
+      "type": "lugar"
+    },
+    {
+      "source": "EV-20261106-001",
+      "target": "source:tagesspiegel.de",
+      "type": "fuente"
+    },
+    {
+      "source": "EV-20261106-001",
+      "target": "source:zeit.de",
+      "type": "fuente"
+    },
+    {
+      "source": "EV-20261106-002",
+      "target": "category:drones_aeropuertos",
+      "type": "categoria"
+    },
+    {
+      "source": "EV-20261106-002",
+      "target": "place:Aeropuerto de Jersey",
+      "type": "lugar"
+    },
+    {
+      "source": "EV-20261106-002",
+      "target": "source:islandfm.com",
+      "type": "fuente"
+    },
+    {
+      "source": "EV-20261106-002",
+      "target": "source:bbc.com",
+      "type": "fuente"
+    },
+    {
+      "source": "EV-20261106-004",
+      "target": "category:drones_aeropuertos",
+      "type": "categoria"
+    },
+    {
+      "source": "EV-20261106-004",
+      "target": "place:Aeropuerto Rey Fahd",
+      "type": "lugar"
+    },
+    {
+      "source": "EV-20261106-004",
+      "target": "source:siasat.com",
+      "type": "fuente"
+    },
+    {
+      "source": "EV-20261106-004",
+      "target": "source:bastillepost.com",
+      "type": "fuente"
+    },
+    {
+      "source": "EV-20261106-006",
+      "target": "category:amenazas_bomba",
+      "type": "categoria"
+    },
+    {
+      "source": "EV-20261106-006",
+      "target": "place:Aeropuerto de Copenhague-Kastrup",
+      "type": "lugar"
+    },
+    {
+      "source": "EV-20261106-006",
+      "target": "source:londonlovesbusiness.com",
+      "type": "fuente"
+    },
+    {
+      "source": "EV-20261106-006",
+      "target": "source:bbc.com",
+      "type": "fuente"
+    },
+    {
+      "source": "EV-20261106-007",
+      "target": "category:amenazas_bomba",
+      "type": "categoria"
+    },
+    {
+      "source": "EV-20261106-007",
+      "target": "place:Aeropuerto de Praga-Václav Havel",
+      "type": "lugar"
+    },
+    {
+      "source": "EV-20261106-007",
+      "target": "source:nltimes.nl",
+      "type": "fuente"
+    },
+    {
+      "source": "EV-20261106-007",
+      "target": "source:cyprus-mail.com",
+      "type": "fuente"
+    },
+    {
+      "source": "EV-20261106-008",
+      "target": "category:amenazas_bomba",
+      "type": "categoria"
+    },
+    {
+      "source": "EV-20261106-008",
+      "target": "place:Aeropuerto de Malpensa",
+      "type": "lugar"
+    },
+    {
+      "source": "EV-20261106-008",
+      "target": "source:notizie.it",
+      "type": "fuente"
+    },
+    {
+      "source": "EV-20261106-009",
+      "target": "category:amenazas_bomba",
+      "type": "categoria"
+    },
+    {
+      "source": "EV-20261106-009",
+      "target": "place:Espacio aéreo y aeropuertos de París",
+      "type": "lugar"
+    },
+    {
+      "source": "EV-20261106-009",
+      "target": "source:thelocal.fr",
+      "type": "fuente"
+    },
+    {
+      "source": "EV-20261106-009",
+      "target": "source:dw.com",
+      "type": "fuente"
+    },
+    {
+      "source": "EV-20261106-010",
+      "target": "category:proteccion_civil",
+      "type": "categoria"
+    },
+    {
+      "source": "EV-20261106-010",
+      "target": "place:Aeropuerto Ben Gurion",
+      "type": "lugar"
+    },
+    {
+      "source": "EV-20261106-010",
+      "target": "source:ynetnews.com",
+      "type": "fuente"
+    },
+    {
+      "source": "EV-20261106-011",
+      "target": "category:ciberataque",
+      "type": "categoria"
+    },
+    {
+      "source": "EV-20261106-011",
+      "target": "place:Servicio Nacional de Sangre (Francia)",
+      "type": "lugar"
+    },
+    {
+      "source": "EV-20261106-011",
+      "target": "source:theguardian.com",
+      "type": "fuente"
+    },
+    {
+      "source": "EV-20261106-011",
+      "target": "source:france24.com",
+      "type": "fuente"
+    },
+    {
+      "source": "EV-20261106-011",
+      "target": "source:profit.pakistantoday.com.pk",
+      "type": "fuente"
+    },
+    {
+      "source": "EV-20261106-012",
+      "target": "category:ciberataque",
+      "type": "categoria"
+    },
+    {
+      "source": "EV-20261106-012",
+      "target": "place:Proveedor de alojamiento Beget (Rusia)",
+      "type": "lugar"
+    },
+    {
+      "source": "EV-20261106-012",
+      "target": "source:therecord.media",
+      "type": "fuente"
+    },
+    {
+      "source": "EV-20261106-013",
+      "target": "category:ciberataque",
+      "type": "categoria"
+    },
+    {
+      "source": "EV-20261106-013",
+      "target": "place:Supermercados europeos",
+      "type": "lugar"
+    },
+    {
+      "source": "EV-20261106-013",
+      "target": "source:presstv.co.uk",
+      "type": "fuente"
+    },
+    {
+      "source": "EV-20261106-013",
+      "target": "source:dailytimes.com.pk",
+      "type": "fuente"
+    },
+    {
+      "source": "EV-20261106-020",
+      "target": "category:gnss",
+      "type": "categoria"
+    },
+    {
+      "source": "EV-20261106-020",
+      "target": "place:Frontera este de la OTAN",
+      "type": "lugar"
+    },
+    {
+      "source": "EV-20261106-020",
+      "target": "source:militarnyi.com",
+      "type": "fuente"
+    },
+    {
+      "source": "AUTO-7DC34466E574",
+      "target": "category:sabotaje_infraestructura",
+      "type": "categoria"
+    },
+    {
+      "source": "AUTO-7DC34466E574",
+      "target": "source:defence24.com",
+      "type": "fuente"
+    },
+    {
+      "source": "AUTO-AF7C2AC13040",
+      "target": "category:gnss",
+      "type": "categoria"
+    },
+    {
+      "source": "AUTO-AF7C2AC13040",
+      "target": "source:euromaidanpress.com",
+      "type": "fuente"
+    },
+    {
+      "source": "AUTO-DE370079F3E4",
+      "target": "category:ciberataque",
+      "type": "categoria"
+    },
+    {
+      "source": "AUTO-DE370079F3E4",
+      "target": "source:beinsure.com",
+      "type": "fuente"
+    },
+    {
+      "source": "AUTO-F67F607EEE89",
+      "target": "category:drones_aeropuertos",
+      "type": "categoria"
+    },
+    {
+      "source": "AUTO-F67F607EEE89",
+      "target": "source:cntravellerme.com",
+      "type": "fuente"
+    },
+    {
+      "source": "AUTO-4FC12AF9315F",
+      "target": "category:cables_submarinos",
+      "type": "categoria"
+    },
+    {
+      "source": "AUTO-4FC12AF9315F",
+      "target": "source:dawn.com",
+      "type": "fuente"
+    },
+    {
+      "source": "AUTO-FFCA4F120E84",
+      "target": "category:drones_aeropuertos",
+      "type": "categoria"
+    },
+    {
+      "source": "AUTO-FFCA4F120E84",
+      "target": "source:ainvest.com",
+      "type": "fuente"
+    },
+    {
+      "source": "AUTO-BE03251C796A",
+      "target": "category:ferroviario",
+      "type": "categoria"
+    },
+    {
+      "source": "AUTO-BE03251C796A",
+      "target": "place:Bruselas, Bélgica",
+      "type": "lugar"
+    },
+    {
+      "source": "AUTO-BE03251C796A",
+      "target": "source:moneycontrol.com",
+      "type": "fuente"
+    },
+    {
+      "source": "AUTO-70480FDFF4FD",
+      "target": "category:ciberataque",
+      "type": "categoria"
+    },
+    {
+      "source": "AUTO-70480FDFF4FD",
+      "target": "source:organiser.org",
+      "type": "fuente"
+    },
+    {
+      "source": "AUTO-8F2DCEEAF568",
+      "target": "category:ciberataque",
+      "type": "categoria"
+    },
+    {
+      "source": "AUTO-8F2DCEEAF568",
+      "target": "source:analyticsinsight.net",
+      "type": "fuente"
+    },
+    {
+      "source": "AUTO-70BF94EF174B",
+      "target": "category:migracion_instrumentalizada",
+      "type": "categoria"
+    },
+    {
+      "source": "AUTO-70BF94EF174B",
+      "target": "source:jurist.org",
+      "type": "fuente"
+    }
+  ],
+  "counts": {
+    "events": 22,
+    "sources": 30,
+    "places": 13,
+    "categories": 9,
+    "edges": 66
+  }
+}

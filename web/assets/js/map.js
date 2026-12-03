@@ -25,6 +25,12 @@
     return "Documentado";
   }
 
+  function geoLabel(value) {
+    if (value === "city") return "ciudad";
+    if (value === "region") return "región";
+    return "sin coordenada";
+  }
+
   function statusClass(status) {
     if (status === "CONFIRMADO") return "confirmed";
     if (status === "PENDIENTE") return "pending";
@@ -49,8 +55,8 @@
     var pos = pct(naturalEarth1(item.lon, item.lat));
     button.style.left = pos.left + "%";
     button.style.top = pos.top + "%";
-    button.setAttribute("aria-label", item.title + ". " + item.place + ". Estado: " + statusLabel(item.verification_status));
-    button.title = item.title;
+    button.setAttribute("aria-label", item.title + ". " + item.place + ". Estado: " + statusLabel(item.verification_status) + ". Localización: " + geoLabel(item.geo_precision));
+    button.title = item.title + " · " + geoLabel(item.geo_precision);
     button.addEventListener("click", function () {
       if (!document.getElementById("detail")) window.location.href = "mapa.html#" + encodeURIComponent(item.id);
       else select(item);
@@ -94,7 +100,7 @@
     });
       button.appendChild(makeText("span", "event-date", eventDate(item)));
       button.appendChild(makeText("strong", "", item.title));
-      button.appendChild(makeText("span", "event-meta", item.category_label + " · " + item.place + " · " + statusLabel(item.verification_status)));
+      button.appendChild(makeText("span", "event-meta", item.category_label + " · " + item.place + " · " + statusLabel(item.verification_status) + " · " + geoLabel(item.geo_precision)));
       li.appendChild(button);
       listNode.appendChild(li);
     });
@@ -162,17 +168,31 @@
     if (window.location.hash !== "#" + item.id) history.replaceState(null, "", "#" + item.id);
   }
 
+  function normalized(value) {
+    return String(value || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+  }
+
   function filtered() {
+    var query = normalized((document.getElementById("filter-search") || {}).value || "").trim();
     var dateValue = (document.getElementById("filter-date") || {}).value || "all";
     var category = (document.getElementById("filter-category") || {}).value || "all";
     var country = (document.getElementById("filter-country") || {}).value || "all";
     var status = (document.getElementById("filter-status") || {}).value || "all";
+    var geo = (document.getElementById("filter-geo") || {}).value || "all";
     var limit = dateValue === "all" ? Infinity : Number(dateValue) * 3600000;
     var base = referenceDate ? referenceDate.getTime() : Date.now();
     return events.filter(function (item) {
+      if (query) {
+        var haystack = normalized([item.title, item.description, item.place, item.country, item.city, item.infrastructure, item.category_label].concat((item.sources || []).map(function (s) { return s.title || s.url || ""; })).join(" "));
+        if (haystack.indexOf(query) === -1) return false;
+      }
       if (category !== "all" && item.category !== category) return false;
       if (country !== "all" && item.country !== country) return false;
       if (status !== "all" && item.verification_status !== status) return false;
+      if (geo === "located" && (item.lat === null || item.lon === null)) return false;
+      if (geo === "unlocated" && item.lat !== null && item.lon !== null) return false;
+      if (geo === "city" && item.geo_precision !== "city") return false;
+      if (geo === "region" && item.geo_precision !== "region") return false;
       if (limit !== Infinity && (base - timeValue(item)) > limit) return false;
       return true;
     }).sort(function (a, b) { return timeValue(b) - timeValue(a); });
@@ -188,16 +208,20 @@
   }
 
   function bindFilters() {
-    ["filter-date", "filter-category", "filter-country", "filter-status"].forEach(function (id) {
+    ["filter-date", "filter-category", "filter-country", "filter-status", "filter-geo"].forEach(function (id) {
       var node = document.getElementById(id);
       if (node) node.addEventListener("change", update);
     });
+    var search = document.getElementById("filter-search");
+    if (search) search.addEventListener("input", update);
     var reset = document.getElementById("filter-reset");
     if (reset) reset.addEventListener("click", function () {
       document.getElementById("filter-date").value = "all";
       document.getElementById("filter-category").value = "all";
       document.getElementById("filter-country").value = "all";
       document.getElementById("filter-status").value = "all";
+      document.getElementById("filter-geo").value = "all";
+      document.getElementById("filter-search").value = "";
       update();
     });
     var copy = document.getElementById("copy-link");
@@ -237,6 +261,12 @@
       (item.sources || []).forEach(function (source) { if (source.url) urls.add(source.url); });
     });
     counts.sources = urls.size;
+    var note = document.getElementById("geo-note");
+    if (note) {
+      var city = events.filter(function (e) { return e.geo_precision === "city"; }).length;
+      var region = events.filter(function (e) { return e.geo_precision === "region"; }).length;
+      note.textContent = counts.coordinates + " con coordenada (" + city + " ciudad, " + region + " región); " + counts.unlocated + " sin coordenada.";
+    }
     document.querySelectorAll("[data-stat]").forEach(function (node) {
       var key = node.getAttribute("data-stat");
       if (Object.prototype.hasOwnProperty.call(counts, key)) node.textContent = String(counts[key]);

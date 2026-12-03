@@ -1,0 +1,72 @@
+{
+  "generated_at": "2026-12-03T18:17:17.355095+00:00",
+  "primary_generated_at": "2026-12-03T18:17:14.111992+00:00",
+  "sources": [
+    {
+      "id": "cert-eu",
+      "name": "CERT-EU",
+      "country": "EU",
+      "language": "en",
+      "ok": true,
+      "count": 10,
+      "error": null,
+      "last_ok": "2026-12-03T18:17:14.111992+00:00",
+      "last_document": "2026-12-01"
+    },
+    {
+      "id": "jpcert",
+      "name": "JPCERT/CC",
+      "country": "JP",
+      "language": "ja",
+      "ok": true,
+      "count": 21,
+      "error": null,
+      "last_ok": "2026-12-03T18:17:14.111992+00:00",
+      "last_document": "2026-12-02"
+    },
+    {
+      "id": "cert-br",
+      "name": "CERT.br",
+      "country": "BR",
+      "language": "pt",
+      "ok": true,
+      "count": 14,
+      "error": null,
+      "last_ok": "2026-12-03T18:17:14.111992+00:00",
+      "last_document": "2026-11-05"
+    },
+    {
+      "id": "ncsc-uk",
+      "name": "NCSC-UK",
+      "country": "GB",
+      "language": "en",
+      "ok": true,
+      "count": 20,
+      "error": null,
+      "last_ok": "2026-12-03T18:17:14.111992+00:00",
+      "last_document": "2026-11-03"
+    },
+    {
+      "id": "easa",
+      "name": "EASA",
+      "country": "EU",
+      "language": "en",
+      "ok": true,
+      "count": 50,
+      "error": null,
+      "last_ok": "2026-12-03T18:17:14.111992+00:00",
+      "last_document": "2026-12-03"
+    },
+    {
+      "id": "cert-fr",
+      "name": "CERT-FR",
+      "country": "FR",
+      "language": "fr",
+      "ok": true,
+      "count": 40,
+      "error": null,
+      "last_ok": "2026-12-03T18:17:14.111992+00:00",
+      "last_document": "2026-12-03"
+    }
+  ]
+}

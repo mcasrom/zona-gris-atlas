@@ -89,6 +89,7 @@ if [ "$ROLLBACK" = "1" ]; then
   exit 0
 fi
 
+/usr/bin/python3 "$ROOT/scripts/check_web_counts.py" "$ROOT/web" >/dev/null
 STAMP="$(date -u +%Y%m%dT%H%M%SZ)"
 TARGET="$RELEASES/$STAMP"
 echo "destino: deploy@$SERVER:$TARGET"
