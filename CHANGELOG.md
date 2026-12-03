@@ -1,6 +1,6 @@
 # Changelog
 
-> **Nota de actualización (2-dic-2026):** la captura pública vigente es **23 eventos**, **12 documentados**, **11 pendientes**, **32 enlaces**, **9 coordenadas** y **9 categorías**; **155 documentos primarios**. Las cifras de la viñeta 0.1.2 corresponden al corte del 29-nov.
+> **Nota de actualización (3-dic-2026):** la captura pública vigente es **22 eventos**, **12 documentados**, **10 pendientes**, **31 enlaces**, **9 coordenadas** y **9 categorías**; **155 documentos primarios**. Las cifras de la viñeta 0.1.2 corresponden al corte del 29-nov.
 
 ## 0.1.2 — 2026-11-29
 

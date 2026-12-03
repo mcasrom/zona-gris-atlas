@@ -95,7 +95,7 @@ el mismo `events.json` que el mapa, de modo que portada, mapa y API comparten un
 ## Estado actual
 
 - **Publicado en Hetzner:** `https://zonagris.pruebapublica.com`.
-- **Estado del registro público (2-dic):** **23 eventos**, **12 documentados** y **11 pendientes**, con mapa, matriz/API y fallback compartiendo el mismo total.
+- **Estado del registro público (3-dic):** **22 eventos**, **12 documentados** y **10 pendientes**, con mapa, matriz/API y fallback compartiendo el mismo total; **31 enlaces** y **9 coordenadas**.
 - **Baseline de aeropuertos (capa separada):** **65 eventos / 24 meses**, **63 corroborados** y **2 documentados**; `data/baseline/airports-baseline-v1.7.json` congelado con SHA-256.
 - **N2 aeropuertos:** **57 eventos / 23 meses completos**; mediana 2, p90 5; solo **2025-12** (6) por encima. 2026-11 es parcial y queda fuera.
 - **Release actual:** consultar `current`; las releases anteriores se conservan para rollback.
