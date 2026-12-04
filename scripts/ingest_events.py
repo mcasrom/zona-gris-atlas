@@ -96,6 +96,13 @@ CONTEXT_NOISE = re.compile(
     r"as .{0,60} escalates|urges?|asks? for|priorities for|coordination on|"
     r"after weeks of|wave of)\b", re.I)
 BLOCKED_DOMAINS = {"msn.com", "europesays.com", "nomadlawyer.org", "rustourismnews.com"}
+MARKET_DOMAINS = {"ad-hoc-news.de", "finanzen.net", "boerse.de", "boerse-online.de", "onvista.de", "marketwatch.com"}
+MARKET_NOISE = re.compile(
+    r"\b(?:stock|stocks|shares?|share price|shareholder|earnings|dividend|dividends|"
+    r"ipo|market cap|market capitalisation|market capitalization|ticker|xetra|börse|boerse|"
+    r"nasdaq|nyse|euronext)\b",
+    re.I,
+)
 OFFICIAL_DOMAINS = {
     "boe.es", "europa.eu", "ec.europa.eu", "cert.europa.eu", "easa.europa.eu",
     "eurocontrol.int", "cisa.gov", "nato.int", "interior.gob.es", "guardiacivil.es",
@@ -218,7 +225,9 @@ def parse_feed(raw: bytes, category: str, region: str = "") -> list[dict]:
         if NOISE.search(title) or CONTEXT_NOISE.search(title):
             continue
         url = decode_bing(raw_link)
-        if domain(url) in BLOCKED_DOMAINS:
+        if domain(url) in BLOCKED_DOMAINS or domain(url) in MARKET_DOMAINS:
+            continue
+        if MARKET_NOISE.search(title):
             continue
         if not query_relevant(category, title + " " + description):
             continue

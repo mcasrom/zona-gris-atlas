@@ -103,3 +103,13 @@ def test_context_and_roundup_headlines_are_filtered() -> None:
     rows = ingest.parse_feed(xml, "amenazas_bomba")
     assert len(rows) == 1
     assert rows[0]["title"] == "Bomb threat at Copenhagen Airport"
+
+
+def test_market_stock_noise_is_filtered() -> None:
+    xml = b"""<?xml version="1.0"?><rss><channel>
+    <item><title>Anglo American stock: Chile orders discharge cuts, shares slip 1.57%</title><link>https://www.ad-hoc-news.de/boerse/news/anglo-american</link><description>Stock market report.</description><pubDate>Fri, 04 Dec 2026 10:00:00 GMT</pubDate></item>
+    <item><title>Power outage hits airport</title><link>https://example.org/outage</link><description>Airport without power.</description><pubDate>Fri, 04 Dec 2026 11:00:00 GMT</pubDate></item>
+    </channel></rss>"""
+    rows = ingest.parse_feed(xml, "energia_telecom")
+    assert len(rows) == 1
+    assert "power outage" in rows[0]["title"].lower()
