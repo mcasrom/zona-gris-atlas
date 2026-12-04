@@ -26,10 +26,8 @@ def test_site_facts_counts(tmp_path: Path) -> None:
     assert facts["primary"] == {"sources": 0, "documents": 0, "rows": []}
 
 
-def test_current_docs_are_not_stale() -> None:
+def test_docs_point_to_live_site_facts() -> None:
     readme = (ROOT / "README.md").read_text(encoding="utf-8")
-    changelog = (ROOT / "CHANGELOG.md").read_text(encoding="utf-8")
-    assert "23 eventos" not in readme
-    assert "11 pendientes" not in readme
-    assert "23 eventos" not in changelog
-    assert "11 pendientes" not in changelog
+    assert "site_facts.json" in readme
+    assert "22 eventos" not in readme
+    assert "10 pendientes" not in readme

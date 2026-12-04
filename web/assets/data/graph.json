@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T18:17:16.458059+00:00",
+  "generated_at": "2026-12-04T12:17:17.247131+00:00",
   "nodes": [
     {
       "id": "EV-20261106-001",
@@ -283,6 +283,35 @@
       "label": "militarnyi.com"
     },
     {
+      "id": "AUTO-93FCEC10C3DD",
+      "type": "event",
+      "label": "DoorDash Says AI-Assisted Cyberattack Exposed User Data Across Four Countries",
+      "status": "PENDIENTE",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "source:dawan.africa",
+      "type": "source",
+      "label": "dawan.africa"
+    },
+    {
+      "id": "AUTO-0C4B28FBB229",
+      "type": "event",
+      "label": "Anglo American stock: Chile orders discharge cuts, shares slip 1.57% to EUR 41.97",
+      "status": "PENDIENTE",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "category:energia_telecom",
+      "type": "category",
+      "label": "Incidentes energéticos y de telecomunicaciones"
+    },
+    {
+      "id": "source:ad-hoc-news.de",
+      "type": "source",
+      "label": "ad-hoc-news.de"
+    },
+    {
       "id": "AUTO-7DC34466E574",
       "type": "event",
       "label": "Russian sabotage and Belarusian hybrid pressure: challenges for Poland and Europe",
@@ -334,6 +363,18 @@
       "id": "source:cntravellerme.com",
       "type": "source",
       "label": "cntravellerme.com"
+    },
+    {
+      "id": "AUTO-A786FA6A6475",
+      "type": "event",
+      "label": "Bank of Ghana Says AI-powered Cyberattack Was Mostly Contained After Bank Tech Outages",
+      "status": "PENDIENTE",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "source:briefs.co",
+      "type": "source",
+      "label": "briefs.co"
     },
     {
       "id": "AUTO-4FC12AF9315F",
@@ -410,23 +451,6 @@
       "id": "source:analyticsinsight.net",
       "type": "source",
       "label": "analyticsinsight.net"
-    },
-    {
-      "id": "AUTO-70BF94EF174B",
-      "type": "event",
-      "label": "ECtHR’s migration judgments a ‘devastating blow’ to absolute prohibition on torture, Amnesty International says",
-      "status": "PENDIENTE",
-      "date": "2026-11-27"
-    },
-    {
-      "id": "category:migracion_instrumentalizada",
-      "type": "category",
-      "label": "Instrumentalización migratoria"
-    },
-    {
-      "id": "source:jurist.org",
-      "type": "source",
-      "label": "jurist.org"
     }
   ],
   "edges": [
@@ -656,6 +680,26 @@
       "type": "fuente"
     },
     {
+      "source": "AUTO-93FCEC10C3DD",
+      "target": "category:ciberataque",
+      "type": "categoria"
+    },
+    {
+      "source": "AUTO-93FCEC10C3DD",
+      "target": "source:dawan.africa",
+      "type": "fuente"
+    },
+    {
+      "source": "AUTO-0C4B28FBB229",
+      "target": "category:energia_telecom",
+      "type": "categoria"
+    },
+    {
+      "source": "AUTO-0C4B28FBB229",
+      "target": "source:ad-hoc-news.de",
+      "type": "fuente"
+    },
+    {
       "source": "AUTO-7DC34466E574",
       "target": "category:sabotaje_infraestructura",
       "type": "categoria"
@@ -693,6 +737,16 @@
     {
       "source": "AUTO-F67F607EEE89",
       "target": "source:cntravellerme.com",
+      "type": "fuente"
+    },
+    {
+      "source": "AUTO-A786FA6A6475",
+      "target": "category:ciberataque",
+      "type": "categoria"
+    },
+    {
+      "source": "AUTO-A786FA6A6475",
+      "target": "source:briefs.co",
       "type": "fuente"
     },
     {
@@ -749,23 +803,13 @@
       "source": "AUTO-8F2DCEEAF568",
       "target": "source:analyticsinsight.net",
       "type": "fuente"
-    },
-    {
-      "source": "AUTO-70BF94EF174B",
-      "target": "category:migracion_instrumentalizada",
-      "type": "categoria"
-    },
-    {
-      "source": "AUTO-70BF94EF174B",
-      "target": "source:jurist.org",
-      "type": "fuente"
     }
   ],
   "counts": {
-    "events": 22,
-    "sources": 30,
+    "events": 24,
+    "sources": 32,
     "places": 13,
     "categories": 9,
-    "edges": 66
+    "edges": 70
   }
 }
