@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-04T15:07:11.442128+00:00",
+  "generated_at": "2026-12-04T15:57:12.111554+00:00",
   "version": "0.1.2",
-  "release": "20261204T150653Z",
+  "release": "20261204T155657Z",
   "events": {
-    "total": 21,
+    "total": 18,
     "confirmed": 0,
     "documented": 12,
-    "pending": 9,
+    "pending": 6,
     "categories": 7,
-    "source_links": 30,
-    "coordinates": 8,
-    "unlocated": 13
+    "source_links": 27,
+    "coordinates": 9,
+    "unlocated": 9
   },
   "primary": {
     "sources": 6,

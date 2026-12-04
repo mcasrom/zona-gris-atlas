@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T15:07:11.442128+00:00",
+  "generated_at": "2026-12-04T15:57:12.111554+00:00",
   "nodes": [
     {
       "id": "EV-20261106-001",
@@ -283,47 +283,6 @@
       "label": "militarnyi.com"
     },
     {
-      "id": "AUTO-93FCEC10C3DD",
-      "type": "event",
-      "label": "DoorDash Says AI-Assisted Cyberattack Exposed User Data Across Four Countries",
-      "status": "PENDIENTE",
-      "date": "2026-12-04"
-    },
-    {
-      "id": "source:dawan.africa",
-      "type": "source",
-      "label": "dawan.africa"
-    },
-    {
-      "id": "AUTO-7DC34466E574",
-      "type": "event",
-      "label": "Russian sabotage and Belarusian hybrid pressure: challenges for Poland and Europe",
-      "status": "PENDIENTE",
-      "date": "2026-12-02"
-    },
-    {
-      "id": "category:sabotaje_infraestructura",
-      "type": "category",
-      "label": "Sabotaje e interrupciones de infraestructuras"
-    },
-    {
-      "id": "source:defence24.com",
-      "type": "source",
-      "label": "defence24.com"
-    },
-    {
-      "id": "AUTO-AF7C2AC13040",
-      "type": "event",
-      "label": "GPS jamming hits northern Europe in two big November waves as Danish naval officer points mostly to Russia over Stockholm. Analyst says a ship may be behind that wave",
-      "status": "PENDIENTE",
-      "date": "2026-12-02"
-    },
-    {
-      "id": "source:euromaidanpress.com",
-      "type": "source",
-      "label": "euromaidanpress.com"
-    },
-    {
       "id": "AUTO-DE370079F3E4",
       "type": "event",
       "label": "Greece investigates cyberattack on ministries linked to Chinese hackers",
@@ -348,6 +307,18 @@
       "label": "cntravellerme.com"
     },
     {
+      "id": "AUTO-A786FA6A6475",
+      "type": "event",
+      "label": "Bank of Ghana Says AI-powered Cyberattack Was Mostly Contained After Bank Tech Outages",
+      "status": "PENDIENTE",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "source:briefs.co",
+      "type": "source",
+      "label": "briefs.co"
+    },
+    {
       "id": "AUTO-4FC12AF9315F",
       "type": "event",
       "label": "Another undersea cable hit by a fault: PTA",
@@ -365,16 +336,27 @@
       "label": "dawn.com"
     },
     {
-      "id": "AUTO-FFCA4F120E84",
+      "id": "AUTO-BE03251C796A",
       "type": "event",
-      "label": "The $500 Drone That Repriced the Sky",
+      "label": "Europe's cross-border high-speed rail service hit by disruption, trains cancelled",
       "status": "PENDIENTE",
       "date": "2026-11-29"
     },
     {
-      "id": "source:ainvest.com",
+      "id": "category:ferroviario",
+      "type": "category",
+      "label": "Incidentes ferroviarios y aeroportuarios"
+    },
+    {
+      "id": "place:Bruselas, Bélgica",
+      "type": "place",
+      "label": "Bruselas, Bélgica",
+      "country": "Bélgica"
+    },
+    {
+      "id": "source:moneycontrol.com",
       "type": "source",
-      "label": "ainvest.com"
+      "label": "moneycontrol.com"
     },
     {
       "id": "AUTO-70480FDFF4FD",
@@ -387,18 +369,6 @@
       "id": "source:organiser.org",
       "type": "source",
       "label": "organiser.org"
-    },
-    {
-      "id": "AUTO-8F2DCEEAF568",
-      "type": "event",
-      "label": "College Board Suffers Suspected AI-Powered Cyberattack, Exposing Student Data",
-      "status": "PENDIENTE",
-      "date": "2026-11-29"
-    },
-    {
-      "id": "source:analyticsinsight.net",
-      "type": "source",
-      "label": "analyticsinsight.net"
     }
   ],
   "edges": [
@@ -628,36 +598,6 @@
       "type": "fuente"
     },
     {
-      "source": "AUTO-93FCEC10C3DD",
-      "target": "category:ciberataque",
-      "type": "categoria"
-    },
-    {
-      "source": "AUTO-93FCEC10C3DD",
-      "target": "source:dawan.africa",
-      "type": "fuente"
-    },
-    {
-      "source": "AUTO-7DC34466E574",
-      "target": "category:sabotaje_infraestructura",
-      "type": "categoria"
-    },
-    {
-      "source": "AUTO-7DC34466E574",
-      "target": "source:defence24.com",
-      "type": "fuente"
-    },
-    {
-      "source": "AUTO-AF7C2AC13040",
-      "target": "category:gnss",
-      "type": "categoria"
-    },
-    {
-      "source": "AUTO-AF7C2AC13040",
-      "target": "source:euromaidanpress.com",
-      "type": "fuente"
-    },
-    {
       "source": "AUTO-DE370079F3E4",
       "target": "category:ciberataque",
       "type": "categoria"
@@ -678,6 +618,16 @@
       "type": "fuente"
     },
     {
+      "source": "AUTO-A786FA6A6475",
+      "target": "category:ciberataque",
+      "type": "categoria"
+    },
+    {
+      "source": "AUTO-A786FA6A6475",
+      "target": "source:briefs.co",
+      "type": "fuente"
+    },
+    {
       "source": "AUTO-4FC12AF9315F",
       "target": "category:cables_submarinos",
       "type": "categoria"
@@ -688,13 +638,18 @@
       "type": "fuente"
     },
     {
-      "source": "AUTO-FFCA4F120E84",
-      "target": "category:drones_aeropuertos",
+      "source": "AUTO-BE03251C796A",
+      "target": "category:ferroviario",
       "type": "categoria"
     },
     {
-      "source": "AUTO-FFCA4F120E84",
-      "target": "source:ainvest.com",
+      "source": "AUTO-BE03251C796A",
+      "target": "place:Bruselas, Bélgica",
+      "type": "lugar"
+    },
+    {
+      "source": "AUTO-BE03251C796A",
+      "target": "source:moneycontrol.com",
       "type": "fuente"
     },
     {
@@ -706,23 +661,13 @@
       "source": "AUTO-70480FDFF4FD",
       "target": "source:organiser.org",
       "type": "fuente"
-    },
-    {
-      "source": "AUTO-8F2DCEEAF568",
-      "target": "category:ciberataque",
-      "type": "categoria"
-    },
-    {
-      "source": "AUTO-8F2DCEEAF568",
-      "target": "source:analyticsinsight.net",
-      "type": "fuente"
     }
   ],
   "counts": {
-    "events": 21,
-    "sources": 29,
-    "places": 12,
+    "events": 18,
+    "sources": 26,
+    "places": 13,
     "categories": 7,
-    "edges": 63
+    "edges": 58
   }
 }

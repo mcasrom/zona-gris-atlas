@@ -1,132 +1,7 @@
 {
-  "generated_at": "2026-12-04T15:07:11.442128+00:00",
-  "count": 21,
+  "generated_at": "2026-12-04T15:57:12.111554+00:00",
+  "count": 18,
   "events": [
-    {
-      "id": "AUTO-93FCEC10C3DD",
-      "title": "DoorDash Says AI-Assisted Cyberattack Exposed User Data Across Four Countries",
-      "description": "The food delivery giant says hackers used automated AI tools to gain access to user contact information, raising fresh concerns about how artificial intelligence is changing ...",
-      "infrastructure": "No especificada en la fuente",
-      "consequences": "No cuantificadas en la fuente",
-      "observations": "Registro automático: metadatos y resumen de la fuente; no implica confirmación oficial ni atribución. Revisar el enlace original.",
-      "gnss_type": null,
-      "gnss_label": null,
-      "dependencies": [
-        "servicios digitales",
-        "cadena de suministro",
-        "energía y refrigeración"
-      ],
-      "event_date": "2026-12-04",
-      "published_at": "2026-12-04",
-      "category": "ciberataque",
-      "category_label": "Ciberataques contra infraestructuras y servicios",
-      "place": "No documentado",
-      "country": null,
-      "country_iso2": null,
-      "verification_status": "PENDIENTE",
-      "attribution": {
-        "status": "none",
-        "claimed_by": null,
-        "note": "No se atribuye autoría ni intención."
-      },
-      "sources": [
-        {
-          "title": "DoorDash Says AI-Assisted Cyberattack Exposed User Data Across Four Countries",
-          "url": "https://www.dawan.africa/news/doordash-says-ai-assisted-cyberattack-exposed-user-data-across-four-countries",
-          "type": "news",
-          "published_at": "2026-12-04",
-          "source": "Bing News RSS"
-        }
-      ],
-      "source_count": 1,
-      "independent_domains": 1,
-      "record_type": "incident",
-      "member_count": 1,
-      "query_scope": "americas",
-      "note": "ficha compartida con el mapa; pendiente de revisión humana cuando corresponda"
-    },
-    {
-      "id": "AUTO-AF7C2AC13040",
-      "title": "GPS jamming hits northern Europe in two big November waves as Danish naval officer points mostly to Russia over Stockholm. Analyst says a ship may be behind that wave",
-      "description": "Analyst says GPS jamming over Stockholm came from a ship with its tracker off in the Baltic Sea. A Danish naval officer points to Russia.",
-      "infrastructure": "No especificada en la fuente",
-      "consequences": "No cuantificadas en la fuente",
-      "observations": "Registro automático: metadatos y resumen de la fuente; no implica confirmación oficial ni atribución. Revisar el enlace original.",
-      "gnss_type": "jamming",
-      "gnss_label": "Interferencia que bloquea o degrada",
-      "dependencies": [
-        "navegación aérea y marítima",
-        "sincronización de redes",
-        "logística"
-      ],
-      "event_date": "2026-12-02",
-      "published_at": "2026-12-02",
-      "category": "gnss",
-      "category_label": "Interferencias GNSS y navegación",
-      "place": "No documentado",
-      "country": null,
-      "country_iso2": null,
-      "verification_status": "PENDIENTE",
-      "attribution": {
-        "status": "none",
-        "claimed_by": null,
-        "note": "No se atribuye autoría ni intención."
-      },
-      "sources": [
-        {
-          "title": "GPS jamming hits northern Europe in two big November waves as Danish naval officer points mostly to Russia over Stockholm. Analyst says a ship may be behind that wave",
-          "url": "https://euromaidanpress.com/2026/12/02/gps-jamming-hits-northern-europe-in-two-big-november-waves-as-danish-naval-officer-points-mostly-to-russia-over-stockholm-analyst-says-a-ship-may-be-behind-that-wave/",
-          "type": "news",
-          "published_at": "2026-12-02",
-          "source": "Bing News RSS"
-        }
-      ],
-      "source_count": 1,
-      "independent_domains": 1,
-      "record_type": "incident",
-      "member_count": 1,
-      "query_scope": "europe",
-      "note": "ficha compartida con el mapa; pendiente de revisión humana cuando corresponda"
-    },
-    {
-      "id": "AUTO-7DC34466E574",
-      "title": "Russian sabotage and Belarusian hybrid pressure: challenges for Poland and Europe",
-      "description": "Russian sabotage in Europe is intensifying, and Poland is among its most frequent targets. At the same time, migratory pressure on the Polish-Belarusian border has fallen sharply. The Polish ...",
-      "infrastructure": "No especificada en la fuente",
-      "consequences": "No cuantificadas en la fuente",
-      "observations": "Registro automático: metadatos y resumen de la fuente; no implica confirmación oficial ni atribución. Revisar el enlace original.",
-      "gnss_type": null,
-      "gnss_label": null,
-      "dependencies": [],
-      "event_date": "2026-12-02",
-      "published_at": "2026-12-02",
-      "category": "sabotaje_infraestructura",
-      "category_label": "Sabotaje e interrupciones de infraestructuras",
-      "place": "No documentado",
-      "country": null,
-      "country_iso2": null,
-      "verification_status": "PENDIENTE",
-      "attribution": {
-        "status": "none",
-        "claimed_by": null,
-        "note": "No se atribuye autoría ni intención."
-      },
-      "sources": [
-        {
-          "title": "Russian sabotage and Belarusian hybrid pressure: challenges for Poland and Europe",
-          "url": "https://defence24.com/defence-policy/russian-sabotage-and-belarusian-hybrid-pressure-challenges-for-poland-and-europe",
-          "type": "news",
-          "published_at": "2026-12-02",
-          "source": "Bing News RSS"
-        }
-      ],
-      "source_count": 1,
-      "independent_domains": 1,
-      "record_type": "incident",
-      "member_count": 1,
-      "query_scope": "europe",
-      "note": "ficha compartida con el mapa; pendiente de revisión humana cuando corresponda"
-    },
     {
       "id": "AUTO-F67F607EEE89",
       "title": "Dubai and Middle East flight disruption: airlines extend route suspensions to Saudi Arabia as the kingdom intercepts more attacks",
@@ -214,6 +89,49 @@
       "note": "ficha compartida con el mapa; pendiente de revisión humana cuando corresponda"
     },
     {
+      "id": "AUTO-A786FA6A6475",
+      "title": "Bank of Ghana Says AI-powered Cyberattack Was Mostly Contained After Bank Tech Outages",
+      "description": "Ghana's central bank says it largely contained an AI-powered cyberattack that disrupted online banking and mobile-money services, prompting temporary withdrawal ...",
+      "infrastructure": "No especificada en la fuente",
+      "consequences": "No cuantificadas en la fuente",
+      "observations": "Registro automático: metadatos y resumen de la fuente; no implica confirmación oficial ni atribución. Revisar el enlace original.",
+      "gnss_type": null,
+      "gnss_label": null,
+      "dependencies": [
+        "servicios digitales",
+        "cadena de suministro",
+        "energía y refrigeración"
+      ],
+      "event_date": "2026-12-01",
+      "published_at": "2026-12-01",
+      "category": "ciberataque",
+      "category_label": "Ciberataques contra infraestructuras y servicios",
+      "place": "No documentado",
+      "country": null,
+      "country_iso2": null,
+      "verification_status": "PENDIENTE",
+      "attribution": {
+        "status": "none",
+        "claimed_by": null,
+        "note": "No se atribuye autoría ni intención."
+      },
+      "sources": [
+        {
+          "title": "Bank of Ghana Says AI-powered Cyberattack Was Mostly Contained After Bank Tech Outages",
+          "url": "https://www.briefs.co/news/bank-of-ghana-says-ai-powered-cyberattack-was-mostly-contain/",
+          "type": "news",
+          "published_at": "2026-12-01",
+          "source": "Bing News RSS"
+        }
+      ],
+      "source_count": 1,
+      "independent_domains": 1,
+      "record_type": "incident",
+      "member_count": 1,
+      "query_scope": "africa",
+      "note": "ficha compartida con el mapa; pendiente de revisión humana cuando corresponda"
+    },
+    {
       "id": "AUTO-4FC12AF9315F",
       "title": "Another undersea cable hit by a fault: PTA",
       "description": "ISLAMABAD: The Pakistan Teleco­mmunication Auth­ority (PTA) on Tuesday announced that the submarine internet cable system PEACE had developed a shunt fault, or electrical short circuit, which was ...",
@@ -256,26 +174,22 @@
       "note": "ficha compartida con el mapa; pendiente de revisión humana cuando corresponda"
     },
     {
-      "id": "AUTO-FFCA4F120E84",
-      "title": "The $500 Drone That Repriced the Sky",
-      "description": "On March 11, 2026, 25 drones attacked Gao airport in Mali, with a Russian air-defense system intercepting only 12 of the first wave.",
+      "id": "AUTO-BE03251C796A",
+      "title": "Europe's cross-border high-speed rail service hit by disruption, trains cancelled",
+      "description": "Eurostar services connecting London with Paris, Lille and Brussels faced widespread cancellations and delays on Sunday after an incident on the railway line between Lille and Brussels. Eight of 10 ...",
       "infrastructure": "No especificada en la fuente",
       "consequences": "No cuantificadas en la fuente",
       "observations": "Registro automático: metadatos y resumen de la fuente; no implica confirmación oficial ni atribución. Revisar el enlace original.",
       "gnss_type": null,
       "gnss_label": null,
-      "dependencies": [
-        "aviación civil",
-        "seguridad aeroportuaria",
-        "logística aérea"
-      ],
+      "dependencies": [],
       "event_date": "2026-11-29",
       "published_at": "2026-11-29",
-      "category": "drones_aeropuertos",
-      "category_label": "Drones e incursiones en aeropuertos",
-      "place": "No documentado",
-      "country": null,
-      "country_iso2": null,
+      "category": "ferroviario",
+      "category_label": "Incidentes ferroviarios y aeroportuarios",
+      "place": "Bruselas, Bélgica",
+      "country": "Bélgica",
+      "country_iso2": "BE",
       "verification_status": "PENDIENTE",
       "attribution": {
         "status": "none",
@@ -284,8 +198,8 @@
       },
       "sources": [
         {
-          "title": "The $500 Drone That Repriced the Sky",
-          "url": "https://www.ainvest.com/news/500-drone-repriced-sky-2611/",
+          "title": "Europe's cross-border high-speed rail service hit by disruption, trains cancelled",
+          "url": "https://www.moneycontrol.com/world/europe-s-cross-border-high-speed-rail-service-hit-by-disruption-trains-cancelled-article-14091641.html",
           "type": "news",
           "published_at": "2026-11-29",
           "source": "Bing News RSS"
@@ -295,50 +209,7 @@
       "independent_domains": 1,
       "record_type": "incident",
       "member_count": 1,
-      "query_scope": "africa",
-      "note": "ficha compartida con el mapa; pendiente de revisión humana cuando corresponda"
-    },
-    {
-      "id": "AUTO-8F2DCEEAF568",
-      "title": "College Board Suffers Suspected AI-Powered Cyberattack, Exposing Student Data",
-      "description": "The College Board, which administers the SAT college admissions exam in the United States, has confirmed a cyberattack that exposed personal information and aff ...",
-      "infrastructure": "No especificada en la fuente",
-      "consequences": "No cuantificadas en la fuente",
-      "observations": "Registro automático: metadatos y resumen de la fuente; no implica confirmación oficial ni atribución. Revisar el enlace original.",
-      "gnss_type": null,
-      "gnss_label": null,
-      "dependencies": [
-        "servicios digitales",
-        "cadena de suministro",
-        "energía y refrigeración"
-      ],
-      "event_date": "2026-11-29",
-      "published_at": "2026-11-29",
-      "category": "ciberataque",
-      "category_label": "Ciberataques contra infraestructuras y servicios",
-      "place": "No documentado",
-      "country": null,
-      "country_iso2": null,
-      "verification_status": "PENDIENTE",
-      "attribution": {
-        "status": "none",
-        "claimed_by": null,
-        "note": "No se atribuye autoría ni intención."
-      },
-      "sources": [
-        {
-          "title": "College Board Suffers Suspected AI-Powered Cyberattack, Exposing Student Data",
-          "url": "https://www.analyticsinsight.net/news/college-board-suffers-suspected-ai-powered-cyberattack-exposing-student-data",
-          "type": "news",
-          "published_at": "2026-11-29",
-          "source": "Bing News RSS"
-        }
-      ],
-      "source_count": 1,
-      "independent_domains": 1,
-      "record_type": "incident",
-      "member_count": 1,
-      "query_scope": "americas",
+      "query_scope": "europe",
       "note": "ficha compartida con el mapa; pendiente de revisión humana cuando corresponda"
     },
     {
