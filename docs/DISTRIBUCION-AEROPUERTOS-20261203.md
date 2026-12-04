@@ -57,3 +57,14 @@ https://zonagris.pruebapublica.com/baseline-aeropuertos.html?utm_source=linkedin
 ## Nota
 
 No se publica nada desde este documento. Mastodon, Bluesky y Telegram requieren orden explícita; X y LinkedIn son manuales. La imagen OG es específica del baseline de aeropuertos.
+
+## Publicado · 2026-12-04
+
+- Mastodon: https://mastodon.social/status/117728563965892457
+- Bluesky: https://bsky.app/profile/did:plc:5rlrbcezqpp5veypjutqi6kp/post/3n3tzkmodcw2q
+- Telegram: `sendPhoto` OK en el canal.
+- X: texto remitido al dueño por Telegram; publicación manual.
+- LinkedIn: enlace de un clic remitido al dueño.
+- UTM: `utm_campaign=aeropuertos-baseline-20261203`.
+
+La medición de 7 días queda pendiente.
