@@ -10,6 +10,8 @@
 - Grafo: https://zonagris.pruebapublica.com/grafo.html
 - Metodología: https://zonagris.pruebapublica.com/metodologia.html
 - GNSS N0: https://zonagris.pruebapublica.com/gnss-n0.html
+- Baseline de aeropuertos: https://zonagris.pruebapublica.com/baseline-aeropuertos.html
+- Archivo mensual de aeropuertos: https://zonagris.pruebapublica.com/aeropuertos/
 - Caso · aeropuertos de Moscú: https://zonagris.pruebapublica.com/caso-moscu-aeropuertos.html
 - Datos: https://zonagris.pruebapublica.com/datos.html
 - Fuentes: https://zonagris.pruebapublica.com/fuentes.html
