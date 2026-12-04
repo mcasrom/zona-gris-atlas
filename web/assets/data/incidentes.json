@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-04T12:17:17.247131+00:00",
-  "count": 24,
+  "generated_at": "2026-12-04T15:07:11.442128+00:00",
+  "count": 21,
   "events": [
     {
       "id": "AUTO-93FCEC10C3DD",
@@ -33,48 +33,6 @@
         {
           "title": "DoorDash Says AI-Assisted Cyberattack Exposed User Data Across Four Countries",
           "url": "https://www.dawan.africa/news/doordash-says-ai-assisted-cyberattack-exposed-user-data-across-four-countries",
-          "type": "news",
-          "published_at": "2026-12-04",
-          "source": "Bing News RSS"
-        }
-      ],
-      "source_count": 1,
-      "independent_domains": 1,
-      "record_type": "incident",
-      "member_count": 1,
-      "query_scope": "americas",
-      "note": "ficha compartida con el mapa; pendiente de revisión humana cuando corresponda"
-    },
-    {
-      "id": "AUTO-0C4B28FBB229",
-      "title": "Anglo American stock: Chile orders discharge cuts, shares slip 1.57% to EUR 41.97",
-      "description": "Chile's environmental regulator ordered Anglo American to reduce Los Bronces discharges on Wednesday, December 2. On Xetra, the stock closed at EUR 42.64 on Thursday, December 3, 2026. Chile's ...",
-      "infrastructure": "No especificada en la fuente",
-      "consequences": "No cuantificadas en la fuente",
-      "observations": "Registro automático: metadatos y resumen de la fuente; no implica confirmación oficial ni atribución. Revisar el enlace original.",
-      "gnss_type": null,
-      "gnss_label": null,
-      "dependencies": [
-        "suministro eléctrico",
-        "telecomunicaciones"
-      ],
-      "event_date": "2026-12-04",
-      "published_at": "2026-12-04",
-      "category": "energia_telecom",
-      "category_label": "Incidentes energéticos y de telecomunicaciones",
-      "place": "No documentado",
-      "country": null,
-      "country_iso2": null,
-      "verification_status": "PENDIENTE",
-      "attribution": {
-        "status": "none",
-        "claimed_by": null,
-        "note": "No se atribuye autoría ni intención."
-      },
-      "sources": [
-        {
-          "title": "Anglo American stock: Chile orders discharge cuts, shares slip 1.57% to EUR 41.97",
-          "url": "https://www.ad-hoc-news.de/boerse/news/vorboerse/anglo-american-stock-chile-orders-discharge-cuts-shares-slip-1-57-prozent-to-eur-41-97/70628222",
           "type": "news",
           "published_at": "2026-12-04",
           "source": "Bing News RSS"
@@ -256,49 +214,6 @@
       "note": "ficha compartida con el mapa; pendiente de revisión humana cuando corresponda"
     },
     {
-      "id": "AUTO-A786FA6A6475",
-      "title": "Bank of Ghana Says AI-powered Cyberattack Was Mostly Contained After Bank Tech Outages",
-      "description": "Ghana's central bank says it largely contained an AI-powered cyberattack that disrupted online banking and mobile-money services, prompting temporary withdrawal ...",
-      "infrastructure": "No especificada en la fuente",
-      "consequences": "No cuantificadas en la fuente",
-      "observations": "Registro automático: metadatos y resumen de la fuente; no implica confirmación oficial ni atribución. Revisar el enlace original.",
-      "gnss_type": null,
-      "gnss_label": null,
-      "dependencies": [
-        "servicios digitales",
-        "cadena de suministro",
-        "energía y refrigeración"
-      ],
-      "event_date": "2026-12-01",
-      "published_at": "2026-12-01",
-      "category": "ciberataque",
-      "category_label": "Ciberataques contra infraestructuras y servicios",
-      "place": "No documentado",
-      "country": null,
-      "country_iso2": null,
-      "verification_status": "PENDIENTE",
-      "attribution": {
-        "status": "none",
-        "claimed_by": null,
-        "note": "No se atribuye autoría ni intención."
-      },
-      "sources": [
-        {
-          "title": "Bank of Ghana Says AI-powered Cyberattack Was Mostly Contained After Bank Tech Outages",
-          "url": "https://www.briefs.co/news/bank-of-ghana-says-ai-powered-cyberattack-was-mostly-contain/",
-          "type": "news",
-          "published_at": "2026-12-01",
-          "source": "Bing News RSS"
-        }
-      ],
-      "source_count": 1,
-      "independent_domains": 1,
-      "record_type": "incident",
-      "member_count": 1,
-      "query_scope": "africa",
-      "note": "ficha compartida con el mapa; pendiente de revisión humana cuando corresponda"
-    },
-    {
       "id": "AUTO-4FC12AF9315F",
       "title": "Another undersea cable hit by a fault: PTA",
       "description": "ISLAMABAD: The Pakistan Teleco­mmunication Auth­ority (PTA) on Tuesday announced that the submarine internet cable system PEACE had developed a shunt fault, or electrical short circuit, which was ...",
@@ -381,45 +296,6 @@
       "record_type": "incident",
       "member_count": 1,
       "query_scope": "africa",
-      "note": "ficha compartida con el mapa; pendiente de revisión humana cuando corresponda"
-    },
-    {
-      "id": "AUTO-BE03251C796A",
-      "title": "Europe's cross-border high-speed rail service hit by disruption, trains cancelled",
-      "description": "Eurostar services connecting London with Paris, Lille and Brussels faced widespread cancellations and delays on Sunday after an incident on the railway line between Lille and Brussels. Eight of 10 ...",
-      "infrastructure": "No especificada en la fuente",
-      "consequences": "No cuantificadas en la fuente",
-      "observations": "Registro automático: metadatos y resumen de la fuente; no implica confirmación oficial ni atribución. Revisar el enlace original.",
-      "gnss_type": null,
-      "gnss_label": null,
-      "dependencies": [],
-      "event_date": "2026-11-29",
-      "published_at": "2026-11-29",
-      "category": "ferroviario",
-      "category_label": "Incidentes ferroviarios y aeroportuarios",
-      "place": "Bruselas, Bélgica",
-      "country": "Bélgica",
-      "country_iso2": "BE",
-      "verification_status": "PENDIENTE",
-      "attribution": {
-        "status": "none",
-        "claimed_by": null,
-        "note": "No se atribuye autoría ni intención."
-      },
-      "sources": [
-        {
-          "title": "Europe's cross-border high-speed rail service hit by disruption, trains cancelled",
-          "url": "https://www.moneycontrol.com/world/europe-s-cross-border-high-speed-rail-service-hit-by-disruption-trains-cancelled-article-14091641.html",
-          "type": "news",
-          "published_at": "2026-11-29",
-          "source": "Bing News RSS"
-        }
-      ],
-      "source_count": 1,
-      "independent_domains": 1,
-      "record_type": "incident",
-      "member_count": 1,
-      "query_scope": "europe",
       "note": "ficha compartida con el mapa; pendiente de revisión humana cuando corresponda"
     },
     {

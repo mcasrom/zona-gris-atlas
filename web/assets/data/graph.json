@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T12:17:17.247131+00:00",
+  "generated_at": "2026-12-04T15:07:11.442128+00:00",
   "nodes": [
     {
       "id": "EV-20261106-001",
@@ -295,23 +295,6 @@
       "label": "dawan.africa"
     },
     {
-      "id": "AUTO-0C4B28FBB229",
-      "type": "event",
-      "label": "Anglo American stock: Chile orders discharge cuts, shares slip 1.57% to EUR 41.97",
-      "status": "PENDIENTE",
-      "date": "2026-12-04"
-    },
-    {
-      "id": "category:energia_telecom",
-      "type": "category",
-      "label": "Incidentes energéticos y de telecomunicaciones"
-    },
-    {
-      "id": "source:ad-hoc-news.de",
-      "type": "source",
-      "label": "ad-hoc-news.de"
-    },
-    {
       "id": "AUTO-7DC34466E574",
       "type": "event",
       "label": "Russian sabotage and Belarusian hybrid pressure: challenges for Poland and Europe",
@@ -365,18 +348,6 @@
       "label": "cntravellerme.com"
     },
     {
-      "id": "AUTO-A786FA6A6475",
-      "type": "event",
-      "label": "Bank of Ghana Says AI-powered Cyberattack Was Mostly Contained After Bank Tech Outages",
-      "status": "PENDIENTE",
-      "date": "2026-12-01"
-    },
-    {
-      "id": "source:briefs.co",
-      "type": "source",
-      "label": "briefs.co"
-    },
-    {
       "id": "AUTO-4FC12AF9315F",
       "type": "event",
       "label": "Another undersea cable hit by a fault: PTA",
@@ -404,29 +375,6 @@
       "id": "source:ainvest.com",
       "type": "source",
       "label": "ainvest.com"
-    },
-    {
-      "id": "AUTO-BE03251C796A",
-      "type": "event",
-      "label": "Europe's cross-border high-speed rail service hit by disruption, trains cancelled",
-      "status": "PENDIENTE",
-      "date": "2026-11-29"
-    },
-    {
-      "id": "category:ferroviario",
-      "type": "category",
-      "label": "Incidentes ferroviarios y aeroportuarios"
-    },
-    {
-      "id": "place:Bruselas, Bélgica",
-      "type": "place",
-      "label": "Bruselas, Bélgica",
-      "country": "Bélgica"
-    },
-    {
-      "id": "source:moneycontrol.com",
-      "type": "source",
-      "label": "moneycontrol.com"
     },
     {
       "id": "AUTO-70480FDFF4FD",
@@ -690,16 +638,6 @@
       "type": "fuente"
     },
     {
-      "source": "AUTO-0C4B28FBB229",
-      "target": "category:energia_telecom",
-      "type": "categoria"
-    },
-    {
-      "source": "AUTO-0C4B28FBB229",
-      "target": "source:ad-hoc-news.de",
-      "type": "fuente"
-    },
-    {
       "source": "AUTO-7DC34466E574",
       "target": "category:sabotaje_infraestructura",
       "type": "categoria"
@@ -740,16 +678,6 @@
       "type": "fuente"
     },
     {
-      "source": "AUTO-A786FA6A6475",
-      "target": "category:ciberataque",
-      "type": "categoria"
-    },
-    {
-      "source": "AUTO-A786FA6A6475",
-      "target": "source:briefs.co",
-      "type": "fuente"
-    },
-    {
       "source": "AUTO-4FC12AF9315F",
       "target": "category:cables_submarinos",
       "type": "categoria"
@@ -767,21 +695,6 @@
     {
       "source": "AUTO-FFCA4F120E84",
       "target": "source:ainvest.com",
-      "type": "fuente"
-    },
-    {
-      "source": "AUTO-BE03251C796A",
-      "target": "category:ferroviario",
-      "type": "categoria"
-    },
-    {
-      "source": "AUTO-BE03251C796A",
-      "target": "place:Bruselas, Bélgica",
-      "type": "lugar"
-    },
-    {
-      "source": "AUTO-BE03251C796A",
-      "target": "source:moneycontrol.com",
       "type": "fuente"
     },
     {
@@ -806,10 +719,10 @@
     }
   ],
   "counts": {
-    "events": 24,
-    "sources": 32,
-    "places": 13,
-    "categories": 9,
-    "edges": 70
+    "events": 21,
+    "sources": 29,
+    "places": 12,
+    "categories": 7,
+    "edges": 63
   }
 }
