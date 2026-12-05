@@ -1,3 +1,34 @@
+## Definición operativa de zona gris
+
+La zona gris no describe la identidad de un actor. Describe una situación de **coerción, competencia o presión por debajo del umbral del conflicto armado**, con ambigüedad o negabilidad y con un efecto estratégico observable. El atlas documenta episodios; no etiqueta Estados, grupos ni personas.
+
+### Unidad
+
+Un **episodio**, no un titular, una opinión, un agregado de prensa ni una reivindicación aislada. Un episodio puede tener varias piezas; una pieza no crea un incidente por sí sola.
+
+### Inclusión
+
+- **Fecha y lugar:** fecha del hecho y, como mínimo, país; si falta ciudad o coordenada, se declara y no se dibuja en el mapa.
+- **Objetivo:** infraestructura crítica, servicio esencial o activo estratégico. Una amenaza genérica sin objetivo no basta.
+- **Hecho:** acto, interrupción, alerta o reivindicación con efecto documentable; no una opinión ni una predicción.
+- **Evidencia:** fuente original identificable y revisión humana. Una fuente oficial no convierte el hecho en atribución; una reivindicación no es prueba independiente.
+- **Umbral:** compatibilidad con coerción o presión por debajo del conflicto abierto, no solo con delito común, accidente o error.
+
+### Exclusión
+
+Delito común sin nexo con un objetivo estratégico; accidente o fallo técnico sin indicio de instrumentalización; ejercicio anunciado; broma o amenaza sin objetivo ni patrón; declaración política sin hecho; agregado de prensa; duplicado; guerra abierta. Un caso dudoso queda en `PENDIENTE` o se descarta con motivo; no se publica como confirmado.
+
+### Ejes separados
+
+| Eje | Valores | Qué responde |
+|---|---|---|
+| Evidencia | `CONFIRMADO`, `DOCUMENTADO`, `PENDIENTE` | Qué se ha podido verificar |
+| Valoración | `probable`, `dudoso`, `descartado` | Qué lectura resiste la revisión |
+| Atribución | `none`, `official`, `claimed` | Quién atribuye y con qué base |
+| Zona | `competencia`, `zona_gris`, `hostilidad_hibrida` | Dónde se sitúa el episodio |
+
+Una amenaza de bomba en un aeropuerto puede ser delincuencia, una broma o presión híbrida. Sin objetivo estratégico, patrón o evidencia de instrumentalización, no se eleva a zona gris: se registra como suceso y se dice qué falta. Los falsos positivos y los descartes son parte del método.
+
 # Metodología
 
 La unidad de trabajo es la **ficha de incidente**, no el titular. Un incidente puede tener varias piezas asociadas; una pieza puede no llegar a ser incidente.

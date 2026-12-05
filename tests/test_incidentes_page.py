@@ -17,3 +17,5 @@ def test_incident_matrix_is_public_and_indexable() -> None:
     assert 'incident-download' in page
     assert 'incidentes.html' in sitemap
     assert 'assets/js/incidentes.js' in page
+    assert 'Tabla estática de 18 registros publicados' in page
+    assert page.count('<tr><td>') == 18

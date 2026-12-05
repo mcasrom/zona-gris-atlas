@@ -36,6 +36,32 @@
 <main id="contenido">
   <div class="container page-hero"><p class="eyebrow">Método · primera captura</p><h1>Primero el documento. Después, la fuente.</h1><p class="lead">Cada registro conserva qué se publicó, quién lo publicó, cuándo, qué fuente lo sostiene y qué condiciones de reutilización tiene. La revisión es humana.</p></div>
   <article class="container prose">
+    <h2 id="definicion">Qué cuenta como zona gris</h2>
+    <p>La zona gris no es un adjetivo sobre un actor: es una situación de <strong>coerción, competencia o presión por debajo del umbral del conflicto armado</strong>, con ambigüedad o negabilidad y con un efecto estratégico observable. El atlas no etiqueta a un Estado, un grupo o una persona como «zona gris»; documenta el episodio y deja la atribución en <code>none</code> si no hay prueba.</p>
+    <h3>Unidad de análisis</h3>
+    <p>Un <strong>episodio</strong>, no un titular, una opinión, un agregado de prensa ni una reivindicación aislada. Un episodio puede tener varias piezas; una pieza no crea un incidente por sí sola.</p>
+    <h3>Criterios de inclusión</h3>
+    <ul>
+      <li><strong>Fecha y lugar:</strong> fecha del hecho y, como mínimo, país; si no hay ciudad o coordenada, se indica y no se dibuja en el mapa.</li>
+      <li><strong>Objetivo:</strong> infraestructura crítica, servicio esencial o activo estratégico. Una amenaza genérica sin objetivo no basta.</li>
+      <li><strong>Hecho:</strong> un acto, una interrupción, una alerta o una reivindicación con efecto documentable; no una opinión ni una predicción.</li>
+      <li><strong>Evidencia:</strong> fuente original identificable y revisión humana. Una fuente oficial no convierte el hecho en atribución; una reivindicación no es prueba independiente.</li>
+      <li><strong>Umbral:</strong> el episodio debe ser compatible con coerción o presión por debajo del conflicto abierto, no solo con delito común, accidente o error.</li>
+    </ul>
+    <h3>Qué queda fuera</h3>
+    <p>Delito común sin nexo con un objetivo estratégico; accidente o fallo técnico sin indicio de instrumentalización; ejercicio anunciado; broma o amenaza sin objetivo ni patrón; declaración política sin hecho; agregado de prensa; duplicado; y operaciones de guerra abierta. Un caso dudoso queda en <code>PENDIENTE</code> o se descarta con el motivo, no se publica como confirmado.</p>
+    <h3>Cuatro ejes que no se mezclan</h3>
+    <table>
+      <thead><tr><th>Eje</th><th>Valores</th><th>Qué responde</th></tr></thead>
+      <tbody>
+        <tr><td>Evidencia</td><td><code>CONFIRMADO</code>, <code>DOCUMENTADO</code>, <code>PENDIENTE</code></td><td>Qué se ha podido verificar</td></tr>
+        <tr><td>Valoración</td><td><code>probable</code>, <code>dudoso</code>, <code>descartado</code></td><td>Qué lectura resiste la revisión</td></tr>
+        <tr><td>Atribución</td><td><code>none</code>, <code>official</code>, <code>claimed</code></td><td>Quién atribuye y con qué base</td></tr>
+        <tr><td>Zona</td><td><code>competencia</code>, <code>zona_gris</code>, <code>hostilidad_hibrida</code></td><td>Dónde se sitúa el episodio</td></tr>
+      </tbody>
+    </table>
+    <p>Una amenaza de bomba en un aeropuerto puede ser delincuencia, una broma o presión híbrida. Sin objetivo estratégico, patrón o evidencia de instrumentalización, no se eleva a zona gris: se registra como suceso y se dice qué falta. Los falsos positivos y los descartes son parte del método, no un fracaso.</p>
+
     <h2 id="pipeline">El pipeline</h2>
     <ol>
       <li><strong>Ingesta.</strong> Seis fuentes primarias activas: CERT-EU, JPCERT/CC, CERT.br, NCSC-UK, EASA y CERT-FR. Sin APIs de pago. La captura de descubrimiento usa Bing News RSS y se mantiene separada de la capa primaria.</li>
