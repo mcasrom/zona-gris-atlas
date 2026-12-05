@@ -1,3 +1,10 @@
+## 2026-12-05 — corrección del baseline de aeropuertos
+
+- El baseline pasa a **v1.8**: **57 eventos en 24 meses completos** (2024-11 → 2026-10).
+- Los **8 eventos de noviembre de 2026** quedan aparte como mes parcial y no entran en mediana/IQR.
+- La base v1.7 (65/24 con parcial incluido) se conserva como versión anterior no comparable.
+- Mediana 2; IQR 2,75; 56 corroborados y 1 documentado en la ventana completa.
+
 # Changelog
 
 > **Nota de actualización (3-dic-2026):** corte de ese día: **22 eventos**, **12 documentados**, **10 pendientes**, **31 enlaces**, **9 coordenadas** y **9 categorías**; **155 documentos primarios**. Las cifras vivas están en `web/assets/data/site_facts.json`; no se duplican aquí. Las cifras de la viñeta 0.1.2 corresponden al corte del 29-nov.

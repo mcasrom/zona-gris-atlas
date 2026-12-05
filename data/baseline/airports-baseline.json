@@ -1,6 +1,6 @@
 {
   "domain": "airports",
-  "generated_at": "2026-11-11T19:08:26.224264+00:00",
+  "generated_at": "2026-12-05T20:39:34.444497+00:00",
   "status": "ready",
   "reason": "ok",
   "criteria": {
@@ -8,10 +8,14 @@
     "min_months": 24,
     "min_independent_groups": 2
   },
-  "n_events": 65,
+  "n_events": 57,
+  "n_partial": 8,
+  "total_events": 65,
   "months_covered": 24,
   "first_month": "2024-11",
-  "last_month": "2026-11",
+  "last_month": "2026-10",
+  "window_start": "2024-11",
+  "window_end": "2026-10",
   "monthly_counts": {
     "2024-11": 1,
     "2024-12": 4,
@@ -20,6 +24,7 @@
     "2025-03": 1,
     "2025-04": 4,
     "2025-05": 2,
+    "2025-06": 0,
     "2025-07": 1,
     "2025-08": 5,
     "2025-09": 2,
@@ -35,11 +40,13 @@
     "2026-07": 1,
     "2026-08": 1,
     "2026-09": 1,
-    "2026-10": 5,
+    "2026-10": 5
+  },
+  "partial_months": {
     "2026-11": 8
   },
   "median_monthly": 2.0,
-  "iqr_monthly": 3.0,
+  "iqr_monthly": 2.75,
   "independent_groups": [
     "1819news.com",
     "abc7ny.com",
@@ -51,12 +58,10 @@
     "delfi.lt",
     "dw.com",
     "gazettelife.com",
-    "israelhayom.com",
     "kfyrtv.com",
     "kotatv.com",
     "krtv.com",
     "kyivpost.com",
-    "londonlovesbusiness.com",
     "lrt.lt",
     "migflug.com",
     "nantucketcurrent.com",
@@ -65,7 +70,6 @@
     "nbcwashington.com",
     "newschannel9.com",
     "newsweek.com",
-    "nltimes.nl",
     "nydailynews.com",
     "nypost.com",
     "nytimes.com",
@@ -89,11 +93,7 @@
     "wpbf.com",
     "wrdw.com",
     "wsfa.com",
-    "wtsp.com",
-    "www.notizie.it",
-    "www.siasat.com",
-    "www.thelocal.fr",
-    "ynetnews.com"
+    "wtsp.com"
   ],
-  "note": "Una línea base no es una predicción; los seguimientos y agregados no cuentan como eventos."
+  "note": "57 eventos en 24 meses completos; 8 eventos posteriores al corte se muestran aparte y no entran en mediana/IQR."
 }

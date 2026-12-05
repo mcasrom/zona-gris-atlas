@@ -1,7 +1,7 @@
 # Corroboración de aeropuertos
 
 **Fecha:** 10-nov-2026  
-**Estado:** **63 eventos corroborados** con segunda fuente directa; 2 siguen solo documentados.
+**Estado:** **56 eventos corroborados** con segunda fuente directa; 1 sigue solo documentado en los 24 meses completos. Los 8 eventos de noviembre de 2026 se muestran aparte.
 
 | Evento | Primera fuente | Segunda fuente |
 |---|---|---|
@@ -75,7 +75,7 @@ Dos medios distintos no bastan si comparten el mismo cable o la misma nota de ag
 
 ## Estado del baseline
 
-- **65 eventos**
-- **63 con candidato de segunda fuente**
+- **57 eventos en 24 meses completos + 8 parciales**
+- **56 con segunda fuente directa en la base completa**
 - **2 solo con fuente primaria**
-- N1 combina **63 corroborados** y **2 documentados**. La corroboración es por fuente directa de dominio distinto; no se ha auditado sindicación en todos los casos.
+- N1 combina **56 corroborados** y **1 documentado** en la ventana completa; los 8 parciales se informan aparte. La corroboración es por fuente directa de dominio distinto; no se ha auditado sindicación en todos los casos.

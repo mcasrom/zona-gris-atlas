@@ -1,6 +1,6 @@
 # Línea base de aeropuertos
 
-**Estado:** **N1 inicial v1.7**: 65 eventos / 24 meses; mediana 2 eventos/mes. Baseline congelado el 11-nov-2026; v1, v1.1, v1.2, v1.3, v1.4, v1.5 y v1.6 se conservan como versiones anteriores.
+**Estado:** **N1 inicial v1.8**: 57 eventos en 24 meses completos (2024-11 → 2026-10), +8 eventos de noviembre de 2026 aparte por mes parcial; mediana 2 eventos/mes, IQR 2,75. Baseline corregido el 05-dic-2026; v1–v1.7 se conservan como versiones anteriores. La v1.7 conserva la cifra anterior de 65/24 y no es comparable con v1.8.
 **Objetivo:** pasar de N0 (registro) a N1 (línea base) sin inventar tendencia.
 
 ## Qué cuenta
@@ -18,7 +18,7 @@
 
 Para publicar N1:
 
-- **24 meses** distintos con datos.
+- **24 meses naturales completos**, incluidos los meses con cero eventos. El mes parcial se excluye de la mediana y del IQR.
 - **50 eventos** únicos.
 - Una fuente identificable por evento.
 - Al menos dos grupos de fuente independientes en el conjunto.
@@ -42,7 +42,7 @@ python scripts/build_baseline.py \
   --out data/baseline/airports-baseline.json
 ```
 
-La semilla + revisión manual, tras retirar seis seguimientos/duplicados y corregir dos fechas, suma **65 eventos en 24 meses**; el validador devuelve `ready`. La mediana es **2 eventos/mes**, así que la línea base es fina y descriptiva: no autoriza a hablar de tendencia consolidada ni de atribución.
+La semilla + revisión manual, tras retirar seis seguimientos/duplicados y corregir dos fechas, suma **65 eventos aceptados**. Para la base N1 se usan **57 eventos en 24 meses completos (2024-11 → 2026-10)**; los **8 eventos de noviembre de 2026** se muestran aparte por ser un mes parcial y no entran en mediana/IQR. La mediana es **2 eventos/mes**, así que la línea base es fina y descriptiva: no autoriza a hablar de tendencia consolidada ni de atribución.
 
 ## Descubrimiento de candidatos
 
