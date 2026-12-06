@@ -123,7 +123,7 @@ rsync -az --delete -e ssh "$ROOT/web/" "deploy@$SERVER:$TARGET/"
 # La captura automática es dueña de estos JSON. Un deploy manual de estáticos
 # no debe devolver la release a una foto antigua.
 if [ -n "$previous_target" ]; then
-  for dynamic in assets/data/events.json assets/data/primary.json; do
+  for dynamic in assets/data/events.json assets/data/primary.json assets/data/site_facts.json; do
     if remote "test -f '$previous_target/$dynamic'"; then
       remote "mkdir -p '$TARGET/$(dirname "$dynamic")' && cp '$previous_target/$dynamic' '$TARGET/$dynamic'"
     fi

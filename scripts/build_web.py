@@ -186,16 +186,37 @@ def write_feed() -> None:
 
 
 def write_sitemap() -> None:
-    pages = ["", "mapa.html", "incidentes.html", "cobertura.html", "suscribirse.html", "en.html", "registros.html", "primarias.html", "metodologia.html", "limites.html", "fuentes.html", "privacidad.html", "avisos.html", "about.html", "baseline-aeropuertos.html", "gnss-n0.html", "grafo.html", "relaciones.html", "caso-moscu-aeropuertos.html"]
-    today = datetime.now(timezone.utc).date().isoformat()
+    """Genera el sitemap desde las páginas públicas reales.
+
+    Incluye archivos mensuales y de aeropuertos, excluye noindex y 404, y usa
+    el mtime de cada página como lastmod. No mantener una lista fija: se
+    desincroniza en cuanto se añade una página o un archivo mensual.
+    """
+    skip = {"404.html", "revision.html", "noviembre-2026.html", "index.html"}
+    pages: dict[str, str] = {}
+    for path in WEB.rglob("*.html"):
+        rel = path.relative_to(WEB).as_posix()
+        if rel in skip:
+            continue
+        text = path.read_text(encoding="utf-8", errors="replace")
+        if re.search(r'<meta[^>]+name=["\']robots["\'][^>]+noindex', text, re.I):
+            continue
+        if rel.endswith("/index.html"):
+            # /aeropuertos/index.html -> /aeropuertos/
+            # /mes/index.html conserva su canonical actual
+            page = rel if rel == "mes/index.html" else rel[: -len("index.html")]
+        else:
+            page = rel
+        pages[page] = datetime.fromtimestamp(path.stat().st_mtime, tz=timezone.utc).date().isoformat()
+
+    root_mtime = datetime.fromtimestamp((WEB / "index.html").stat().st_mtime, tz=timezone.utc).date().isoformat()
     rows = [
         '<?xml version="1.0" encoding="UTF-8"?>',
         '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
+        f"  <url><loc>{SITE_URL}/</loc><lastmod>{root_mtime}</lastmod></url>",
     ]
-    for page in pages:
-        rows.append(
-            f"  <url><loc>{SITE_URL}/{page}</loc><lastmod>{today}</lastmod></url>"
-        )
+    for page, lastmod in sorted(pages.items()):
+        rows.append(f"  <url><loc>{SITE_URL}/{page}</loc><lastmod>{lastmod}</lastmod></url>")
     rows.append("</urlset>")
     (WEB / "sitemap.xml").write_text("\n".join(rows) + "\n", encoding="utf-8")
     (WEB / "robots.txt").write_text(
@@ -209,11 +230,16 @@ def write_manifest() -> None:
         "short_name": SITE["name"],
         "description": SITE["description"],
         "lang": "es",
+        "id": "/",
         "start_url": "/",
+        "scope": "/",
         "display": "standalone",
         "background_color": "#12171D",
         "theme_color": "#12171D",
-        "icons": [],
+        "icons": [
+            {"src": "/assets/img/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable"},
+            {"src": "/assets/img/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"},
+        ],
     }
     (WEB / "site.webmanifest").write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 

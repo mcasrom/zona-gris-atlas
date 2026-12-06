@@ -3,9 +3,24 @@
   "short_name": "Atlas Zona Gris",
   "description": "Mapa de acontecimientos reales e incidencias en infraestructuras y servicios esenciales. Fecha, lugar documentado, estado de verificación y fuentes originales.",
   "lang": "es",
+  "id": "/",
   "start_url": "/",
+  "scope": "/",
   "display": "standalone",
   "background_color": "#12171D",
   "theme_color": "#12171D",
-  "icons": []
+  "icons": [
+    {
+      "src": "/assets/img/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/assets/img/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
 }

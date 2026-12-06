@@ -34,6 +34,14 @@ cp "$BASE/build/events.json" "$TARGET/assets/data/events.json"
 if [ -s "$BASE/data/events/primary/documents.json" ]; then
   cp "$BASE/data/events/primary/documents.json" "$TARGET/assets/data/primary.json"
 fi
+FACTS_VERSION="$(python3 -c 'import json,sys; print(json.load(open(sys.argv[1])).get("version","0.1.2"))' "$TARGET/assets/data/site_facts.json" 2>/dev/null || echo 0.1.2)"
+/usr/bin/python3 scripts/build_site_facts.py \
+  --events "$TARGET/assets/data/events.json" \
+  --source-status "$TARGET/assets/data/source_status.json" \
+  --version "$FACTS_VERSION" \
+  --release "$STAMP" \
+  --out "$TARGET/assets/data/site_facts.json"
+/usr/bin/python3 scripts/check_web_counts.py "$TARGET"
 /usr/bin/python3 - "$TARGET/assets/data/events.json" <<'PY2'
 import json, sys
 p=sys.argv[1]
