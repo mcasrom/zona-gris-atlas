@@ -5,10 +5,13 @@ Salida: web/aeropuertos/<YYYY-MM>.html + web/aeropuertos/index.html.
 No calcula tendencia ni atribución; solo lista los eventos aceptados por mes.
 """
 from __future__ import annotations
-import csv, html, json
+
+import csv
+import html
+import json
 from collections import defaultdict
-from pathlib import Path
 from datetime import date
+from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 SRC = ROOT / "data" / "baseline" / "airports.csv"
@@ -17,10 +20,17 @@ BASE = "https://zonagris.pruebapublica.com"
 VERSION = "v0.1.2"
 REVIEW = "04/12/2026"
 
-def esc(x): return html.escape(str(x or ""))
+def esc(x):
+    return html.escape(str(x or ""))
+
+
 def fmt_date(x):
-    try: return date.fromisoformat(x).strftime("%d/%m/%Y")
-    except ValueError: return esc(x)
+    try:
+        return date.fromisoformat(x).strftime("%d/%m/%Y")
+    except ValueError:
+        return esc(x)
+
+
 def page(title, desc, body, canonical, nav=""):
     return f'''<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{esc(title)} · Atlas Zona Gris</title><meta name="description" content="{esc(desc)}">
@@ -38,7 +48,8 @@ partial_months = set(baseline.get("partial_months", {}))
 by = defaultdict(list)
 for r in rows:
     by[r.get("event_date", "")[:7]].append(r)
-for m in by: by[m].sort(key=lambda r: r.get("event_date", ""), reverse=True)
+for m in by:
+    by[m].sort(key=lambda r: r.get("event_date", ""), reverse=True)
 months = [f"{y}-{m:02d}" for y,m in [(2024,11),(2024,12)] + [(2025,m) for m in range(1,13)] + [(2026,m) for m in range(1,12)]]
 OUT.mkdir(parents=True, exist_ok=True)
 # index archive
